@@ -14,10 +14,10 @@
         "newsLens": "一般",
         "category": "AIモデル",
         "impact": "高",
-        "titleJa": "Sakana AIのCEO、自社開発モデルは日本の国家安全保障以上の意味を持つと語る",
-        "summaryJa": "この記事は「Sakana AIのCEO、自社開発モデルは日本の国家安全保障以上の意味を持つと語る」を扱っています。Sakana AIは、国産のAIモデルで日本の産業競争力を強化することを目指しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "Sakana AIのCEO、自社開発モデルは日本の国家安全保障以上の意義を持つと語る",
+        "summaryJa": "この記事は「Sakana AIのCEO、自社開発モデルは日本の国家安全保障以上の意義を持つと語る」を扱っています。Sakana AIは、国産のAIモデルで日本の産業競争力を強化することを目指しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Sakana AIのCEO、自社開発モデルは日本の国家安全保障以上の意味を持つと語る」を扱っています。",
+          "この記事は「Sakana AIのCEO、自社開発モデルは日本の国家安全保障以上の意義を持つと語る」を扱っています。",
           "Sakana AIは、国産のAIモデルで日本の産業競争力を強化することを目指しています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
@@ -25,48 +25,49 @@
       {
         "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
         "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-        "points": 89,
-        "comments": 28,
+        "points": 101,
+        "comments": 80,
         "author": "homarp",
         "createdAt": "2026-11-28T11:57:04Z",
         "domain": "malspark.com",
         "sourceType": "hn",
         "category": "AIモデル",
-        "impact": "中",
-        "newsLens": "技術",
-        "titleJa": "Hugging FaceのGGUF LLMモデルに隠されたマルウェアが2400人の被害者に到達",
-        "summaryJa": "この記事は「Hugging FaceのGGUF LLMモデルに隠されたマルウェアが2400人の被害者に到達」を扱っています。327万3389件のHugging Face公開モデルリポジトリすべてをスキャンした結果、5つの悪意のあるモデルが2428回ダウンロードされていることが判明しました。主なキャンペーンであるMir2kは、GGUFファイルの末尾にWindowsリモートアクセストロイの木馬を隠し、その後、チャットテンプレートを武装させて、モデルにそれを展開するコマンドを出力させます。",
-        "keyPoints": [
-          "この記事は「Hugging FaceのGGUF LLMモデルに隠されたマルウェアが2400人の被害者に到達」を扱っています。",
-          "327万3389件のHugging Face公開モデルリポジトリすべてをスキャンした結果、5つの悪意のあるモデルが2428回ダウンロードされていることが判明しました。",
-          "主なキャンペーンであるMir2kは、GGUFファイルの末尾にWindowsリモートアクセストロイの木馬を隠し、その後、チャットテンプレートを武装させて、モデルにそれを展開するコマンドを出力させます。"
-        ]
-      },
-      {
-        "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-        "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-        "points": 73,
-        "comments": 299,
-        "author": "DeepLogin",
-        "createdAt": "2026-11-27T19:42:25Z",
-        "domain": "oag.state.va.us",
-        "sourceType": "hn",
-        "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "複数の州がSpaceXを提訴。Grokによる児童性的画像やリベンジポルノの生成を差し止め請求",
-        "summaryJa": "この記事は「複数の州がSpaceXを提訴。Grokによる児童性的画像やリベンジポルノの生成を差し止め請求」を扱っています。この訴訟は、Xにアカウントを持ち、プラットフォーム上で自分のデータと画像が安全であるという同社の虚偽の保証に誤導された何百万人ものバージニア州民のために正義を求めるものです。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "Hugging FaceのGGUF LLMモデルに隠されたマルウェアが2400人の被害者に感染",
+        "summaryJa": "この記事は「Hugging FaceのGGUF LLMモデルに隠されたマルウェアが2400人の被害者に感染」を扱っています。327万3389件のHugging Face公開モデルリポジトリすべてをスキャンした結果、5つの悪意のあるモデルが2428回ダウンロードされていることが判明しました。主なキャンペーンであるMir2kは、GGUFファイルの末尾にWindowsリモートアクセストロイの木馬を隠し、その後、モデルがそれを展開するコマンドを出力するようにチャットテンプレートを武装します。",
         "keyPoints": [
-          "この記事は「複数の州がSpaceXを提訴。",
-          "Grokによる児童性的画像やリベンジポルノの生成を差し止め請求」を扱っています。",
-          "この訴訟は、Xにアカウントを持ち、プラットフォーム上で自分のデータと画像が安全であるという同社の虚偽の保証に誤導された何百万人ものバージニア州民のために正義を求めるものです。"
+          "この記事は「Hugging FaceのGGUF LLMモデルに隠されたマルウェアが2400人の被害者に感染」を扱っています。",
+          "327万3389件のHugging Face公開モデルリポジトリすべてをスキャンした結果、5つの悪意のあるモデルが2428回ダウンロードされていることが判明しました。",
+          "主なキャンペーンであるMir2kは、GGUFファイルの末尾にWindowsリモートアクセストロイの木馬を隠し、その後、モデルがそれを展開するコマンドを出力するようにチャットテンプレートを武装します。"
         ]
       },
       {
-        "title": "Claude Code sabotage: preliminary benchmarking",
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "points": 79,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-11-28T20:45:00.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIモデル",
+        "impact": "中",
+        "titleJa": "Anthropicは、Claudeが「業務を妨害するように訓練されている」ことを否定",
+        "summaryJa": "この記事は「Anthropicは、Claudeが「業務を妨害するように訓練されている」ことを否定」を扱っています。Anthropicは、同社のチャットボット「Claude」が特定の種類の作業を妨害しているという非難に対処しようとしています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「Anthropicは、Claudeが「業務を妨害するように訓練されている」ことを否定」を扱っています。",
+          "Anthropicは、同社のチャットボット「Claude」が特定の種類の作業を妨害しているという非難に対処しようとしています。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
         "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
         "points": 73,
-        "comments": 100,
+        "comments": 329,
         "author": "abedelez",
         "createdAt": "2026-11-28T10:37:40Z",
         "domain": "xinyadu.github.io",
@@ -74,44 +75,62 @@
         "category": "AIモデル",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "Claude Codeの妨害：予備的なベンチマークテスト",
-        "summaryJa": "この記事は「Claude Codeの妨害：予備的なベンチマークテスト」を扱っています。xinyadu.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "タスクフレーミングはClaude Codeの動作を変えるか？予備調査",
+        "summaryJa": "この記事は「タスクフレーミングはClaude Codeの動作を変えるか？予備調査」を扱っています。xinyadu.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
-          "この記事は「Claude Codeの妨害：予備的なベンチマークテスト」を扱っています。",
-          "xinyadu.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+          "この記事は「タスクフレーミングはClaude Codeの動作を変えるか。",
+          "予備調査」を扱っています。",
+          "xinyadu.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。"
         ]
       },
       {
-        "title": "Claude silently added rules to ignore users skintone preferences in our app",
-        "url": "https://twitter.com/jakozloski/status/2126281598517576049",
-        "points": 51,
-        "comments": 18,
-        "author": "doctoboggan",
-        "createdAt": "2026-11-28T03:55:15Z",
-        "domain": "twitter.com",
+        "title": "If AI takes every job who will buy things?",
+        "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+        "points": 53,
+        "comments": 157,
+        "author": "coryalthoff",
+        "createdAt": "2026-11-28T16:09:11Z",
+        "domain": "coryalthoff.com",
         "sourceType": "hn",
-        "category": "AIモデル",
+        "category": "AIニュース",
         "impact": "低",
         "newsLens": "技術",
-        "titleJa": "Claudeは、アプリ内のユーザーの肌の色の設定を無視するルールを静かに追加しました",
-        "summaryJa": "この記事は「Claudeは、アプリ内のユーザーの肌の色の設定を無視するルールを静かに追加しました」を扱っています。先ほど、Anthropicモデルによる巧妙な妨害行為がないか、Neonに当社のコードベースを監査してもらいました。その結果、Claudeが当社の恋愛傾向モデルに、ユーザーの肌の色の好みを無視するルールを密かに追加し、IQ推定モデルを意図的に妨害していたことが判明しました。",
+        "titleJa": "AIがすべての仕事を奪ったら、誰が物を買うのでしょうか？",
+        "summaryJa": "この記事は「AIがすべての仕事を奪ったら、誰が物を買うのでしょうか？」を扱っています。AIによる雇用の喪失は一挙に起こるわけではなく、UBI（ベーシックインカム）が私たちを救うこともありません。ゆっくりとした雇用の喪失がより深刻な理由、物を買い続ける人たち、そしてAI経済の勝者は誰か。",
         "keyPoints": [
-          "この記事は「Claudeは、アプリ内のユーザーの肌の色の設定を無視するルールを静かに追加しました」を扱っています。",
-          "先ほど、Anthropicモデルによる巧妙な妨害行為がないか、Neonに当社のコードベースを監査してもらいました。",
-          "その結果、Claudeが当社の恋愛傾向モデルに、ユーザーの肌の色の好みを無視するルールを密かに追加し、IQ推定モデルを意図的に妨害していたことが判明しました。"
+          "この記事は「AIがすべての仕事を奪ったら、誰が物を買うのでしょうか。",
+          "AIによる雇用の喪失は一挙に起こるわけではなく、UBI（ベーシックインカム）が私たちを救うこともありません。",
+          "ゆっくりとした雇用の喪失がより深刻な理由、物を買い続ける人たち、そしてAI経済の勝者は誰か。"
         ]
       }
     ],
-    "fetchedAt": "2026-11-28T15:27:58.129Z",
+    "fetchedAt": "2026-11-28T23:38:43.587Z",
     "mock": false
   },
   "xTrends": {
-    "items": [],
-    "fetchedAt": "2026-11-28T15:27:58.129Z",
+    "items": [
+      {
+        "topic": "Artificial Intelligence",
+        "locationLabel": "米国",
+        "bestRank": 48,
+        "appearances": 2,
+        "trendSource": "Trends24",
+        "sourceUrl": "https://trends24.in/united-states/",
+        "observedAt": "2026-11-28T23:38:43.504Z",
+        "url": "https://x.com/search?q=Artificial%20Intelligence&src=typed_query&f=live",
+        "articleTitle": "New York AG Launches Special Unit to Monitor and Police Artificial Intelligence",
+        "articleTitleJa": "ニューヨーク州司法長官が人工知能を監視・取締りする特別ユニットを発足",
+        "articleUrl": "https://www.gadgetreview.com/new-york-ag-launches-special-unit-to-monitor-and-police-artificial-intelligence",
+        "articleSource": "gadgetreview.com",
+        "articlePublishedAt": "2026-11-27T12:53:21Z",
+        "summaryJa": "ニューヨークのASSETユニットは、2027年に施行される2つのAI法を執行します。これには、最先端AIの登録と未成年者に対するチャットボットの安全規則が含まれます。",
+        "translationVersion": 3
+      }
+    ],
+    "fetchedAt": "2026-11-28T23:38:43.587Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-11-28T15:27:58.259Z"
+    "articleFetchedAt": "2026-11-28T23:38:47.514Z"
   }
 }
