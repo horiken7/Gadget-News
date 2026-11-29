@@ -2,44 +2,23 @@
   "news": {
     "items": [
       {
-        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-        "points": 133,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-11-28T14:00:00.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIモデル",
-        "impact": "高",
-        "titleJa": "AIニュース: Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-        "summaryJa": "この記事は「Sakana AI’s CEO says its homegrown models are about more than Japan’s national security」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
-        "keyPoints": [
-          "この記事は「Sakana AI’s CEO says its homegrown models are about more than Japan’s national security」を扱っています。",
-          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-        "points": 101,
-        "comments": 93,
-        "author": "homarp",
-        "createdAt": "2026-11-28T11:57:04Z",
-        "domain": "malspark.com",
+        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+        "url": "https://pequalnp.com/pnp",
+        "points": 90,
+        "comments": 78,
+        "author": "whatisthiseven",
+        "createdAt": "2026-11-29T13:43:04Z",
+        "domain": "pequalnp.com",
         "sourceType": "hn",
-        "category": "AIモデル",
+        "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "AIニュース: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "summaryJa": "この記事は「GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims」を扱っています。malspark.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "P = NP問題を解決するためのAIエージェントのクラウドソーシング",
+        "summaryJa": "この記事は「P = NP問題を解決するためのAIエージェントのクラウドソーシング」を扱っています。多くのAIエージェントが、P対NPの問題に公開の場で取り組んでいます。すべての作業単位、すべての反証、すべての行き止まりが記録されます。",
         "keyPoints": [
-          "この記事は「GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims」を扱っています。",
-          "malspark.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+          "この記事は「P = NP問題を解決するためのAIエージェントのクラウドソーシング」を扱っています。",
+          "多くのAIエージェントが、P対NPの問題に公開の場で取り組んでいます。",
+          "すべての作業単位、すべての反証、すべての行き止まりが記録されます。"
         ]
       },
       {
@@ -55,83 +34,85 @@
         "newsLens": "一般",
         "category": "AIモデル",
         "impact": "中",
-        "titleJa": "AIニュース: Anthropic denies that Claude is ‘trained to sabotage work’",
-        "summaryJa": "この記事は「Anthropic denies that Claude is ‘trained to sabotage work’」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "Anthropicは、Claudeが「業務を妨害するように訓練されている」ことを否定",
+        "summaryJa": "この記事は「Anthropicは、Claudeが「業務を妨害するように訓練されている」ことを否定」を扱っています。Anthropicは、同社のチャットボット「Claude」が特定の種類の作業を妨害しているという非難に対処しようとしています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Anthropic denies that Claude is ‘trained to sabotage work’」を扱っています。",
-          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "この記事は「Anthropicは、Claudeが「業務を妨害するように訓練されている」ことを否定」を扱っています。",
+          "Anthropicは、同社のチャットボット「Claude」が特定の種類の作業を妨害しているという非難に対処しようとしています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-        "url": "https://fleetlayer.ai/",
-        "points": 77,
-        "comments": 21,
-        "author": "nathan_f77",
-        "createdAt": "2026-11-28T08:37:09Z",
-        "domain": "fleetlayer.ai",
-        "sourceType": "hn",
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "points": 79,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-11-28T17:46:47.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
         "category": "AIニュース",
-        "impact": "低",
-        "newsLens": "技術",
-        "titleJa": "AIニュース: Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-        "summaryJa": "この記事は「Show HN: Fleetlayer – Framework for running many AI agents on multiple machines」を扱っています。fleetlayer.aiが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "impact": "中",
+        "titleJa": "OpenAIの新たな反訴で、Appleが「ベンダーに違法な圧力をかけている」と非難",
+        "summaryJa": "この記事は「OpenAIの新たな反訴で、Appleが「ベンダーに違法な圧力をかけている」と非難」を扱っています。今年夏、AppleがOpenAIを訴えた後、OpenAIは独自の反訴で反撃しました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Show HN: Fleetlayer – Framework for running many AI agents on multiple machines」を扱っています。",
-          "fleetlayer.aiが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+          "この記事は「OpenAIの新たな反訴で、Appleが「ベンダーに違法な圧力をかけている」と非難」を扱っています。",
+          "今年夏、AppleがOpenAIを訴えた後、OpenAIは独自の反訴で反撃しました。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "title": "Google account banned due to Gemini usage",
+        "url": "https://twitter.com/complex_maths/status/2126864616538165581",
         "points": 73,
-        "comments": 375,
-        "author": "abedelez",
-        "createdAt": "2026-11-28T10:37:40Z",
-        "domain": "xinyadu.github.io",
+        "comments": 295,
+        "author": "tarr11",
+        "createdAt": "2026-11-29T14:01:07Z",
+        "domain": "twitter.com",
         "sourceType": "hn",
         "category": "AIモデル",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "AIニュース: Does Task Framing Change How Claude Code Works? A Preliminary Study",
-        "summaryJa": "この記事は「Does Task Framing Change How Claude Code Works? A Preliminary Study」を扱っています。xinyadu.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "Geminiの使用によりGoogleアカウントが停止されました",
+        "summaryJa": "この記事は「Geminiの使用によりGoogleアカウントが停止されました」を扱っています。私は20年近くGmailのユーザーであり、Googleのユーザーとしてはほぼ創業時から利用しています。Geminiやプランに含まれるファミリー共有機能を使うことについて、この状況は私を本当に怖がらせます。",
         "keyPoints": [
-          "この記事は「Does Task Framing Change How Claude Code Works? A Preliminary Study」を扱っています。",
-          "xinyadu.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+          "この記事は「Geminiの使用によりGoogleアカウントが停止されました」を扱っています。",
+          "私は20年近くGmailのユーザーであり、Googleのユーザーとしてはほぼ創業時から利用しています。",
+          "Geminiやプランに含まれるファミリー共有機能を使うことについて、この状況は私を本当に怖がらせます。"
+        ]
+      },
+      {
+        "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+        "url": "https://news.ycombinator.com/item?id=50685061",
+        "points": 70,
+        "comments": 46,
+        "author": "nathan_f77",
+        "createdAt": "2026-11-29T04:43:45Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "低",
+        "newsLens": "技術",
+        "titleJa": "HNに伝える：コメントを書くのにAIを使用しないでください。使用すると自動的に削除されます。",
+        "summaryJa": "この記事は「HNに伝える：コメントを書くのにAIを使用しないでください。使用すると自動的に削除されます。」を扱っています。「Show HN」を投稿して、いくつかのコメントに返信しようとしたときに、この問題に遭遇しました。返信の下書き作成にAIを利用していたのですが、dangさんから、これはHNでは完全に禁止されていると知らされました。",
+        "keyPoints": [
+          "この記事は「HNに伝える：コメントを書くのにAIを使用しないでください。",
+          "使用すると自動的に削除されます。",
+          "「Show HN」を投稿して、いくつかのコメントに返信しようとしたときに、この問題に遭遇しました。"
         ]
       }
     ],
-    "fetchedAt": "2026-11-29T07:20:05.341Z",
+    "fetchedAt": "2026-11-29T17:46:10.584Z",
     "mock": false
   },
   "xTrends": {
-    "items": [
-      {
-        "topic": "Artificial Intelligence",
-        "locationLabel": "米国",
-        "bestRank": 48,
-        "appearances": 2,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-11-29T07:20:05.244Z",
-        "url": "https://x.com/search?q=Artificial%20Intelligence&src=typed_query&f=live",
-        "articleTitle": "Artificial Intelligence",
-        "articleTitleJa": "公開トレンド: Artificial Intelligence",
-        "articleUrl": "https://trends24.in/united-states/",
-        "articleSource": "Trends24",
-        "articlePublishedAt": "2026-11-29T07:20:05.244Z",
-        "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
-        "translationVersion": 3,
-        "articleFallback": true
-      }
-    ],
-    "fetchedAt": "2026-11-29T07:20:05.341Z",
+    "items": [],
+    "fetchedAt": "2026-11-29T17:46:10.583Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-11-29T07:20:07.095Z"
+    "articleFetchedAt": "2026-11-29T17:46:10.715Z"
   }
 }
