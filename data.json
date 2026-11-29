@@ -14,11 +14,11 @@
         "newsLens": "一般",
         "category": "AIモデル",
         "impact": "高",
-        "titleJa": "Sakana AIのCEO、自社開発モデルは日本の国家安全保障以上の意義を持つと語る",
-        "summaryJa": "この記事は「Sakana AIのCEO、自社開発モデルは日本の国家安全保障以上の意義を持つと語る」を扱っています。Sakana AIは、国産のAIモデルで日本の産業競争力を強化することを目指しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "AIニュース: Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "summaryJa": "この記事は「Sakana AI’s CEO says its homegrown models are about more than Japan’s national security」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Sakana AIのCEO、自社開発モデルは日本の国家安全保障以上の意義を持つと語る」を扱っています。",
-          "Sakana AIは、国産のAIモデルで日本の産業競争力を強化することを目指しています。",
+          "この記事は「Sakana AI’s CEO says its homegrown models are about more than Japan’s national security」を扱っています。",
+          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
@@ -26,7 +26,7 @@
         "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
         "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
         "points": 101,
-        "comments": 80,
+        "comments": 93,
         "author": "homarp",
         "createdAt": "2026-11-28T11:57:04Z",
         "domain": "malspark.com",
@@ -34,12 +34,12 @@
         "category": "AIモデル",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "Hugging FaceのGGUF LLMモデルに隠されたマルウェアが2400人の被害者に感染",
-        "summaryJa": "この記事は「Hugging FaceのGGUF LLMモデルに隠されたマルウェアが2400人の被害者に感染」を扱っています。327万3389件のHugging Face公開モデルリポジトリすべてをスキャンした結果、5つの悪意のあるモデルが2428回ダウンロードされていることが判明しました。主なキャンペーンであるMir2kは、GGUFファイルの末尾にWindowsリモートアクセストロイの木馬を隠し、その後、モデルがそれを展開するコマンドを出力するようにチャットテンプレートを武装します。",
+        "titleJa": "AIニュース: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "summaryJa": "この記事は「GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims」を扱っています。malspark.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
-          "この記事は「Hugging FaceのGGUF LLMモデルに隠されたマルウェアが2400人の被害者に感染」を扱っています。",
-          "327万3389件のHugging Face公開モデルリポジトリすべてをスキャンした結果、5つの悪意のあるモデルが2428回ダウンロードされていることが判明しました。",
-          "主なキャンペーンであるMir2kは、GGUFファイルの末尾にWindowsリモートアクセストロイの木馬を隠し、その後、モデルがそれを展開するコマンドを出力するようにチャットテンプレートを武装します。"
+          "この記事は「GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims」を扱っています。",
+          "malspark.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       },
       {
@@ -55,19 +55,39 @@
         "newsLens": "一般",
         "category": "AIモデル",
         "impact": "中",
-        "titleJa": "Anthropicは、Claudeが「業務を妨害するように訓練されている」ことを否定",
-        "summaryJa": "この記事は「Anthropicは、Claudeが「業務を妨害するように訓練されている」ことを否定」を扱っています。Anthropicは、同社のチャットボット「Claude」が特定の種類の作業を妨害しているという非難に対処しようとしています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "AIニュース: Anthropic denies that Claude is ‘trained to sabotage work’",
+        "summaryJa": "この記事は「Anthropic denies that Claude is ‘trained to sabotage work’」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Anthropicは、Claudeが「業務を妨害するように訓練されている」ことを否定」を扱っています。",
-          "Anthropicは、同社のチャットボット「Claude」が特定の種類の作業を妨害しているという非難に対処しようとしています。",
+          "この記事は「Anthropic denies that Claude is ‘trained to sabotage work’」を扱っています。",
+          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "url": "https://fleetlayer.ai/",
+        "points": 77,
+        "comments": 21,
+        "author": "nathan_f77",
+        "createdAt": "2026-11-28T08:37:09Z",
+        "domain": "fleetlayer.ai",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "低",
+        "newsLens": "技術",
+        "titleJa": "AIニュース: Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "summaryJa": "この記事は「Show HN: Fleetlayer – Framework for running many AI agents on multiple machines」を扱っています。fleetlayer.aiが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "keyPoints": [
+          "この記事は「Show HN: Fleetlayer – Framework for running many AI agents on multiple machines」を扱っています。",
+          "fleetlayer.aiが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       },
       {
         "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
         "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
         "points": 73,
-        "comments": 329,
+        "comments": 375,
         "author": "abedelez",
         "createdAt": "2026-11-28T10:37:40Z",
         "domain": "xinyadu.github.io",
@@ -75,36 +95,16 @@
         "category": "AIモデル",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "タスクフレーミングはClaude Codeの動作を変えるか？予備調査",
-        "summaryJa": "この記事は「タスクフレーミングはClaude Codeの動作を変えるか？予備調査」を扱っています。xinyadu.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "AIニュース: Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "summaryJa": "この記事は「Does Task Framing Change How Claude Code Works? A Preliminary Study」を扱っています。xinyadu.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
-          "この記事は「タスクフレーミングはClaude Codeの動作を変えるか。",
-          "予備調査」を扱っています。",
-          "xinyadu.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。"
-        ]
-      },
-      {
-        "title": "If AI takes every job who will buy things?",
-        "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-        "points": 53,
-        "comments": 157,
-        "author": "coryalthoff",
-        "createdAt": "2026-11-28T16:09:11Z",
-        "domain": "coryalthoff.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "低",
-        "newsLens": "技術",
-        "titleJa": "AIがすべての仕事を奪ったら、誰が物を買うのでしょうか？",
-        "summaryJa": "この記事は「AIがすべての仕事を奪ったら、誰が物を買うのでしょうか？」を扱っています。AIによる雇用の喪失は一挙に起こるわけではなく、UBI（ベーシックインカム）が私たちを救うこともありません。ゆっくりとした雇用の喪失がより深刻な理由、物を買い続ける人たち、そしてAI経済の勝者は誰か。",
-        "keyPoints": [
-          "この記事は「AIがすべての仕事を奪ったら、誰が物を買うのでしょうか。",
-          "AIによる雇用の喪失は一挙に起こるわけではなく、UBI（ベーシックインカム）が私たちを救うこともありません。",
-          "ゆっくりとした雇用の喪失がより深刻な理由、物を買い続ける人たち、そしてAI経済の勝者は誰か。"
+          "この記事は「Does Task Framing Change How Claude Code Works? A Preliminary Study」を扱っています。",
+          "xinyadu.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       }
     ],
-    "fetchedAt": "2026-11-28T23:38:43.587Z",
+    "fetchedAt": "2026-11-29T07:20:05.341Z",
     "mock": false
   },
   "xTrends": {
@@ -116,21 +116,22 @@
         "appearances": 2,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-11-28T23:38:43.504Z",
+        "observedAt": "2026-11-29T07:20:05.244Z",
         "url": "https://x.com/search?q=Artificial%20Intelligence&src=typed_query&f=live",
-        "articleTitle": "New York AG Launches Special Unit to Monitor and Police Artificial Intelligence",
-        "articleTitleJa": "ニューヨーク州司法長官が人工知能を監視・取締りする特別ユニットを発足",
-        "articleUrl": "https://www.gadgetreview.com/new-york-ag-launches-special-unit-to-monitor-and-police-artificial-intelligence",
-        "articleSource": "gadgetreview.com",
-        "articlePublishedAt": "2026-11-27T12:53:21Z",
-        "summaryJa": "ニューヨークのASSETユニットは、2027年に施行される2つのAI法を執行します。これには、最先端AIの登録と未成年者に対するチャットボットの安全規則が含まれます。",
-        "translationVersion": 3
+        "articleTitle": "Artificial Intelligence",
+        "articleTitleJa": "公開トレンド: Artificial Intelligence",
+        "articleUrl": "https://trends24.in/united-states/",
+        "articleSource": "Trends24",
+        "articlePublishedAt": "2026-11-29T07:20:05.244Z",
+        "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
+        "translationVersion": 3,
+        "articleFallback": true
       }
     ],
-    "fetchedAt": "2026-11-28T23:38:43.587Z",
+    "fetchedAt": "2026-11-29T07:20:05.341Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-11-28T23:38:47.514Z"
+    "articleFetchedAt": "2026-11-29T07:20:07.095Z"
   }
 }
