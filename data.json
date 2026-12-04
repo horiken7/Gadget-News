@@ -15,122 +15,104 @@
         "category": "AIニュース",
         "impact": "高",
         "titleJa": "ファン氏が、Nvidiaが2025年6月にMegaspeedを禁止する理由を説明",
-        "summaryJa": "この記事は「ファン氏が、Nvidiaが2025年6月にMegaspeedを禁止する理由を説明」を扱っています。Nvidiaのジェンセン・ファンCEOは議員団に対し、同社が中国へのチップ密輸の懸念を背景に機器の検査を拒否したため、2025年6月にマレーシアのデータセンター事業者MegaspeedへのAIチップの供給を停止したと述べました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "summaryJa": "この記事は「ファン氏が、Nvidiaが2025年6月にMegaspeedを禁止する理由を説明」を扱っています。Nvidiaのジェンセン・ファンCEOは、同社が中国へのチップの密輸に関する懸念から機器の検査を拒否したため、2025年6月にマレーシアのデータセンター事業者であるMegaspeedへのAIチップの供給を停止したと議員団に述べました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
           "この記事は「ファン氏が、Nvidiaが2025年6月にMegaspeedを禁止する理由を説明」を扱っています。",
-          "Nvidiaのジェンセン・ファンCEOは議員団に対し、同社が中国へのチップ密輸の懸念を背景に機器の検査を拒否したため、2025年6月にマレーシアのデータセンター事業者MegaspeedへのAIチップの供給を停止したと述べました。",
+          "Nvidiaのジェンセン・ファンCEOは、同社が中国へのチップの密輸に関する懸念から機器の検査を拒否したため、2025年6月にマレーシアのデータセンター事業者であるMegaspeedへのAIチップの供給を停止したと議員団に述べました。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "Dew’s new web browser is an Arc alternative with AI agents",
-        "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+        "title": "The most important indicator in AI hasn’t turned red yet",
+        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
         "points": 107,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-03T15:17:42.000Z",
+        "createdAt": "2026-12-03T19:59:55.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "Dewの新しいウェブブラウザは、AIエージェントを備えたArcの代替品です",
-        "summaryJa": "この記事は「Dewの新しいウェブブラウザは、AIエージェントを備えたArcの代替品です」を扱っています。Dewの新しいブラウザは、AIエージェントを備えたArcの代替ブラウザであり、Macでのみ利用可能です。LinuxとWindowsへの対応も予定されています。",
+        "titleJa": "AIにおける最も重要な指標はまだ赤色になっていません",
+        "summaryJa": "この記事は「AIにおける最も重要な指標はまだ赤色になっていません」を扱っています。Nvidiaの状況をコンピューティング市場が評価する中、注目を集めているGPUレンタル価格は安定しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Dewの新しいウェブブラウザは、AIエージェントを備えたArcの代替品です」を扱っています。",
-          "Dewの新しいブラウザは、AIエージェントを備えたArcの代替ブラウザであり、Macでのみ利用可能です。",
-          "LinuxとWindowsへの対応も予定されています。"
+          "この記事は「AIにおける最も重要な指標はまだ赤色になっていません」を扱っています。",
+          "Nvidiaの状況をコンピューティング市場が評価する中、注目を集めているGPUレンタル価格は安定しています。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "Ask HN: Should kids today learn programming or jump to directing agents",
-        "url": "https://news.ycombinator.com/item?id=50734479",
-        "points": 98,
-        "comments": 44,
-        "author": "ripvanwinkle",
-        "createdAt": "2026-12-02T19:26:07Z",
-        "domain": "news.ycombinator.com",
+        "title": "I quit big tech to build with AI",
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "points": 101,
+        "comments": 280,
+        "author": "James_Stryker_D",
+        "createdAt": "2026-12-04T00:55:48Z",
+        "domain": "drawsolve.com",
         "sourceType": "hn",
-        "category": "開発ツール",
-        "impact": "低",
-        "newsLens": "技術",
-        "titleJa": "HNに質問：今日の子供たちはプログラミングを学ぶべきか、それともエージェントの指示に飛びつくべきか",
-        "summaryJa": "この記事は「HNに質問：今日の子供たちはプログラミングを学ぶべきか、それともエージェントの指示に飛びつくべきか」を扱っています。子どもたちに手作業でコードを書く基礎を学んでもらうことは今でも重要でしょうか？それとも、エージェントと一緒に設計、構築、テストのライフサイクルを経験させる時期に来ているのでしょうか？",
-        "keyPoints": [
-          "この記事は「HNに質問：今日の子供たちはプログラミングを学ぶべきか、それともエージェントの指示に飛びつくべきか」を扱っています。",
-          "子どもたちに手作業でコードを書く基礎を学んでもらうことは今でも重要でしょうか。",
-          "それとも、エージェントと一緒に設計、構築、テストのライフサイクルを経験させる時期に来ているのでしょうか。"
-        ]
-      },
-      {
-        "title": "Anthropic and OpenAI should release their secret internal models",
-        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-        "points": 73,
-        "comments": 535,
-        "author": "jekude",
-        "createdAt": "2026-12-02T20:28:54Z",
-        "domain": "dwarkesh.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
+        "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "AnthropicとOpenAIは、秘密の社内モデルを公開すべきである",
-        "summaryJa": "この記事は「AnthropicとOpenAIは、秘密の社内モデルを公開すべきである」を扱っています。アモデイ氏、透明性を求めるなら、AnthropicとOpenAIのペースを求めるなら、連携を求めるなら、このゲートに来てください。アモデイ氏、このゲートを開けてください！",
+        "titleJa": "私はAIを使って構築するためにビッグテックを辞めました",
+        "summaryJa": "この記事は「私はAIを使って構築するためにビッグテックを辞めました」を扱っています。私は機械/製品設計エンジニアとしてキャリアを積んできました（ハードウェア業界で23年、初めての本格的なソフトウェア開発）。今年4月にビッグテック企業を退職し、コーディングエージェント（LLMが記号的な残差方程式R(x) = 0を定式化）を用いて、第一原理に基づくエンジニアリング物理エンジンを単独で開発しています。",
         "keyPoints": [
-          "この記事は「AnthropicとOpenAIは、秘密の社内モデルを公開すべきである」を扱っています。",
-          "アモデイ氏、透明性を求めるなら、AnthropicとOpenAIのペースを求めるなら、連携を求めるなら、このゲートに来てください。",
-          "アモデイ氏、このゲートを開けてください。"
+          "この記事は「私はAIを使って構築するためにビッグテックを辞めました」を扱っています。",
+          "私は機械/製品設計エンジニアとしてキャリアを積んできました（ハードウェア業界で23年、初めての本格的なソフトウェア開発）。",
+          "今年4月にビッグテック企業を退職し、コーディングエージェント（LLMが記号的な残差方程式R(x) = 0を定式化）を用いて、第一原理に基づくエンジニアリング物理エンジンを単独で開発しています。"
         ]
       },
       {
-        "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
-        "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
-        "points": 51,
-        "comments": 0,
-        "author": "vrganj",
-        "createdAt": "2026-12-03T10:20:19Z",
-        "domain": "maccus.fr",
+        "title": "Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "points": 93,
+        "comments": 149,
+        "author": "Philpax",
+        "createdAt": "2026-12-04T02:12:12Z",
+        "domain": "huggingface.co",
         "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "低",
+        "category": "AIニュース",
+        "impact": "高",
         "newsLens": "技術",
-        "titleJa": "オランダの企業がOpenAIを1億5,500万ユーロで訴え、ChatGPTからのデータ削除を要求",
-        "summaryJa": "この記事は「オランダの企業がOpenAIを1億5,500万ユーロで訴え、ChatGPTからのデータ削除を要求」を扱っています。アムステルダムの製品データ企業であるIcecatは、OpenAIに対して1億5,500万ユーロの損害賠償請求訴訟を起こし、ChatGPTのトレーニングモデルから自社のデータを削除するよう求めています。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "AIニュース: Qwen4-35B-A3B",
+        "summaryJa": "この記事は「Qwen4-35B-A3B」を扱っています。huggingface.coが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「オランダの企業がOpenAIを1億5,500万ユーロで訴え、ChatGPTからのデータ削除を要求」を扱っています。",
-          "アムステルダムの製品データ企業であるIcecatは、OpenAIに対して1億5,500万ユーロの損害賠償請求訴訟を起こし、ChatGPTのトレーニングモデルから自社のデータを削除するよう求めています。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+          "この記事は「Qwen4-35B-A3B」を扱っています。",
+          "huggingface.coが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+        ]
+      },
+      {
+        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+        "points": 73,
+        "comments": 69,
+        "author": "bobbitybobob",
+        "createdAt": "2026-12-03T20:30:54Z",
+        "domain": "axel-labs.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "RTX 4090 1台で動作する、変更なしの748B DeepSeek-v4.1-Flash",
+        "summaryJa": "この記事は「RTX 4090 1台で動作する、変更なしの748B DeepSeek-v4.1-Flash」を扱っています。7,480億パラメータの完全なモデルを、リリース時の精度で、1台のマシン上のAxel Engineで実行。マシンには24 GBのRTX 4090が1基とCPUソケットが1つ搭載されています。",
+        "keyPoints": [
+          "この記事は「RTX 4090 1台で動作する、変更なしの748B DeepSeek-v4.1-Flash」を扱っています。",
+          "7,480億パラメータの完全なモデルを、リリース時の精度で、1台のマシン上のAxel Engineで実行。",
+          "マシンには24 GBのRTX 4090が1基とCPUソケットが1つ搭載されています。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-03T17:15:36.328Z",
+    "fetchedAt": "2026-12-04T09:39:03.825Z",
     "mock": false
   },
   "xTrends": {
-    "items": [
-      {
-        "topic": "OpenAI",
-        "locationLabel": "米国",
-        "bestRank": 27,
-        "appearances": 10,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-03T17:15:36.127Z",
-        "url": "https://x.com/search?q=OpenAI&src=typed_query&f=live",
-        "articleTitle": "Anthropic and OpenAI should release their secret internal models",
-        "articleTitleJa": "AnthropicとOpenAIは、秘密の社内モデルを公開すべきである",
-        "articleUrl": "https://www.dwarkesh.com/p/no-internal-external-gap",
-        "articleSource": "dwarkesh.com",
-        "articlePublishedAt": "2026-12-02T20:28:54Z",
-        "summaryJa": "アモデイ氏、透明性を求めるなら、AnthropicとOpenAIのペースを求めるなら、連携を求めるなら、このゲートに来てください。アモデイ氏、このゲートを開けてください！アモデイ氏、この壁を壊してください！",
-        "translationVersion": 3
-      }
-    ],
-    "fetchedAt": "2026-12-03T17:15:36.328Z",
+    "items": [],
+    "fetchedAt": "2026-12-04T09:39:03.824Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-03T17:15:39.958Z"
+    "articleFetchedAt": "2026-12-04T09:39:03.960Z"
   }
 }
