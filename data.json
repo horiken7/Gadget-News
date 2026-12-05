@@ -2,23 +2,24 @@
   "news": {
     "items": [
       {
-        "title": "Claude still falls for old jailbreak exploits",
-        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-        "points": 121,
-        "comments": 218,
-        "author": "speckx",
-        "createdAt": "2026-12-04T18:03:19Z",
-        "domain": "spectrum.ieee.org",
-        "sourceType": "hn",
-        "category": "AIモデル",
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "points": 133,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-05T20:22:40.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIニュース",
         "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Claudeは今でも古い脱獄エクスプロイトに引っかかる",
-        "summaryJa": "この記事は「Claudeは今でも古い脱獄エクスプロイトに引っかかる」を扱っています。AI大手は、チャットボットに存在する脆弱性に関する報告に反応していないようです。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "OpenAIとAnthropicは、新たに発見された暗号技術の脆弱性が「差し迫った脅威ではない」と述べています",
+        "summaryJa": "この記事は「OpenAIとAnthropicは、新たに発見された暗号技術の脆弱性が「差し迫った脅威ではない」と述べています」を扱っています。OpenAIとAnthropicは、連邦保安機関の警戒心を煽ったと思われる最近の研究について議論する共同声明を発表しました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Claudeは今でも古い脱獄エクスプロイトに引っかかる」を扱っています。",
-          "AI大手は、チャットボットに存在する脆弱性に関する報告に反応していないようです。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+          "この記事は「OpenAIとAnthropicは、新たに発見された暗号技術の脆弱性が「差し迫った脅威ではない」と述べています」を扱っています。",
+          "OpenAIとAnthropicは、連邦保安機関の警戒心を煽ったと思われる最近の研究について議論する共同声明を発表しました。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
@@ -35,39 +36,18 @@
         "category": "研究",
         "impact": "高",
         "titleJa": "OpenAIが独立評価者の活動を制限していると、Apollo Researchの幹部が語る",
-        "summaryJa": "この記事は「OpenAIが独立評価者の活動を制限していると、Apollo Researchの幹部が語る」を扱っています。OpenAIがラボで実施している独立評価者の受け入れに関するパイロットプログラムは、すでに苦情が出ています。一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。",
+        "summaryJa": "この記事は「OpenAIが独立評価者の活動を制限していると、Apollo Researchの幹部が語る」を扱っています。OpenAIがラボで実施している独立評価者の受け入れに関するパイロットプログラムは、すでに苦情が寄せられています。一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。",
         "keyPoints": [
           "この記事は「OpenAIが独立評価者の活動を制限していると、Apollo Researchの幹部が語る」を扱っています。",
-          "OpenAIがラボで実施している独立評価者の受け入れに関するパイロットプログラムは、すでに苦情が出ています。",
+          "OpenAIがラボで実施している独立評価者の受け入れに関するパイロットプログラムは、すでに苦情が寄せられています。",
           "一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。"
-        ]
-      },
-      {
-        "title": "The biggest obstacle to runaway AI is paying for compute",
-        "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-        "points": 107,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-04T13:00:00.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIニュース",
-        "impact": "高",
-        "titleJa": "AIの急激な発展を妨げる最大の障害は、計算コストです。",
-        "summaryJa": "この記事は「AIの急激な発展を妨げる最大の障害は、計算コストです。」を扱っています。AIエージェントが制御不能な形で拡散するのを妨げているのは、意外にもごくありふれた障害かもしれません。それは、エージェントが生き残るために必要なコンピューティングパワーを見つけて、その対価を支払うことです。",
-        "keyPoints": [
-          "この記事は「AIの急激な発展を妨げる最大の障害は、計算コストです。",
-          "AIエージェントが制御不能な形で拡散するのを妨げているのは、意外にもごくありふれた障害かもしれません。",
-          "それは、エージェントが生き残るために必要なコンピューティングパワーを見つけて、その対価を支払うことです。"
         ]
       },
       {
         "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
         "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
         "points": 101,
-        "comments": 132,
+        "comments": 155,
         "author": "xhevahir",
         "createdAt": "2026-12-05T01:56:13Z",
         "domain": "github.com",
@@ -87,7 +67,7 @@
         "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
         "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
         "points": 101,
-        "comments": 37,
+        "comments": 51,
         "author": "shinryuu",
         "createdAt": "2026-12-04T22:01:24Z",
         "domain": "newscientist.com",
@@ -102,9 +82,29 @@
           "newscientist.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "研究・実装面では、手法の新しさ、再現性、既存モデルとの差分が見るべき点です。"
         ]
+      },
+      {
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "points": 73,
+        "comments": 404,
+        "author": "maplet",
+        "createdAt": "2026-12-05T00:32:42Z",
+        "domain": "echo.ls",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "私から指示しなくても、OpenAI Dotが発見してくれました。",
+        "summaryJa": "この記事は「私から指示しなくても、OpenAI Dotが発見してくれました。」を扱っています。echo.lsが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "keyPoints": [
+          "この記事は「私から指示しなくても、OpenAI Dotが発見してくれました。",
+          "echo.lsが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+        ]
       }
     ],
-    "fetchedAt": "2026-12-05T11:51:52.482Z",
+    "fetchedAt": "2026-12-05T20:25:52.626Z",
     "mock": false
   },
   "xTrends": {
@@ -112,80 +112,26 @@
       {
         "topic": "Teamily AI 700K",
         "locationLabel": "米国",
-        "bestRank": 1,
-        "appearances": 9,
+        "bestRank": 5,
+        "appearances": 1,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-05T11:51:52.342Z",
+        "observedAt": "2026-12-05T20:25:52.518Z",
         "url": "https://x.com/search?q=Teamily%20AI%20700K&src=typed_query&f=live",
         "articleTitle": "Teamily AI 700K",
         "articleTitleJa": "公開トレンド: Teamily AI 700K",
         "articleUrl": "https://trends24.in/united-states/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-05T11:51:52.342Z",
-        "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
-        "translationVersion": 3,
-        "articleFallback": true
-      },
-      {
-        "topic": "Teamily AI Referral Program",
-        "locationLabel": "米国",
-        "bestRank": 17,
-        "appearances": 4,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-05T11:51:52.342Z",
-        "url": "https://x.com/search?q=Teamily%20AI%20Referral%20Program&src=typed_query&f=live",
-        "articleTitle": "Teamily AI Referral Program",
-        "articleTitleJa": "公開トレンド: Teamily AI Referral Program",
-        "articleUrl": "https://trends24.in/united-states/",
-        "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-05T11:51:52.342Z",
-        "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
-        "translationVersion": 3,
-        "articleFallback": true
-      },
-      {
-        "topic": "Teamily AI Holiday Sale",
-        "locationLabel": "米国",
-        "bestRank": 22,
-        "appearances": 4,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-05T11:51:52.342Z",
-        "url": "https://x.com/search?q=Teamily%20AI%20Holiday%20Sale&src=typed_query&f=live",
-        "articleTitle": "Teamily AI Holiday Sale",
-        "articleTitleJa": "公開トレンド: Teamily AI Holiday Sale",
-        "articleUrl": "https://trends24.in/united-states/",
-        "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-05T11:51:52.342Z",
-        "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
-        "translationVersion": 3,
-        "articleFallback": true
-      },
-      {
-        "topic": "Teamily AI Edu Program",
-        "locationLabel": "米国",
-        "bestRank": 26,
-        "appearances": 4,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-05T11:51:52.342Z",
-        "url": "https://x.com/search?q=Teamily%20AI%20Edu%20Program&src=typed_query&f=live",
-        "articleTitle": "Teamily AI Edu Program",
-        "articleTitleJa": "公開トレンド: Teamily AI Edu Program",
-        "articleUrl": "https://trends24.in/united-states/",
-        "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-05T11:51:52.342Z",
+        "articlePublishedAt": "2026-12-05T20:25:52.518Z",
         "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
       }
     ],
-    "fetchedAt": "2026-12-05T11:51:52.482Z",
+    "fetchedAt": "2026-12-05T20:25:52.626Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-05T11:51:53.418Z"
+    "articleFetchedAt": "2026-12-05T20:25:52.951Z"
   }
 }
