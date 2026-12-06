@@ -14,12 +14,33 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "OpenAIとAnthropicは、新たに発見された暗号化の脆弱性が「差し迫った脅威ではない」と述べています",
-        "summaryJa": "この記事は「OpenAIとAnthropicは、新たに発見された暗号化の脆弱性が「差し迫った脅威ではない」と述べています」を扱っています。OpenAIとAnthropicは、連邦保安機関で警鐘を鳴らしたと思われる最近の研究について議論する共同声明を発表しました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "AIニュース: OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "summaryJa": "この記事は「OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「OpenAIとAnthropicは、新たに発見された暗号化の脆弱性が「差し迫った脅威ではない」と述べています」を扱っています。",
-          "OpenAIとAnthropicは、連邦保安機関で警鐘を鳴らしたと思われる最近の研究について議論する共同声明を発表しました。",
+          "この記事は「OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’」を扱っています。",
+          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "Claude Coke : Prevent Automated Crime by Agents",
+        "url": "https://ghollbeck.github.io/claude-coke-blog/",
+        "points": 81,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-06T04:15:00Z",
+        "domain": "ghollbeck.github.io",
+        "sourceType": "gdelt",
+        "sourceLabel": "GDELT",
+        "category": "AIモデル",
+        "impact": "中",
+        "newsLens": "技術",
+        "titleJa": "AIニュース: Claude Coke : Prevent Automated Crime by Agents",
+        "summaryJa": "この記事は「Claude Coke : Prevent Automated Crime by Agents」を扱っています。ghollbeck.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「Claude Coke : Prevent Automated Crime by Agents」を扱っています。",
+          "ghollbeck.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       },
       {
@@ -35,11 +56,11 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "中",
-        "titleJa": "YouTubeが「完全AI生成」楽曲のサブスクリプションからの分配金をカットすると発表",
-        "summaryJa": "この記事は「YouTubeが「完全AI生成」楽曲のサブスクリプションからの分配金をカットすると発表」を扱っています。YouTubeは、AI生成音楽の削除や完全な収益化停止には至っていません。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "AIニュース: YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "summaryJa": "この記事は「YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「YouTubeが「完全AI生成」楽曲のサブスクリプションからの分配金をカットすると発表」を扱っています。",
-          "YouTubeは、AI生成音楽の削除や完全な収益化停止には至っていません。",
+          "この記事は「YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts」を扱っています。",
+          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
@@ -47,7 +68,7 @@
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
         "points": 73,
-        "comments": 666,
+        "comments": 751,
         "author": "aghuang",
         "createdAt": "2026-12-05T17:22:31Z",
         "domain": "anthropic.com",
@@ -55,10 +76,10 @@
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "暗号技術の最近の進歩に関するAnthropicとOpenAIの共同声明",
-        "summaryJa": "この記事は「暗号技術の最近の進歩に関するAnthropicとOpenAIの共同声明」を扱っています。anthropic.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "AIニュース: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "summaryJa": "この記事は「Joint statement from Anthropic and OpenAI on recent advances in cryptography」を扱っています。anthropic.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「暗号技術の最近の進歩に関するAnthropicとOpenAIの共同声明」を扱っています。",
+          "この記事は「Joint statement from Anthropic and OpenAI on recent advances in cryptography」を扱っています。",
           "anthropic.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
@@ -67,7 +88,7 @@
         "title": "Anthropic is not living up to its ideals",
         "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
         "points": 73,
-        "comments": 189,
+        "comments": 240,
         "author": "eatitraw",
         "createdAt": "2026-12-05T20:43:01Z",
         "domain": "lesswrong.com",
@@ -75,36 +96,16 @@
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "Anthropicは自社の理想を実現できていない",
-        "summaryJa": "この記事は「Anthropicは自社の理想を実現できていない」を扱っています。私は、Anthropicがそのリーダーたちが表明している世界観に沿った理性的な行動を取っていないこと、Anthropicが…についてSubstackの記事を書きました。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "AIニュース: Anthropic is not living up to its ideals",
+        "summaryJa": "この記事は「Anthropic is not living up to its ideals」を扱っています。lesswrong.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「Anthropicは自社の理想を実現できていない」を扱っています。",
-          "私は、Anthropicがそのリーダーたちが表明している世界観に沿った理性的な行動を取っていないこと、Anthropicが…についてSubstackの記事を書きました。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
-        ]
-      },
-      {
-        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-        "points": 73,
-        "comments": 55,
-        "author": "gnabgib",
-        "createdAt": "2026-12-05T21:20:56Z",
-        "domain": "latinamericanpost.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "ブラジルがYouTubeの偽のAI医師に対してGoogleに請求書を送付",
-        "summaryJa": "この記事は「ブラジルがYouTubeの偽のAI医師に対してGoogleに請求書を送付」を扱っています。latinamericanpost.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
-        "keyPoints": [
-          "この記事は「ブラジルがYouTubeの偽のAI医師に対してGoogleに請求書を送付」を扱っています。",
-          "latinamericanpost.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "この記事は「Anthropic is not living up to its ideals」を扱っています。",
+          "lesswrong.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-06T02:18:58.291Z",
+    "fetchedAt": "2026-12-06T11:48:40.374Z",
     "mock": false
   },
   "xTrends": {
@@ -116,22 +117,22 @@
         "appearances": 2,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/australia/",
-        "observedAt": "2026-12-06T02:18:58.163Z",
+        "observedAt": "2026-12-06T11:48:40.346Z",
         "url": "https://x.com/search?q=OpenAI%20and%20Anthropic&src=typed_query&f=live",
         "articleTitle": "OpenAI and Anthropic",
         "articleTitleJa": "公開トレンド: OpenAI and Anthropic",
         "articleUrl": "https://trends24.in/australia/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-06T02:18:58.163Z",
+        "articlePublishedAt": "2026-12-06T11:48:40.346Z",
         "summaryJa": "豪州のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
       }
     ],
-    "fetchedAt": "2026-12-06T02:18:58.291Z",
+    "fetchedAt": "2026-12-06T11:48:40.374Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-06T02:19:01.310Z"
+    "articleFetchedAt": "2026-12-06T11:48:41.469Z"
   }
 }
