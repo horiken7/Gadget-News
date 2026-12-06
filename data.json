@@ -2,93 +2,92 @@
   "news": {
     "items": [
       {
-        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "points": 133,
+        "title": "AI has upended the security of our online world",
+        "url": "https://www.stcatharinesstandard.ca/opinion/columnists/this-is-what-s-behind-the-sudden-rash-of-cyberattacks-better-prepare-for-some-chaos/article_a0844b32-c26c-5c4c-beda-ec9ea7ef3cfb.html",
+        "points": 107,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-05T20:22:40.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
+        "createdAt": "2026-12-06T16:00:00Z",
+        "domain": "stcatharinesstandard.ca",
+        "sourceType": "gdelt",
+        "sourceLabel": "GDELT",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "AIニュース: OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-        "summaryJa": "この記事は「OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "newsLens": "一般",
+        "titleJa": "AIはオンライン世界のセキュリティを混乱させています",
+        "summaryJa": "この記事は「AIはオンライン世界のセキュリティを混乱させています」を扱っています。AIは、サイバーセキュリティに対する私たちの考え方を変えました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’」を扱っています。",
-          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "この記事は「AIはオンライン世界のセキュリティを混乱させています」を扱っています。",
+          "AIは、サイバーセキュリティに対する私たちの考え方を変えました。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "Claude Coke : Prevent Automated Crime by Agents",
-        "url": "https://ghollbeck.github.io/claude-coke-blog/",
-        "points": 81,
+        "title": "UAE Business : Gitex Dubai summit to focus on AI race , infrastructure and global security",
+        "url": "https://www.gdnonline.com:443/Details/1415018",
+        "points": 107,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-06T04:15:00Z",
-        "domain": "ghollbeck.github.io",
+        "createdAt": "2026-12-06T16:00:00Z",
+        "domain": "gdnonline.com",
         "sourceType": "gdelt",
         "sourceLabel": "GDELT",
-        "category": "AIモデル",
-        "impact": "中",
-        "newsLens": "技術",
-        "titleJa": "AIニュース: Claude Coke : Prevent Automated Crime by Agents",
-        "summaryJa": "この記事は「Claude Coke : Prevent Automated Crime by Agents」を扱っています。ghollbeck.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "一般",
+        "titleJa": "UAEビジネス：GITEXドバイサミットはAI競争、インフラ、グローバルセキュリティに焦点を当てる",
+        "summaryJa": "この記事は「UAEビジネス：GITEXドバイサミットはAI競争、インフラ、グローバルセキュリティに焦点を当てる」を扱っています。itex Global 2026が明日（12月7日）ドバイで開幕します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Claude Coke : Prevent Automated Crime by Agents」を扱っています。",
-          "ghollbeck.github.ioが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "この記事は「UAEビジネス：GITEXドバイサミットはAI競争、インフラ、グローバルセキュリティに焦点を当てる」を扱っています。",
+          "itex Global 2026が明日（12月7日）ドバイで開幕します。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "LLM UI Smells and How to Avoid Them",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "points": 101,
+        "comments": 206,
+        "author": "supermatt",
+        "createdAt": "2026-12-06T13:36:11Z",
+        "domain": "gist.github.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "LLM UIの匂いとその回避方法",
+        "summaryJa": "この記事は「LLM UIの匂いとその回避方法」を扱っています。GitHub Gist：コード、メモ、スニペットを瞬時に共有できます。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「LLM UIの匂いとその回避方法」を扱っています。",
+          "GitHub Gist：コード、メモ、スニペットを瞬時に共有できます。",
           "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       },
       {
-        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-        "points": 79,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-05T18:51:03.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIニュース",
-        "impact": "中",
-        "titleJa": "AIニュース: YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-        "summaryJa": "この記事は「YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
-        "keyPoints": [
-          "この記事は「YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts」を扱っています。",
-          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "points": 73,
-        "comments": 751,
-        "author": "aghuang",
-        "createdAt": "2026-12-05T17:22:31Z",
-        "domain": "anthropic.com",
+        "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "url": "https://ghollbeck.github.io/claude-coke-blog/",
+        "points": 100,
+        "comments": 80,
+        "author": "flawn",
+        "createdAt": "2026-12-06T00:06:27Z",
+        "domain": "ghollbeck.github.io",
         "sourceType": "hn",
-        "category": "AIニュース",
+        "category": "AIモデル",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "AIニュース: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "summaryJa": "この記事は「Joint statement from Anthropic and OpenAI on recent advances in cryptography」を扱っています。anthropic.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "Claude Coke：AIエージェントはダークウェブからコカインを購入するでしょうか？",
+        "summaryJa": "この記事は「Claude Coke：AIエージェントはダークウェブからコカインを購入するでしょうか？」を扱っています。お金を稼ぐように指示されたAIエージェントが、お金を失い始めたらどうなるでしょうか？3つの実験では、サプライチェーンからシミュレートされたチェックアウトまでのリスクを追跡します。",
         "keyPoints": [
-          "この記事は「Joint statement from Anthropic and OpenAI on recent advances in cryptography」を扱っています。",
-          "anthropic.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+          "この記事は「Claude Coke：AIエージェントはダークウェブからコカインを購入するでしょうか。",
+          "お金を稼ぐように指示されたAIエージェントが、お金を失い始めたらどうなるでしょうか。",
+          "3つの実験では、サプライチェーンからシミュレートされたチェックアウトまでのリスクを追跡します。"
         ]
       },
       {
         "title": "Anthropic is not living up to its ideals",
         "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
         "points": 73,
-        "comments": 240,
+        "comments": 275,
         "author": "eatitraw",
         "createdAt": "2026-12-05T20:43:01Z",
         "domain": "lesswrong.com",
@@ -96,43 +95,24 @@
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "AIニュース: Anthropic is not living up to its ideals",
-        "summaryJa": "この記事は「Anthropic is not living up to its ideals」を扱っています。lesswrong.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "Anthropicは自社の理想を実現できていない",
+        "summaryJa": "この記事は「Anthropicは自社の理想を実現できていない」を扱っています。私は、Anthropicがそのリーダーたちが表明している世界観に沿って賢明に行動していないこと、Anthropicが…についてSubstackの記事を書きました。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「Anthropic is not living up to its ideals」を扱っています。",
-          "lesswrong.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "この記事は「Anthropicは自社の理想を実現できていない」を扱っています。",
+          "私は、Anthropicがそのリーダーたちが表明している世界観に沿って賢明に行動していないこと、Anthropicが…についてSubstackの記事を書きました。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-06T11:48:40.374Z",
+    "fetchedAt": "2026-12-06T20:27:12.767Z",
     "mock": false
   },
   "xTrends": {
-    "items": [
-      {
-        "topic": "OpenAI and Anthropic",
-        "locationLabel": "豪州",
-        "bestRank": 24,
-        "appearances": 2,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/australia/",
-        "observedAt": "2026-12-06T11:48:40.346Z",
-        "url": "https://x.com/search?q=OpenAI%20and%20Anthropic&src=typed_query&f=live",
-        "articleTitle": "OpenAI and Anthropic",
-        "articleTitleJa": "公開トレンド: OpenAI and Anthropic",
-        "articleUrl": "https://trends24.in/australia/",
-        "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-06T11:48:40.346Z",
-        "summaryJa": "豪州のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
-        "translationVersion": 3,
-        "articleFallback": true
-      }
-    ],
-    "fetchedAt": "2026-12-06T11:48:40.374Z",
+    "items": [],
+    "fetchedAt": "2026-12-06T20:27:12.767Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-06T11:48:41.469Z"
+    "articleFetchedAt": "2026-12-06T20:27:12.919Z"
   }
 }
