@@ -5,7 +5,7 @@
         "title": "LLM UI smells and how to avoid them",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
         "points": 101,
-        "comments": 283,
+        "comments": 321,
         "author": "supermatt",
         "createdAt": "2026-12-06T13:36:11Z",
         "domain": "gist.github.com",
@@ -14,31 +14,51 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "LLM UIの悪臭とそれを回避する方法",
-        "summaryJa": "この記事は「LLM UIの悪臭とそれを回避する方法」を扱っています。GitHub Gist：コード、メモ、スニペットを瞬時に共有できます。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "summaryJa": "この記事は「LLM UIの悪臭とそれを回避する方法」を扱っています。GitHub Gist：コード、メモ、スニペットを瞬時に共有。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
           "この記事は「LLM UIの悪臭とそれを回避する方法」を扱っています。",
-          "GitHub Gist：コード、メモ、スニペットを瞬時に共有できます。",
+          "GitHub Gist：コード、メモ、スニペットを瞬時に共有。",
           "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       },
       {
-        "title": "NSA weighing restrictions on AI-powered cryptography work",
-        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-        "points": 93,
-        "comments": 125,
-        "author": "m-hodges",
-        "createdAt": "2026-12-06T20:29:13Z",
-        "domain": "reuters.com",
+        "title": "Learnings from running an LLM honeypot network",
+        "url": "https://vectoral.com/blog/llm-honeypot-network",
+        "points": 96,
+        "comments": 20,
+        "author": "konnora",
+        "createdAt": "2026-12-06T20:02:17Z",
+        "domain": "vectoral.com",
         "sourceType": "hn",
-        "category": "AIニュース",
+        "category": "AIモデル",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "NSAがAIを活用した暗号化作業の制限を検討",
-        "summaryJa": "この記事は「NSAがAIを活用した暗号化作業の制限を検討」を扱っています。reuters.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "LLMハニーポットネットワークの運用から得られた教訓",
+        "summaryJa": "この記事は「LLMハニーポットネットワークの運用から得られた教訓」を扱っています。当社は、不正行為検出エンジンにデータを供給するために、14台のデコイLLMサーバーをインターネット上に設置しました。4週間で、11,312件のアドレスから426,832件のリクエストを受け取りました。",
         "keyPoints": [
-          "この記事は「NSAがAIを活用した暗号化作業の制限を検討」を扱っています。",
-          "reuters.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+          "この記事は「LLMハニーポットネットワークの運用から得られた教訓」を扱っています。",
+          "当社は、不正行為検出エンジンにデータを供給するために、14台のデコイLLMサーバーをインターネット上に設置しました。",
+          "4週間で、11,312件のアドレスから426,832件のリクエストを受け取りました。"
+        ]
+      },
+      {
+        "title": "Mid-conversation system instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "points": 94,
+        "comments": 31,
+        "author": "gmays",
+        "createdAt": "2026-12-06T17:08:35Z",
+        "domain": "blog.google",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Gemini APIにおける会話中のシステム指示",
+        "summaryJa": "この記事は「Gemini APIにおける会話中のシステム指示」を扱っています。プロンプトキャッシュを維持しながら、会話の途中でシステムの説明とツールを更新します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「Gemini APIにおける会話中のシステム指示」を扱っています。",
+          "プロンプトキャッシュを維持しながら、会話の途中でシステムの説明とツールを更新します。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       },
       {
@@ -54,32 +74,12 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "PangramのCEOが「AI検出ツールが『完璧』であるかのように『見せかけるべきではない』」と発言",
-        "summaryJa": "この記事は「PangramのCEOが「AI検出ツールが『完璧』であるかのように『見せかけるべきではない』」と発言」を扱っています。PangramのCEOであるマックス・スペロ氏でさえ、スタートアップのAI検出ツールを「絶対確実」とみなすのは間違いだと考えています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "PangramのCEOが語る「AI検出ツールが『絶対確実』であるかのように振る舞ってはならない」",
+        "summaryJa": "この記事は「PangramのCEOが語る「AI検出ツールが『絶対確実』であるかのように振る舞ってはならない」」を扱っています。PangramのCEOであるマックス・スペロ氏でさえ、スタートアップ企業のAI検出ツールを「絶対確実」とみなすのは間違いだと考えています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「PangramのCEOが「AI検出ツールが『完璧』であるかのように『見せかけるべきではない』」と発言」を扱っています。",
-          "PangramのCEOであるマックス・スペロ氏でさえ、スタートアップのAI検出ツールを「絶対確実」とみなすのは間違いだと考えています。",
+          "この記事は「PangramのCEOが語る「AI検出ツールが『絶対確実』であるかのように振る舞ってはならない」」を扱っています。",
+          "PangramのCEOであるマックス・スペロ氏でさえ、スタートアップ企業のAI検出ツールを「絶対確実」とみなすのは間違いだと考えています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "points": 73,
-        "comments": 193,
-        "author": "Noaidi",
-        "createdAt": "2026-12-06T14:46:23Z",
-        "domain": "twitter.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "OpenAIのCFOが「30億ドルの広告掲載率」を1日で年率換算したことを明かす",
-        "summaryJa": "この記事は「OpenAIのCFOが「30億ドルの広告掲載率」を1日で年率換算したことを明かす」を扱っています。🚨 OpenAIのCFOが、WSJに伝えた「30億ドルの広告掲載率」は、文字通り1日、つまりサイバーマンデーの年間換算額だったことを明らかにしました💀。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
-        "keyPoints": [
-          "この記事は「OpenAIのCFOが「30億ドルの広告掲載率」を1日で年率換算したことを明かす」を扱っています。",
-          "🚨 OpenAIのCFOが、WSJに伝えた「30億ドルの広告掲載率」は、文字通り1日、つまりサイバーマンデーの年間換算額だったことを明らかにしました💀。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       },
       {
@@ -96,23 +96,23 @@
         "category": "AIニュース",
         "impact": "低",
         "titleJa": "Vibe-codingスタートアップのAnythingが、1億ドルの評価額に達してから1年後にAIアプリビルダーを閉鎖",
-        "summaryJa": "この記事は「Vibe-codingスタートアップのAnythingが、1億ドルの評価額に達してから1年後にAIアプリビルダーを閉鎖」を扱っています。Anythingは、アプリ構築を行っている顧客に対し、競合のReplitへの移行を推奨しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "summaryJa": "この記事は「Vibe-codingスタートアップのAnythingが、1億ドルの評価額に達してから1年後にAIアプリビルダーを閉鎖」を扱っています。Anythingは、アプリ構築を行っている顧客に競合のReplitへの移行を推奨しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
           "この記事は「Vibe-codingスタートアップのAnythingが、1億ドルの評価額に達してから1年後にAIアプリビルダーを閉鎖」を扱っています。",
-          "Anythingは、アプリ構築を行っている顧客に対し、競合のReplitへの移行を推奨しています。",
+          "Anythingは、アプリ構築を行っている顧客に競合のReplitへの移行を推奨しています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-07T02:30:56.354Z",
+    "fetchedAt": "2026-12-07T13:14:09.791Z",
     "mock": false
   },
   "xTrends": {
     "items": [],
-    "fetchedAt": "2026-12-07T02:30:56.354Z",
+    "fetchedAt": "2026-12-07T13:14:09.791Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-07T02:30:56.561Z"
+    "articleFetchedAt": "2026-12-07T13:14:09.886Z"
   }
 }
