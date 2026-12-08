@@ -23,132 +23,96 @@
         ]
       },
       {
-        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-        "url": "https://news.ycombinator.com/item?id=50796504",
+        "title": "Ask HN: I'm Burned Out",
+        "url": "https://news.ycombinator.com/item?id=50808749",
         "points": 121,
-        "comments": 216,
-        "author": "nonethewiser",
-        "createdAt": "2026-12-07T15:39:06Z",
+        "comments": 133,
+        "author": "allanmacgregor",
+        "createdAt": "2026-12-08T14:25:02Z",
         "domain": "news.ycombinator.com",
         "sourceType": "hn",
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "HNに質問：AIの「スキル」は無関係ですか？",
-        "summaryJa": "この記事は「HNに質問：AIの「スキル」は無関係ですか？」を扱っています。先月、職場ではいくつかの情報共有セッションがあり、さまざまな目的のためのAIワークフローについて話し合いました。そして、私はますます、AIスキルは無関係である、あるいは実際には存在すらしないのではないかと考えるようになりました。",
+        "titleJa": "HNに質問：私は燃え尽きています",
+        "summaryJa": "この記事は「HNに質問：私は燃え尽きています」を扱っています。AI、エージェント的コーディング、最先端モデルによって可能になるすべてのことに、同じようにワクワクしていると言っても、私だけではないと思います。少なくとも、そう思いたくありません。",
         "keyPoints": [
-          "この記事は「HNに質問：AIの「スキル」は無関係ですか。",
-          "先月、職場ではいくつかの情報共有セッションがあり、さまざまな目的のためのAIワークフローについて話し合いました。",
-          "そして、私はますます、AIスキルは無関係である、あるいは実際には存在すらしないのではないかと考えるようになりました。"
+          "この記事は「HNに質問：私は燃え尽きています」を扱っています。",
+          "AI、エージェント的コーディング、最先端モデルによって可能になるすべてのことに、同じようにワクワクしていると言っても、私だけではないと思います。",
+          "少なくとも、そう思いたくありません。"
         ]
       },
       {
-        "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-        "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-        "points": 105,
+        "title": "Nori launches an AI agent to help families manage their everyday lives",
+        "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+        "points": 107,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-07T15:47:33.000Z",
+        "createdAt": "2026-12-08T16:00:00.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
+        "category": "AIニュース",
+        "impact": "高",
+        "titleJa": "Noriが、家族の日常生活をサポートするAIエージェントをリリース",
+        "summaryJa": "この記事は「Noriが、家族の日常生活をサポートするAIエージェントをリリース」を扱っています。SuperNoriは、食事の計画、食料品の注文、電話のかけ方、家族の書類の整理などを行うことができます。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「Noriが、家族の日常生活をサポートするAIエージェントをリリース」を扱っています。",
+          "SuperNoriは、食事の計画、食料品の注文、電話のかけ方、家族の書類の整理などを行うことができます。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "Local LLM Development is here?",
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+        "points": 91,
+        "comments": 137,
+        "author": "mpweiher",
+        "createdAt": "2026-12-08T11:43:29Z",
+        "domain": "blog.klabbet.com",
+        "sourceType": "hn",
         "category": "AIモデル",
         "impact": "高",
-        "titleJa": "OpenAIが学校銃撃事件の訴訟を棄却しようとしている。裁判官はChatGPTの会話を非公開にする申し立てを却下",
-        "summaryJa": "この記事は「OpenAIが学校銃撃事件の訴訟を棄却しようとしている。裁判官はChatGPTの会話を非公開にする申し立てを却下」を扱っています。OpenAIは、タンブラー・リッジの学校銃撃事件に関する訴訟の棄却を求めており、連邦裁判官がChatGPTの会話の一部を非公開とする同社の申し立てを却下してから数日後、法的責任を否定しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "newsLens": "技術",
+        "titleJa": "ローカルLLMの開発がここに？",
+        "summaryJa": "この記事は「ローカルLLMの開発がここに？」を扱っています。Qwen4のリリースと、FrontierではなくローカルAIを実行することに関するベンチマークと考察。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
-          "この記事は「OpenAIが学校銃撃事件の訴訟を棄却しようとしている。",
-          "裁判官はChatGPTの会話を非公開にする申し立てを却下」を扱っています。",
-          "OpenAIは、タンブラー・リッジの学校銃撃事件に関する訴訟の棄却を求めており、連邦裁判官がChatGPTの会話の一部を非公開とする同社の申し立てを却下してから数日後、法的責任を否定しています。"
+          "この記事は「ローカルLLMの開発がここに。",
+          "Qwen4のリリースと、FrontierではなくローカルAIを実行することに関するベンチマークと考察。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       },
       {
-        "title": "Ask HN: Is learning a waste of time?",
-        "url": "https://news.ycombinator.com/item?id=50797973",
-        "points": 93,
-        "comments": 407,
-        "author": "dylanhouli",
-        "createdAt": "2026-12-07T17:37:36Z",
-        "domain": "news.ycombinator.com",
+        "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "url": "https://getfrostbyte.dev/?via=hn",
+        "points": 82,
+        "comments": 35,
+        "author": "Skyfall106",
+        "createdAt": "2026-12-07T23:38:36Z",
+        "domain": "getfrostbyte.dev",
         "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
+        "category": "AIモデル",
+        "impact": "低",
         "newsLens": "技術",
-        "titleJa": "HNに質問：学習は時間の無駄ですか？",
-        "summaryJa": "この記事は「HNに質問：学習は時間の無駄ですか？」を扱っています。私は過去3年ほど、約3,100時間を費やして、ずっと存在してほしいと思っていたタイムトラッカーを開発してきました。アプリに組み込んだタイマーの小さなデザインに満足していたので、Redditで共有しました。",
+        "titleJa": "Show HN：Frostbyte – あなたとClaude Codeのための軽量なLinearの代替ツール",
+        "summaryJa": "この記事は「Show HN：Frostbyte – あなたとClaude Codeのための軽量なLinearの代替ツール」を扱っています。13歳の頃からアプリの構築と計画に取り組んできました（現在は22歳です）。Trello、Notion、Linear、その他いくつかのツールを試してみましたが、どれも自分の考えを実際に形にするのに本当に役立つものは見つかりませんでした。",
         "keyPoints": [
-          "この記事は「HNに質問：学習は時間の無駄ですか。",
-          "私は過去3年ほど、約3,100時間を費やして、ずっと存在してほしいと思っていたタイムトラッカーを開発してきました。",
-          "アプリに組み込んだタイマーの小さなデザインに満足していたので、Redditで共有しました。"
-        ]
-      },
-      {
-        "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-        "points": 73,
-        "comments": 98,
-        "author": "fbrusch",
-        "createdAt": "2026-12-07T07:08:03Z",
-        "domain": "vitalik.eth.limo",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "AIの数学とは：サブn-ログ-n乗算アルゴリズムを掘り下げる",
-        "summaryJa": "この記事は「AIの数学とは：サブn-ログ-n乗算アルゴリズムを掘り下げる」を扱っています。vitalik.eth.limoが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
-        "keyPoints": [
-          "この記事は「AIの数学とは：サブn-ログ-n乗算アルゴリズムを掘り下げる」を扱っています。",
-          "vitalik.eth.limoが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+          "この記事は「Show HN：Frostbyte – あなたとClaude Codeのための軽量なLinearの代替ツール」を扱っています。",
+          "13歳の頃からアプリの構築と計画に取り組んできました（現在は22歳です）。",
+          "Trello、Notion、Linear、その他いくつかのツールを試してみましたが、どれも自分の考えを実際に形にするのに本当に役立つものは見つかりませんでした。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-08T04:20:19.467Z",
+    "fetchedAt": "2026-12-08T18:15:52.968Z",
     "mock": false
   },
   "xTrends": {
-    "items": [
-      {
-        "topic": "Grok University",
-        "locationLabel": "米国",
-        "bestRank": 36,
-        "appearances": 4,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-08T04:20:19.252Z",
-        "url": "https://x.com/search?q=Grok%20University&src=typed_query&f=live",
-        "articleTitle": "Grok University",
-        "articleTitleJa": "公開トレンド: Grok University",
-        "articleUrl": "https://trends24.in/united-states/",
-        "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-08T04:20:19.252Z",
-        "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
-        "translationVersion": 3,
-        "articleFallback": true
-      },
-      {
-        "topic": "AI Miners",
-        "locationLabel": "米国",
-        "bestRank": 41,
-        "appearances": 2,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-08T04:20:19.252Z",
-        "url": "https://x.com/search?q=AI%20Miners&src=typed_query&f=live",
-        "articleTitle": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
-        "articleTitleJa": "Character.AIが210万件の未成年者アカウントのチャットをオークションにかける。42人の司法長官がこれを阻止するために訴訟を起こす",
-        "articleUrl": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
-        "articleSource": "fortune.com",
-        "articlePublishedAt": "2026-12-01T21:20:50Z",
-        "summaryJa": "入札の1日前に設立された会社であり、1,000万ドルの取引には、買い手に対するプライバシーの制限がありません。",
-        "translationVersion": 3
-      }
-    ],
-    "fetchedAt": "2026-12-08T04:20:19.467Z",
+    "items": [],
+    "fetchedAt": "2026-12-08T18:15:52.968Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-08T04:20:23.139Z"
+    "articleFetchedAt": "2026-12-08T18:15:53.084Z"
   }
 }
