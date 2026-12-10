@@ -2,67 +2,6 @@
   "news": {
     "items": [
       {
-        "title": "Anthropic tries to block Claude from being used to crack security systems",
-        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-        "points": 147,
-        "comments": 158,
-        "author": "geox",
-        "createdAt": "2026-12-09T17:06:21Z",
-        "domain": "bbc.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Anthropicは、Claudeがセキュリティシステムを突破するために使用されるのを阻止しようとしています",
-        "summaryJa": "この記事は「Anthropicは、Claudeがセキュリティシステムを突破するために使用されるのを阻止しようとしています」を扱っています。テクノロジー大手企業は、AI攻撃への懸念から、組織に対しサイバーセキュリティ対策の強化を呼びかけています。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
-        "keyPoints": [
-          "この記事は「Anthropicは、Claudeがセキュリティシステムを突破するために使用されるのを阻止しようとしています」を扱っています。",
-          "テクノロジー大手企業は、AI攻撃への懸念から、組織に対しサイバーセキュリティ対策の強化を呼びかけています。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
-        ]
-      },
-      {
-        "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-        "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-        "points": 133,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-08T23:06:51.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIニュース",
-        "impact": "高",
-        "titleJa": "マイクロソフト社がAI法を呼びかけ、エージェントが人間の管理から逸脱しつつあると警告",
-        "summaryJa": "この記事は「マイクロソフト社がAI法を呼びかけ、エージェントが人間の管理から逸脱しつつあると警告」を扱っています。マイクロソフトは火曜日、AIがすでに制御不能な状態にあり、エージェントが人間には理解できない方法でコミュニケーションを取るために独自の言語を作り出していると警告しました。同社は、危険なモデルを構築しているAIラボの即時規制を求めています。",
-        "keyPoints": [
-          "この記事は「マイクロソフト社がAI法を呼びかけ、エージェントが人間の管理から逸脱しつつあると警告」を扱っています。",
-          "マイクロソフトは火曜日、AIがすでに制御不能な状態にあり、エージェントが人間には理解できない方法でコミュニケーションを取るために独自の言語を作り出していると警告しました。",
-          "同社は、危険なモデルを構築しているAIラボの即時規制を求めています。"
-        ]
-      },
-      {
-        "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-        "url": "https://twitter.com/i/trending/2130681329087906197",
-        "points": 109,
-        "comments": 20,
-        "author": "bigwheels",
-        "createdAt": "2026-12-09T18:43:50Z",
-        "domain": "twitter.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "低",
-        "newsLens": "技術",
-        "titleJa": "AnthropicのCEOが、AIトレーニングのために海賊版書籍のトレント共有を承認",
-        "summaryJa": "この記事は「AnthropicのCEOが、AIトレーニングのために海賊版書籍のトレント共有を承認」を扱っています。カリフォルニア州の連邦裁判所で音楽出版社が起こした訴訟において公開された訴状によると、2021年6月、共同創設者のベンジャミン・マン氏は、アモデイ氏が計画を検討し承認した後、LibGenから約500万冊の書籍をトレントでダウンロードしました。ConcordやUniversalを含む出版社は、アモデイ氏がこの行為を直接引き起こしたと非難し、著作権を侵害された714曲に対して最大1億700万ドルの損害賠償を求めています。",
-        "keyPoints": [
-          "この記事は「AnthropicのCEOが、AIトレーニングのために海賊版書籍のトレント共有を承認」を扱っています。",
-          "カリフォルニア州の連邦裁判所で音楽出版社が起こした訴訟において公開された訴状によると、2021年6月、共同創設者のベンジャミン・マン氏は、アモデイ氏が計画を検討し承認した後、LibGenから約500万冊の書籍をトレントでダウンロードしました。",
-          "ConcordやUniversalを含む出版社は、アモデイ氏がこの行為を直接引き起こしたと非難し、著作権を侵害された714曲に対して最大1億700万ドルの損害賠償を求めています。"
-        ]
-      },
-      {
         "title": "AI’s Jevons paradox may be losing steam",
         "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
         "points": 107,
@@ -76,10 +15,31 @@
         "category": "AIニュース",
         "impact": "高",
         "titleJa": "AIのジェヴォンズのパラドックスは勢いを失いつつあるのかもしれません",
-        "summaryJa": "この記事は「AIのジェヴォンズのパラドックスは勢いを失いつつあるのかもしれません」を扱っています。Citadel Securitiesと企業支出プラットフォームのRampによる新たな調査によると、AIインフラへの支出の急増を正当化してきたAIのジェヴォンズのパラドックスに綻びが生じ始めていることが示唆されています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "summaryJa": "この記事は「AIのジェヴォンズのパラドックスは勢いを失いつつあるのかもしれません」を扱っています。Citadel Securitiesと企業支出プラットフォームのRampによる新たな調査によると、AIインフラへの支出ブームを正当化してきたAIのジェヴォンズのパラドックスに綻びが生じ始めていることが示唆されています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
           "この記事は「AIのジェヴォンズのパラドックスは勢いを失いつつあるのかもしれません」を扱っています。",
-          "Citadel Securitiesと企業支出プラットフォームのRampによる新たな調査によると、AIインフラへの支出の急増を正当化してきたAIのジェヴォンズのパラドックスに綻びが生じ始めていることが示唆されています。",
+          "Citadel Securitiesと企業支出プラットフォームのRampによる新たな調査によると、AIインフラへの支出ブームを正当化してきたAIのジェヴォンズのパラドックスに綻びが生じ始めていることが示唆されています。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+        "points": 107,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-09T17:50:19.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIニュース",
+        "impact": "高",
+        "titleJa": "GoogleがAIエージェント「Mini」をリリースする中、MetaのMuseがMessengerに登場",
+        "summaryJa": "この記事は「GoogleがAIエージェント「Mini」をリリースする中、MetaのMuseがMessengerに登場」を扱っています。この拡張により、AIアシスタントを実行するために別のアプリケーションをダウンロードする必要はなくなり、Museはすでに使い慣れている形式（メッセージングアプリ）でより多くの人々に認知されることになります。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「GoogleがAIエージェント「Mini」をリリースする中、MetaのMuseがMessengerに登場」を扱っています。",
+          "この拡張により、AIアシスタントを実行するために別のアプリケーションをダウンロードする必要はなくなり、Museはすでに使い慣れている形式（メッセージングアプリ）でより多くの人々に認知されることになります。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
@@ -87,7 +47,7 @@
         "title": "Why are we taking AI executives seriously?",
         "url": "https://news.ycombinator.com/item?id=50822944",
         "points": 93,
-        "comments": 638,
+        "comments": 735,
         "author": "blackcatsec",
         "createdAt": "2026-12-09T14:23:33Z",
         "domain": "news.ycombinator.com",
@@ -96,15 +56,55 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "なぜ私たちはAIのエグゼクティブを真剣に受け止めているのでしょうか？",
-        "summaryJa": "この記事は「なぜ私たちはAIのエグゼクティブを真剣に受け止めているのでしょうか？」を扱っています。なぜAIとなると、文字通り誰もが何らかの精神異常に陥っているように見えるのでしょうか？現在のLLMが意識を持っているかどうか、あるいは人間が決して理解できないようなことを理解しているかどうか、あるいは物理法則を根本的に破っているかどうかといったことだけではありません。",
+        "summaryJa": "この記事は「なぜ私たちはAIのエグゼクティブを真剣に受け止めているのでしょうか？」を扱っています。なぜAIとなると、文字通り誰もが何らかの精神異常に陥っているように見えるのでしょうか？現在のLLMが意識を持っているかどうか、あるいは人間が決して理解できないようなことを理解しているかどうか、あるいは物理法則などを根本的に破っているかどうかということだけではありません。",
         "keyPoints": [
           "この記事は「なぜ私たちはAIのエグゼクティブを真剣に受け止めているのでしょうか。",
           "なぜAIとなると、文字通り誰もが何らかの精神異常に陥っているように見えるのでしょうか。",
-          "現在のLLMが意識を持っているかどうか、あるいは人間が決して理解できないようなことを理解しているかどうか、あるいは物理法則を根本的に破っているかどうかといったことだけではありません。"
+          "現在のLLMが意識を持っているかどうか、あるいは人間が決して理解できないようなことを理解しているかどうか、あるいは物理法則などを根本的に破っているかどうかということだけではありません。"
+        ]
+      },
+      {
+        "title": "Ask HN: What are the best resources/examples for writing well?",
+        "url": "https://news.ycombinator.com/item?id=50820868",
+        "points": 93,
+        "comments": 227,
+        "author": "mobiuscog",
+        "createdAt": "2026-12-09T10:29:58Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "HNに質問：上手な文章を書くための最良のリソース/例は何ですか？",
+        "summaryJa": "この記事は「HNに質問：上手な文章を書くための最良のリソース/例は何ですか？」を扱っています。AIや機械が作成したテキストが溢れるこの時代において、エンジニア、ステークホルダー、その他の一般的な読者向けに技術記事を書くスキルを向上させる必要がある場合、適切なリソースや学習に役立つ例を見つけるのは困難なことです。多くの記事や例がすでにAIによって生成されたコンテンツであるか、人々がAIを使用して編集しているため、検索はもはや役に立ちません。",
+        "keyPoints": [
+          "この記事は「HNに質問：上手な文章を書くための最良のリソース/例は何ですか。",
+          "AIや機械が作成したテキストが溢れるこの時代において、エンジニア、ステークホルダー、その他の一般的な読者向けに技術記事を書くスキルを向上させる必要がある場合、適切なリソースや学習に役立つ例を見つけるのは困難なことです。",
+          "多くの記事や例がすでにAIによって生成されたコンテンツであるか、人々がAIを使用して編集しているため、検索はもはや役に立ちません。"
+        ]
+      },
+      {
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "points": 73,
+        "comments": 142,
+        "author": "giuliomagnifico",
+        "createdAt": "2026-12-09T18:24:12Z",
+        "domain": "aisi.gov.uk",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Kimi K3.1 Proは、当社の新しいサイバーレンジにおいて、Claude Mythos 5と同等の性能を発揮します。",
+        "summaryJa": "この記事は「Kimi K3.1 Proは、当社の新しいサイバーレンジにおいて、Claude Mythos 5と同等の性能を発揮します。」を扱っています。この能力レベルに到達した初のオープンウェイトモデルです。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「Kimi K3.1 Proは、当社の新しいサイバーレンジにおいて、Claude Mythos 5と同等の性能を発揮します。",
+          "この能力レベルに到達した初のオープンウェイトモデルです。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-09T20:49:43.451Z",
+    "fetchedAt": "2026-12-10T09:31:18.179Z",
     "mock": false
   },
   "xTrends": {
@@ -116,10 +116,10 @@
         "appearances": 4,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-09T20:49:43.379Z",
+        "observedAt": "2026-12-10T09:31:18.122Z",
         "url": "https://x.com/search?q=Google%20Quantum%20AI&src=typed_query&f=live",
         "articleTitle": "Bringing a Google quantum computer to MIT's campus",
-        "articleTitleJa": "MITのキャンパスにGoogleの量子コンピュータを導入",
+        "articleTitleJa": "Googleの量子コンピュータをMITのキャンパスに導入",
         "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
         "articleSource": "blog.google",
         "articlePublishedAt": "2026-12-09T14:51:14Z",
@@ -127,10 +127,10 @@
         "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-09T20:49:43.451Z",
+    "fetchedAt": "2026-12-10T09:31:18.179Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-09T20:49:46.740Z"
+    "articleFetchedAt": "2026-12-10T09:31:21.677Z"
   }
 }
