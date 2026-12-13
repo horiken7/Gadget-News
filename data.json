@@ -2,71 +2,92 @@
   "news": {
     "items": [
       {
-        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "title": "Claude users’ biggest request is AI safety",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
         "points": 105,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-12T18:00:00.000Z",
+        "createdAt": "2026-12-13T19:33:17.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIモデル",
+        "impact": "高",
+        "titleJa": "Claudeユーザーの最大の要望はAIの安全性",
+        "summaryJa": "この記事は「Claudeユーザーの最大の要望はAIの安全性」を扱っています。Anthropicは、490,074人のClaudeおよびClaude Codeユーザーに対し、AIが生活にどのような影響を与えたか、また同社に何を望んでいるかについて尋ねました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「Claudeユーザーの最大の要望はAIの安全性」を扱っています。",
+          "Anthropicは、490,074人のClaudeおよびClaude Codeユーザーに対し、AIが生活にどのような影響を与えたか、また同社に何を望んでいるかについて尋ねました。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "url": "https://www.air.security/blog-posts/ai-hulud",
+        "points": 88,
+        "comments": 36,
+        "author": "Anon84",
+        "createdAt": "2026-12-13T18:47:49Z",
+        "domain": "air.security",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "中",
+        "newsLens": "技術",
+        "titleJa": "AI Hulud：AIエージェントを標的とした悪質なライブキャンペーンが拡散中",
+        "summaryJa": "この記事は「AI Hulud：AIエージェントを標的とした悪質なライブキャンペーンが拡散中」を扱っています。AI Huludは、Shai-Huludワームの新しい亜種であり、開発者の代わりにAIエージェントを標的にしています。このワームは、フォルダが開かれた瞬間にClaude、Gemini、Cursorが読み取るリポジトリにファイルを仕込みます。",
+        "keyPoints": [
+          "この記事は「AI Hulud：AIエージェントを標的とした悪質なライブキャンペーンが拡散中」を扱っています。",
+          "AI Huludは、Shai-Huludワームの新しい亜種であり、開発者の代わりにAIエージェントを標的にしています。",
+          "このワームは、フォルダが開かれた瞬間にClaude、Gemini、Cursorが読み取るリポジトリにファイルを仕込みます。"
+        ]
+      },
+      {
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "points": 79,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-13T16:00:00.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
         "category": "AIニュース",
-        "impact": "高",
-        "titleJa": "OpenAIとAnthropicの元内部関係者が、元雇用主を規制するために議員に働きかける",
-        "summaryJa": "この記事は「OpenAIとAnthropicの元内部関係者が、元雇用主を規制するために議員に働きかける」を扱っています。OpenAIとAnthropicの元安全性担当従業員は、AIの最先端開発を抑制する法案の成立を推進しています。ラボ内における競争圧力により、AIの安全性を確保するための取り組みが損なわれているとの懸念を理由に挙げています。",
-        "keyPoints": [
-          "この記事は「OpenAIとAnthropicの元内部関係者が、元雇用主を規制するために議員に働きかける」を扱っています。",
-          "OpenAIとAnthropicの元安全性担当従業員は、AIの最先端開発を抑制する法案の成立を推進しています。",
-          "ラボ内における競争圧力により、AIの安全性を確保するための取り組みが損なわれているとの懸念を理由に挙げています。"
-        ]
-      },
-      {
-        "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
-        "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
-        "points": 84,
-        "comments": 49,
-        "author": "yogthos",
-        "createdAt": "2026-12-12T18:43:23Z",
-        "domain": "the-express.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
         "impact": "中",
-        "newsLens": "一般",
-        "titleJa": "Anthropicの従業員が、新たに得た富を使って広大な終末シェルターを建設",
-        "summaryJa": "この記事は「Anthropicの従業員が、新たに得た富を使って広大な終末シェルターを建設」を扱っています。これらの宿泊施設は多くの場合、複数の建物と付属住宅（ADU）で構成されており、大家族のメンバーが宿泊できます。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "インターネット上で出回っているAIバイキングのくだらない話には、もっと奥深いものがあります。",
+        "summaryJa": "この記事は「インターネット上で出回っているAIバイキングのくだらない話には、もっと奥深いものがあります。」を扱っています。これらの動画は、極右の政治運動の周りに漂うバイキングにインスピレーションを得たイメージを反映しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Anthropicの従業員が、新たに得た富を使って広大な終末シェルターを建設」を扱っています。",
-          "これらの宿泊施設は多くの場合、複数の建物と付属住宅（ADU）で構成されており、大家族のメンバーが宿泊できます。",
+          "この記事は「インターネット上で出回っているAIバイキングのくだらない話には、もっと奥深いものがあります。",
+          "これらの動画は、極右の政治運動の周りに漂うバイキングにインスピレーションを得たイメージを反映しています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-        "url": "https://math.mit.edu/~drew/erh/",
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
         "points": 73,
-        "comments": 149,
-        "author": "pelican0",
-        "createdAt": "2026-12-12T22:48:46Z",
-        "domain": "math.mit.edu",
+        "comments": 159,
+        "author": "theanonymousone",
+        "createdAt": "2026-12-13T19:06:06Z",
+        "domain": "sid.ai",
         "sourceType": "hn",
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "OpenAIの拡張リーマン予想の証明が、簡潔な検証に合格",
-        "summaryJa": "この記事は「OpenAIの拡張リーマン予想の証明が、簡潔な検証に合格」を扱っています。math.mit.eduが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "AIは15日ごとに一般公開されているインターネットと同等の量のテキストを生成しています",
+        "summaryJa": "この記事は「AIは15日ごとに一般公開されているインターネットと同等の量のテキストを生成しています」を扱っています。SID Researchの試算によると、2026年にはLLMが15日ごとにインデックス化された公開ウェブに相当する量の出力トークンを生成し、これは人類がこれまでに作成したすべてのデジタルテキストの1.7倍に相当します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「OpenAIの拡張リーマン予想の証明が、簡潔な検証に合格」を扱っています。",
-          "math.mit.eduが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "この記事は「AIは15日ごとに一般公開されているインターネットと同等の量のテキストを生成しています」を扱っています。",
+          "SID Researchの試算によると、2026年にはLLMが15日ごとにインデックス化された公開ウェブに相当する量の出力トークンを生成し、これは人類がこれまでに作成したすべてのデジタルテキストの1.7倍に相当します。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       },
       {
         "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
         "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-        "points": 70,
-        "comments": 73,
+        "points": 71,
+        "comments": 87,
         "author": "ColinWright",
         "createdAt": "2026-12-12T21:35:37Z",
         "domain": "github.com",
@@ -81,37 +102,17 @@
           "GitHubでアカウントを作成して、openai/mathの開発に貢献しましょう。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
-      },
-      {
-        "title": "Claude Ultra Plan now only 10x Pro",
-        "url": "https://claude.com/pricing",
-        "points": 56,
-        "comments": 63,
-        "author": "franze",
-        "createdAt": "2026-12-12T21:12:15Z",
-        "domain": "claude.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "中",
-        "newsLens": "技術",
-        "titleJa": "Claude Ultraプランが今ならProのわずか10倍の価格で",
-        "summaryJa": "この記事は「Claude Ultraプランが今ならProのわずか10倍の価格で」を扱っています。問題解決の方法に合ったClaudeプランをお選びください。Free、Pro、Max、Ultra、Team、Enterpriseの各プランに加え、デベロッパー向けのAPI料金をご用意しています。",
-        "keyPoints": [
-          "この記事は「Claude Ultraプランが今ならProのわずか10倍の価格で」を扱っています。",
-          "問題解決の方法に合ったClaudeプランをお選びください。",
-          "Free、Pro、Max、Ultra、Team、Enterpriseの各プランに加え、デベロッパー向けのAPI料金をご用意しています。"
-        ]
       }
     ],
-    "fetchedAt": "2026-12-13T05:56:36.134Z",
+    "fetchedAt": "2026-12-13T21:26:36.325Z",
     "mock": false
   },
   "xTrends": {
     "items": [],
-    "fetchedAt": "2026-12-13T05:56:36.134Z",
+    "fetchedAt": "2026-12-13T21:26:36.325Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-13T05:56:36.254Z"
+    "articleFetchedAt": "2026-12-13T21:26:36.456Z"
   }
 }
