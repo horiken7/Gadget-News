@@ -14,32 +14,12 @@
         "newsLens": "一般",
         "category": "AIモデル",
         "impact": "高",
-        "titleJa": "Claudeユーザーの最大の要望はAIの安全性",
-        "summaryJa": "この記事は「Claudeユーザーの最大の要望はAIの安全性」を扱っています。Anthropicは、490,074人のClaudeおよびClaude Codeユーザーに対し、AIが生活にどのような影響を与えたか、また同社に何を望んでいるかについて尋ねました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "Claudeユーザーが最も求めるのはAIの安全性です",
+        "summaryJa": "この記事は「Claudeユーザーが最も求めるのはAIの安全性です」を扱っています。Anthropicは、490,074人のClaudeおよびClaude Codeユーザーに、AIが生活にどのような影響を与えたか、また同社に何を望んでいるかを尋ねました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Claudeユーザーの最大の要望はAIの安全性」を扱っています。",
-          "Anthropicは、490,074人のClaudeおよびClaude Codeユーザーに対し、AIが生活にどのような影響を与えたか、また同社に何を望んでいるかについて尋ねました。",
+          "この記事は「Claudeユーザーが最も求めるのはAIの安全性です」を扱っています。",
+          "Anthropicは、490,074人のClaudeおよびClaude Codeユーザーに、AIが生活にどのような影響を与えたか、また同社に何を望んでいるかを尋ねました。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-        "url": "https://www.air.security/blog-posts/ai-hulud",
-        "points": 88,
-        "comments": 36,
-        "author": "Anon84",
-        "createdAt": "2026-12-13T18:47:49Z",
-        "domain": "air.security",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "中",
-        "newsLens": "技術",
-        "titleJa": "AI Hulud：AIエージェントを標的とした悪質なライブキャンペーンが拡散中",
-        "summaryJa": "この記事は「AI Hulud：AIエージェントを標的とした悪質なライブキャンペーンが拡散中」を扱っています。AI Huludは、Shai-Huludワームの新しい亜種であり、開発者の代わりにAIエージェントを標的にしています。このワームは、フォルダが開かれた瞬間にClaude、Gemini、Cursorが読み取るリポジトリにファイルを仕込みます。",
-        "keyPoints": [
-          "この記事は「AI Hulud：AIエージェントを標的とした悪質なライブキャンペーンが拡散中」を扱っています。",
-          "AI Huludは、Shai-Huludワームの新しい亜種であり、開発者の代わりにAIエージェントを標的にしています。",
-          "このワームは、フォルダが開かれた瞬間にClaude、Gemini、Cursorが読み取るリポジトリにファイルを仕込みます。"
         ]
       },
       {
@@ -55,19 +35,39 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "中",
-        "titleJa": "インターネット上で出回っているAIバイキングのくだらない話には、もっと奥深いものがあります。",
-        "summaryJa": "この記事は「インターネット上で出回っているAIバイキングのくだらない話には、もっと奥深いものがあります。」を扱っています。これらの動画は、極右の政治運動の周りに漂うバイキングにインスピレーションを得たイメージを反映しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "インターネット上で話題になっているAIバイキングのくだらない話には、もっと奥深いものがあります。",
+        "summaryJa": "この記事は「インターネット上で話題になっているAIバイキングのくだらない話には、もっと奥深いものがあります。」を扱っています。これらの動画は、極右の政治運動の周りに漂うバイキングに触発されたイメージを反映しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「インターネット上で出回っているAIバイキングのくだらない話には、もっと奥深いものがあります。",
-          "これらの動画は、極右の政治運動の周りに漂うバイキングにインスピレーションを得たイメージを反映しています。",
+          "この記事は「インターネット上で話題になっているAIバイキングのくだらない話には、もっと奥深いものがあります。",
+          "これらの動画は、極右の政治運動の周りに漂うバイキングに触発されたイメージを反映しています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "points": 74,
+        "comments": 10,
+        "author": "bananaquant",
+        "createdAt": "2026-12-14T12:06:02Z",
+        "domain": "huggingface.co",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "低",
+        "newsLens": "技術",
+        "titleJa": "DeepSeek-v4.1-Flash-1214の重みが公開されました",
+        "summaryJa": "この記事は「DeepSeek-v4.1-Flash-1214の重みが公開されました」を扱っています。7,630億パラメータの画像テキストからテキストへのモデル。ダウンロードしてファイルを調べ、Hugging Faceで実行しましょう。",
+        "keyPoints": [
+          "この記事は「DeepSeek-v4.1-Flash-1214の重みが公開されました」を扱っています。",
+          "7,630億パラメータの画像テキストからテキストへのモデル。",
+          "ダウンロードしてファイルを調べ、Hugging Faceで実行しましょう。"
         ]
       },
       {
         "title": "AI is writing the equivalent of the public internet every 15 days",
         "url": "https://www.sid.ai/research/llm-output-vs-human-text",
         "points": 73,
-        "comments": 159,
+        "comments": 277,
         "author": "theanonymousone",
         "createdAt": "2026-12-13T19:06:06Z",
         "domain": "sid.ai",
@@ -75,44 +75,63 @@
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "AIは15日ごとに一般公開されているインターネットと同等の量のテキストを生成しています",
-        "summaryJa": "この記事は「AIは15日ごとに一般公開されているインターネットと同等の量のテキストを生成しています」を扱っています。SID Researchの試算によると、2026年にはLLMが15日ごとにインデックス化された公開ウェブに相当する量の出力トークンを生成し、これは人類がこれまでに作成したすべてのデジタルテキストの1.7倍に相当します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "AIは15日ごとに一般公開のインターネットと同等の量のテキストを生成しています",
+        "summaryJa": "この記事は「AIは15日ごとに一般公開のインターネットと同等の量のテキストを生成しています」を扱っています。SID Researchの推定によると、2026年にはLLMが15日ごとにインデックス化された公開ウェブに相当する量の出力トークンを生成し、これは人類がこれまでに作成したすべてのデジタルテキストの1.7倍に相当します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「AIは15日ごとに一般公開されているインターネットと同等の量のテキストを生成しています」を扱っています。",
-          "SID Researchの試算によると、2026年にはLLMが15日ごとにインデックス化された公開ウェブに相当する量の出力トークンを生成し、これは人類がこれまでに作成したすべてのデジタルテキストの1.7倍に相当します。",
+          "この記事は「AIは15日ごとに一般公開のインターネットと同等の量のテキストを生成しています」を扱っています。",
+          "SID Researchの推定によると、2026年にはLLMが15日ごとにインデックス化された公開ウェブに相当する量の出力トークンを生成し、これは人類がこれまでに作成したすべてのデジタルテキストの1.7倍に相当します。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       },
       {
-        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-        "points": 71,
-        "comments": 87,
-        "author": "ColinWright",
-        "createdAt": "2026-12-12T21:35:37Z",
-        "domain": "github.com",
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "points": 73,
+        "comments": 166,
+        "author": "dares2573",
+        "createdAt": "2026-12-14T12:40:17Z",
+        "domain": "api-docs.deepseek.com",
         "sourceType": "hn",
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "OpenAIがシャヌエルの予想の証明を発表 [pdf]",
-        "summaryJa": "この記事は「OpenAIがシャヌエルの予想の証明を発表 [pdf]」を扱っています。GitHubでアカウントを作成して、openai/mathの開発に貢献しましょう。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "AIニュース: DeepSeek-v4.1-Flash-1214",
+        "summaryJa": "この記事は「DeepSeek-v4.1-Flash-1214」を扱っています。api-docs.deepseek.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「OpenAIがシャヌエルの予想の証明を発表 [pdf]」を扱っています。",
-          "GitHubでアカウントを作成して、openai/mathの開発に貢献しましょう。",
+          "この記事は「DeepSeek-v4.1-Flash-1214」を扱っています。",
+          "api-docs.deepseek.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-13T21:26:36.325Z",
+    "fetchedAt": "2026-12-14T13:57:44.099Z",
     "mock": false
   },
   "xTrends": {
-    "items": [],
-    "fetchedAt": "2026-12-13T21:26:36.325Z",
+    "items": [
+      {
+        "topic": "DeepSeek-V4",
+        "locationLabel": "米国",
+        "bestRank": 15,
+        "appearances": 2,
+        "trendSource": "Trends24",
+        "sourceUrl": "https://trends24.in/united-states/",
+        "observedAt": "2026-12-14T13:57:43.994Z",
+        "url": "https://x.com/search?q=DeepSeek-V4&src=typed_query&f=live",
+        "articleTitle": "DeepSeek-V4",
+        "articleTitleJa": "公開トレンド: DeepSeek-V4",
+        "articleUrl": "https://trends24.in/united-states/",
+        "articleSource": "Trends24",
+        "articlePublishedAt": "2026-12-14T13:57:43.994Z",
+        "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
+        "translationVersion": 3,
+        "articleFallback": true
+      }
+    ],
+    "fetchedAt": "2026-12-14T13:57:44.099Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-13T21:26:36.456Z"
+    "articleFetchedAt": "2026-12-14T13:57:45.786Z"
   }
 }
