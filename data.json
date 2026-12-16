@@ -2,47 +2,6 @@
   "news": {
     "items": [
       {
-        "title": "Nvidia reportedly pauses AI chip shipments to China",
-        "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-        "points": 133,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-15T15:11:14.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "ハードウェア",
-        "impact": "高",
-        "titleJa": "Nvidiaが中国へのAIチップ出荷を一時停止したと報道",
-        "summaryJa": "この記事は「Nvidiaが中国へのAIチップ出荷を一時停止したと報道」を扱っています。Nvidiaは、現在の米国の輸出規制法の下ではこれらのチップの販売が技術的に許可されているにもかかわらず、中国への複数のAIチップの出荷を一時停止しています。一般向けには、AIがソフトウェアだけでなく、ロボットや端末など現実の製品に広がっている点が重要です。",
-        "keyPoints": [
-          "この記事は「Nvidiaが中国へのAIチップ出荷を一時停止したと報道」を扱っています。",
-          "Nvidiaは、現在の米国の輸出規制法の下ではこれらのチップの販売が技術的に許可されているにもかかわらず、中国への複数のAIチップの出荷を一時停止しています。",
-          "一般向けには、AIがソフトウェアだけでなく、ロボットや端末など現実の製品に広がっている点が重要です。"
-        ]
-      },
-      {
-        "title": "Ask HN: How do I stop getting dumber",
-        "url": "https://news.ycombinator.com/item?id=50906074",
-        "points": 121,
-        "comments": 428,
-        "author": "akapadia4",
-        "createdAt": "2026-12-15T15:26:14Z",
-        "domain": "news.ycombinator.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "HNに質問：どうすれば愚かになるのを止められるか",
-        "summaryJa": "この記事は「HNに質問：どうすれば愚かになるのを止められるか」を扱っています。私はジュニアデベロッパーで、新しいAIの発展により生産性が飛躍的に向上しましたが、これは当然の成長でもあります。自分がエージェントの単なる人間の代理ではなく、この分野に留まるために必要な正しいスキルを実際に学び、伸ばすことができるようにするには、あるいは単に全体的に賢くなるには、どうすればよいでしょうか。",
-        "keyPoints": [
-          "この記事は「HNに質問：どうすれば愚かになるのを止められるか」を扱っています。",
-          "私はジュニアデベロッパーで、新しいAIの発展により生産性が飛躍的に向上しましたが、これは当然の成長でもあります。",
-          "自分がエージェントの単なる人間の代理ではなく、この分野に留まるために必要な正しいスキルを実際に学び、伸ばすことができるようにするには、あるいは単に全体的に賢くなるには、どうすればよいでしょうか。"
-        ]
-      },
-      {
         "title": "A new kind of cyberattack is targeting coding agents",
         "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
         "points": 107,
@@ -56,38 +15,59 @@
         "category": "AIニュース",
         "impact": "高",
         "titleJa": "コーディングエージェントを標的とする新たな種類のサイバー攻撃",
-        "summaryJa": "この記事は「コーディングエージェントを標的とする新たな種類のサイバー攻撃」を扱っています。このウイルスは、AIエージェントがセッションを開始するたびに読み込まれるターゲットの構成ファイルを変更することによって機能します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "summaryJa": "この記事は「コーディングエージェントを標的とする新たな種類のサイバー攻撃」を扱っています。このウイルスは、AIエージェントがセッションを開始するたびに読み取られるターゲットの構成ファイルを変更することによって機能します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
           "この記事は「コーディングエージェントを標的とする新たな種類のサイバー攻撃」を扱っています。",
-          "このウイルスは、AIエージェントがセッションを開始するたびに読み込まれるターゲットの構成ファイルを変更することによって機能します。",
+          "このウイルスは、AIエージェントがセッションを開始するたびに読み取られるターゲットの構成ファイルを変更することによって機能します。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "Go Contributions in the LLM Era",
-        "url": "https://go.dev/blog/llm-era",
-        "points": 101,
-        "comments": 133,
-        "author": "technics256",
-        "createdAt": "2026-12-15T14:53:47Z",
-        "domain": "go.dev",
+        "title": "AI agents are running into a busywork problem",
+        "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+        "points": 107,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-15T19:48:51.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIニュース",
+        "impact": "高",
+        "titleJa": "AIエージェントは、無駄な作業の問題に直面しています",
+        "summaryJa": "この記事は「AIエージェントは、無駄な作業の問題に直面しています」を扱っています。AIエージェントのスワームは驚くべき成果を上げていますが、実際にどれだけのことを成し遂げているのかを把握するのは難しい場合があります。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「AIエージェントは、無駄な作業の問題に直面しています」を扱っています。",
+          "AIエージェントのスワームは驚くべき成果を上げていますが、実際にどれだけのことを成し遂げているのかを把握するのは難しい場合があります。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/saadkamal/opensky",
+        "points": 100,
+        "comments": 41,
+        "author": "alfanick",
+        "createdAt": "2026-12-16T15:19:06Z",
+        "domain": "github.com",
         "sourceType": "hn",
-        "category": "AIモデル",
+        "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "LLM時代のGoへの貢献",
-        "summaryJa": "この記事は「LLM時代のGoへの貢献」を扱っています。LLMが生成したGoへの貢献に関する期待事項とポリシー。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "Opensky – OpenAI Skydiveのオープンソース代替",
+        "summaryJa": "この記事は「Opensky – OpenAI Skydiveのオープンソース代替」を扱っています。macOS、Windows、Linux向けのOpenAI Skydiveに代わる最高のオープンソースの代替手段。ChatGPTやGemini Liveを使って音声やテキストでデスクトップを操作したり、OllamaやWhisperを使ってオフラインで実行したりできます。",
         "keyPoints": [
-          "この記事は「LLM時代のGoへの貢献」を扱っています。",
-          "LLMが生成したGoへの貢献に関する期待事項とポリシー。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+          "この記事は「Opensky – OpenAI Skydiveのオープンソース代替」を扱っています。",
+          "macOS、Windows、Linux向けのOpenAI Skydiveに代わる最高のオープンソースの代替手段。",
+          "ChatGPTやGemini Liveを使って音声やテキストでデスクトップを操作したり、OllamaやWhisperを使ってオフラインで実行したりできます。"
         ]
       },
       {
         "title": "Ask HN: Is Hacker News getting slower?",
         "url": "https://news.ycombinator.com/item?id=50910683",
         "points": 93,
-        "comments": 123,
+        "comments": 135,
         "author": "ijidak",
         "createdAt": "2026-12-15T21:02:43Z",
         "domain": "news.ycombinator.com",
@@ -96,33 +76,53 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "HNに質問：Hacker Newsの動作が遅くなっていませんか？",
-        "summaryJa": "この記事は「HNに質問：Hacker Newsの動作が遅くなっていませんか？」を扱っています。Hacker Newsの素早いナビゲーションは、このサイトのお気に入りの点の1つです。実際、長年にわたり、HNは私の非公式なインターネット接続テストの場となってきました。",
+        "summaryJa": "この記事は「HNに質問：Hacker Newsの動作が遅くなっていませんか？」を扱っています。Hacker Newsの素早いナビゲーションは、このサイトのお気に入りの点の1つです。実際、長年にわたりHNは私の非公式なインターネット接続テストの場となってきました。",
         "keyPoints": [
           "この記事は「HNに質問：Hacker Newsの動作が遅くなっていませんか。",
           "Hacker Newsの素早いナビゲーションは、このサイトのお気に入りの点の1つです。",
-          "実際、長年にわたり、HNは私の非公式なインターネット接続テストの場となってきました。"
+          "実際、長年にわたりHNは私の非公式なインターネット接続テストの場となってきました。"
+        ]
+      },
+      {
+        "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "points": 93,
+        "comments": 40,
+        "author": "malshe",
+        "createdAt": "2026-12-16T15:54:59Z",
+        "domain": "reuters.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Googleが10億ドルを支払うことで、学校がFTC和解においてAIモードをオプトアウトできるようにする",
+        "summaryJa": "この記事は「Googleが10億ドルを支払うことで、学校がFTC和解においてAIモードをオプトアウトできるようにする」を扱っています。reuters.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "keyPoints": [
+          "この記事は「Googleが10億ドルを支払うことで、学校がFTC和解においてAIモードをオプトアウトできるようにする」を扱っています。",
+          "reuters.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-16T05:54:59.600Z",
+    "fetchedAt": "2026-12-16T17:09:30.894Z",
     "mock": false
   },
   "xTrends": {
     "items": [
       {
-        "topic": "DeepSeek V4",
+        "topic": "Gemini Titanium",
         "locationLabel": "米国",
-        "bestRank": 34,
-        "appearances": 4,
+        "bestRank": 9,
+        "appearances": 2,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-16T05:54:59.526Z",
-        "url": "https://x.com/search?q=DeepSeek%20V4&src=typed_query&f=live",
-        "articleTitle": "DeepSeek V4",
-        "articleTitleJa": "公開トレンド: DeepSeek V4",
+        "observedAt": "2026-12-16T17:09:30.576Z",
+        "url": "https://x.com/search?q=Gemini%20Titanium&src=typed_query&f=live",
+        "articleTitle": "Gemini Titanium",
+        "articleTitleJa": "公開トレンド: Gemini Titanium",
         "articleUrl": "https://trends24.in/united-states/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-16T05:54:59.526Z",
+        "articlePublishedAt": "2026-12-16T17:09:30.576Z",
         "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
@@ -134,22 +134,22 @@
         "appearances": 1,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-16T05:54:59.526Z",
+        "observedAt": "2026-12-16T17:09:30.576Z",
         "url": "https://x.com/search?q=Gemini%20Decision%202&src=typed_query&f=live",
         "articleTitle": "Gemini Decision 2",
         "articleTitleJa": "公開トレンド: Gemini Decision 2",
         "articleUrl": "https://trends24.in/united-states/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-16T05:54:59.526Z",
+        "articlePublishedAt": "2026-12-16T17:09:30.576Z",
         "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
       }
     ],
-    "fetchedAt": "2026-12-16T05:54:59.600Z",
+    "fetchedAt": "2026-12-16T17:09:30.894Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-16T05:55:04.284Z"
+    "articleFetchedAt": "2026-12-16T17:09:34.755Z"
   }
 }
