@@ -2,26 +2,6 @@
   "news": {
     "items": [
       {
-        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-        "url": "https://news.ycombinator.com/item?id=50927980",
-        "points": 119,
-        "comments": 384,
-        "author": "slopinthebag",
-        "createdAt": "2026-12-16T23:44:46Z",
-        "domain": "news.ycombinator.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "一般",
-        "titleJa": "HNに報告：カナダがプライバシーを侵害するC-22法案を可決し、企業がカナダを離れている",
-        "summaryJa": "この記事は「HNに報告：カナダがプライバシーを侵害するC-22法案を可決し、企業がカナダを離れている」を扱っています。カナダ市民自由権協会によると、この法案により政府は、司法当局の許可なしに、メッセージングアプリ、スマートホームデバイス、ノートパソコン、携帯電話などのデジタルサービスに対し、製品に監視ツールを組み込むよう命じることができ、企業はすべての人の位置情報、やり取りした相手、使用しているアプリを追跡し、すべてを記録しておくことを余儀なくされる可能性があります。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
-        "keyPoints": [
-          "この記事は「HNに報告：カナダがプライバシーを侵害するC-22法案を可決し、企業がカナダを離れている」を扱っています。",
-          "カナダ市民自由権協会によると、この法案により政府は、司法当局の許可なしに、メッセージングアプリ、スマートホームデバイス、ノートパソコン、携帯電話などのデジタルサービスに対し、製品に監視ツールを組み込むよう命じることができ、企業はすべての人の位置情報、やり取りした相手、使用しているアプリを追跡し、すべてを記録しておくことを余儀なくされる可能性があります。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
         "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
         "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
         "points": 105,
@@ -35,18 +15,39 @@
         "category": "研究",
         "impact": "高",
         "titleJa": "元AI研究者が、OpenAIとAnthropicが競争力を維持するために安全基準を歪めたと主張",
-        "summaryJa": "この記事は「元AI研究者が、OpenAIとAnthropicが競争力を維持するために安全基準を歪めたと主張」を扱っています。OpenAIとAnthropicの元研究者による宣誓供述書から、商業的な圧力、従業員に対する金銭的インセンティブ、激しい競争が、企業が自らのAI安全性慣行を監督する能力を損なっているのではないかという疑問が生じています。一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。",
+        "summaryJa": "この記事は「元AI研究者が、OpenAIとAnthropicが競争力を維持するために安全基準を歪めたと主張」を扱っています。OpenAIとAnthropicの元研究者による宣誓供述書から、商業的圧力、従業員に対する金銭的インセンティブ、激しい競争が、企業が自らのAI安全性慣行を監督する能力を損なっているのではないかという疑問が提起されています。一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。",
         "keyPoints": [
           "この記事は「元AI研究者が、OpenAIとAnthropicが競争力を維持するために安全基準を歪めたと主張」を扱っています。",
-          "OpenAIとAnthropicの元研究者による宣誓供述書から、商業的な圧力、従業員に対する金銭的インセンティブ、激しい競争が、企業が自らのAI安全性慣行を監督する能力を損なっているのではないかという疑問が生じています。",
+          "OpenAIとAnthropicの元研究者による宣誓供述書から、商業的圧力、従業員に対する金銭的インセンティブ、激しい競争が、企業が自らのAI安全性慣行を監督する能力を損なっているのではないかという疑問が提起されています。",
           "一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。"
+        ]
+      },
+      {
+        "title": "State AGs say they don’t need new laws to rein in frontier AI",
+        "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+        "points": 105,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-16T20:48:54.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIニュース",
+        "impact": "高",
+        "titleJa": "州司法長官らは、最先端のAIを規制するために新たな法律は必要ないとしている",
+        "summaryJa": "この記事は「州司法長官らは、最先端のAIを規制するために新たな法律は必要ないとしている」を扱っています。4人の州司法長官は、立法者が新たな安全規制法を可決するのを待つのではなく、長年にわたる過失、公害、その他の法律を根拠に、潜在的に危険なフロンティアAIの開発を阻止しようとしています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「州司法長官らは、最先端のAIを規制するために新たな法律は必要ないとしている」を扱っています。",
+          "4人の州司法長官は、立法者が新たな安全規制法を可決するのを待つのではなく、長年にわたる過失、公害、その他の法律を根拠に、潜在的に危険なフロンティアAIの開発を阻止しようとしています。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
         "title": "Opensky – Open-source alternative to OpenAI Skydive",
         "url": "https://github.com/saadkamal/opensky",
         "points": 101,
-        "comments": 121,
+        "comments": 142,
         "author": "alfanick",
         "createdAt": "2026-12-16T15:19:06Z",
         "domain": "github.com",
@@ -54,19 +55,19 @@
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "Opensky – OpenAI Skydiveのオープンソース代替",
-        "summaryJa": "この記事は「Opensky – OpenAI Skydiveのオープンソース代替」を扱っています。macOS、Windows、Linux向けのOpenAI Skydiveに代わる最高のオープンソースの代替手段。ChatGPTやGemini Liveを使って音声やテキストでデスクトップを操作したり、OllamaやWhisperを使ってオフラインで実行したりできます。",
+        "titleJa": "Opensky – OpenAI Skydiveのオープンソース代替ツール",
+        "summaryJa": "この記事は「Opensky – OpenAI Skydiveのオープンソース代替ツール」を扱っています。macOS、Windows、Linux向けのOpenAI Skydiveに代わる最高のオープンソースの代替手段。ChatGPTやGemini Liveを使用して、音声またはテキストでデスクトップを操作するか、OllamaとWhisperを使用してオフラインで実行できます。",
         "keyPoints": [
-          "この記事は「Opensky – OpenAI Skydiveのオープンソース代替」を扱っています。",
+          "この記事は「Opensky – OpenAI Skydiveのオープンソース代替ツール」を扱っています。",
           "macOS、Windows、Linux向けのOpenAI Skydiveに代わる最高のオープンソースの代替手段。",
-          "ChatGPTやGemini Liveを使って音声やテキストでデスクトップを操作したり、OllamaやWhisperを使ってオフラインで実行したりできます。"
+          "ChatGPTやGemini Liveを使用して、音声またはテキストでデスクトップを操作するか、OllamaとWhisperを使用してオフラインで実行できます。"
         ]
       },
       {
         "title": "I don't want your goddamn Claude output",
         "url": "https://news.ycombinator.com/item?id=50927814",
         "points": 93,
-        "comments": 591,
+        "comments": 734,
         "author": "pupppet",
         "createdAt": "2026-12-16T23:28:40Z",
         "domain": "news.ycombinator.com",
@@ -75,10 +76,10 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "あなたのくだらないClaudeの出力なんていらない",
-        "summaryJa": "この記事は「あなたのくだらないClaudeの出力なんていらない」を扱っています。Claudeが生成した大量のテキストで私を攻撃してくる人々の数に、私は生き埋めにされそうです。いいえ、1つか2つの文章をつなぎ合わせてプロンプトとして送信できたからといって、あなたが何かの専門家になったり、役に立つわけではありません。",
+        "summaryJa": "この記事は「あなたのくだらないClaudeの出力なんていらない」を扱っています。Claudeで生成した長文を大量に送ってくる人が多すぎて、埋もれてしまいそうです。いいえ、1つか2つの文章をつなぎ合わせてプロンプトとして送信できたからといって、あなたが何かの専門家になったり、役に立つわけではありません。",
         "keyPoints": [
           "この記事は「あなたのくだらないClaudeの出力なんていらない」を扱っています。",
-          "Claudeが生成した大量のテキストで私を攻撃してくる人々の数に、私は生き埋めにされそうです。",
+          "Claudeで生成した長文を大量に送ってくる人が多すぎて、埋もれてしまいそうです。",
           "いいえ、1つか2つの文章をつなぎ合わせてプロンプトとして送信できたからといって、あなたが何かの専門家になったり、役に立つわけではありません。"
         ]
       },
@@ -86,7 +87,7 @@
         "title": "Gemini Titanium",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
         "points": 73,
-        "comments": 310,
+        "comments": 328,
         "author": "acossta",
         "createdAt": "2026-12-16T16:03:28Z",
         "domain": "blog.google",
@@ -95,15 +96,15 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "AIニュース: Gemini Titanium",
-        "summaryJa": "この記事は「Gemini Titanium」を扱っています。Googleが、脆弱性の発見、パッチ適用、レッドチーミングのための最先端のサイバーセキュリティモデル「Gemini Titanium」を発表しました。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "summaryJa": "この記事は「Gemini Titanium」を扱っています。Googleが、脆弱性の発見、パッチ適用、レッドチーミングのための最先端のサイバーセキュリティモデル、Gemini Titaniumを発表しました。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
           "この記事は「Gemini Titanium」を扱っています。",
-          "Googleが、脆弱性の発見、パッチ適用、レッドチーミングのための最先端のサイバーセキュリティモデル「Gemini Titanium」を発表しました。",
+          "Googleが、脆弱性の発見、パッチ適用、レッドチーミングのための最先端のサイバーセキュリティモデル、Gemini Titaniumを発表しました。",
           "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-17T05:46:34.684Z",
+    "fetchedAt": "2026-12-17T12:57:03.214Z",
     "mock": false
   },
   "xTrends": {
@@ -111,17 +112,17 @@
       {
         "topic": "AIの判定",
         "locationLabel": "日本",
-        "bestRank": 16,
-        "appearances": 7,
+        "bestRank": 1,
+        "appearances": 17,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/japan/",
-        "observedAt": "2026-12-17T05:46:34.610Z",
+        "observedAt": "2026-12-17T12:57:03.177Z",
         "url": "https://x.com/search?q=AI%E3%81%AE%E5%88%A4%E5%AE%9A&src=typed_query&f=live",
         "articleTitle": "AIの判定",
         "articleTitleJa": "公開トレンド: AIの判定",
         "articleUrl": "https://trends24.in/japan/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-17T05:46:34.610Z",
+        "articlePublishedAt": "2026-12-17T12:57:03.177Z",
         "summaryJa": "日本のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
@@ -133,7 +134,7 @@
         "appearances": 5,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-17T05:46:34.588Z",
+        "observedAt": "2026-12-17T12:57:03.161Z",
         "url": "https://x.com/search?q=Gemini%20Titanium&src=typed_query&f=live",
         "articleTitle": "Gemini Titanium",
         "articleTitleJa": "Geminiチタン",
@@ -150,7 +151,7 @@
         "appearances": 4,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-17T05:46:34.588Z",
+        "observedAt": "2026-12-17T12:57:03.161Z",
         "url": "https://x.com/search?q=AI%20Bill%20of%20Rights&src=typed_query&f=live",
         "articleTitle": "Jeffries releases AI 'bill of rights,' laying out plan to regulate technology",
         "articleTitleJa": "ジェフリーズがAIの「権利章典」を公開、テクノロジーを規制する計画を明らかに",
@@ -167,7 +168,7 @@
         "appearances": 2,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-17T05:46:34.588Z",
+        "observedAt": "2026-12-17T12:57:03.161Z",
         "url": "https://x.com/search?q=Gemini%20Live%20Duplex%201&src=typed_query&f=live",
         "articleTitle": "Gemini Live 1 and Gemini Live Duplex 1",
         "articleTitleJa": "Gemini Live 1 および Gemini Live Duplex 1",
@@ -178,10 +179,10 @@
         "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-17T05:46:34.684Z",
+    "fetchedAt": "2026-12-17T12:57:03.214Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-17T05:46:40.786Z"
+    "articleFetchedAt": "2026-12-17T12:57:07.417Z"
   }
 }
