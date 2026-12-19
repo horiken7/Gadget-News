@@ -15,39 +15,18 @@
         "category": "研究",
         "impact": "高",
         "titleJa": "Anthropicは安全性のためにAI研究を制限しているのか、それとも競合他社を「足かせ」にしているのか？",
-        "summaryJa": "この記事は「Anthropicは安全性のためにAI研究を制限しているのか、それとも競合他社を「足かせ」にしているのか？」を扱っています。Anthropicは、「このアプローチが不評となることを予想しています」と述べています。一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。",
+        "summaryJa": "この記事は「Anthropicは安全性のためにAI研究を制限しているのか、それとも競合他社を「足かせ」にしているのか？」を扱っています。Anthropicは、「このアプローチが不評になることを予想しています」と述べています。一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。",
         "keyPoints": [
           "この記事は「Anthropicは安全性のためにAI研究を制限しているのか、それとも競合他社を「足かせ」にしているのか。",
-          "Anthropicは、「このアプローチが不評となることを予想しています」と述べています。",
+          "Anthropicは、「このアプローチが不評になることを予想しています」と述べています。",
           "一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。"
         ]
       },
       {
-        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-        "points": 133,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-18T23:43:27.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIニュース",
-        "impact": "高",
-        "titleJa": "a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末論を恐れるべきでない理由",
-        "summaryJa": "この記事は「a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末論を恐れるべきでない理由」を扱っています。アンドリーセン・ホロウィッツの著名なAI投資家であるマーティン・カサド氏は、AIに関して懸念していること（彼はそのリストを持っています）の中で、サイバーセキュリティは自分を怖がらせるものではないと語っています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
-        "keyPoints": [
-          "この記事は「a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末論を恐れるべきでない理由」を扱っています。",
-          "アンドリーセン・ホロウィッツの著名なAI投資家であるマーティン・カサド氏は、AIに関して懸念していること（彼はそのリストを持っています）の中で、サイバーセキュリティは自分を怖がらせるものではないと語っています。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
         "url": "https://news.ycombinator.com/item?id=50968353",
         "points": 121,
-        "comments": 210,
+        "comments": 328,
         "author": "f6v",
         "createdAt": "2026-12-19T18:29:30Z",
         "domain": "news.ycombinator.com",
@@ -55,19 +34,60 @@
         "category": "開発ツール",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "HNに報告：Opus 5.5は「生物学関連」のコードで動作を拒否",
-        "summaryJa": "この記事は「HNに報告：Opus 5.5は「生物学関連」のコードで動作を拒否」を扱っています。私はポスドクで、生物医学研究の分野で働いています。私たちのグループは、ヒトの血球の計算分析に焦点を当てており、当グループのデータを使用して深層学習モデルを日常的にトレーニングしています。",
+        "titleJa": "HNに報告：Opus 5.5は「生物学に関連する」コードでは動作しない",
+        "summaryJa": "この記事は「HNに報告：Opus 5.5は「生物学に関連する」コードでは動作しない」を扱っています。私はポスドクで、生物医学研究の分野で働いています。私たちのグループは、ヒトの血球の計算解析に焦点を当てており、当グループのデータを使用して深層学習モデルを日常的にトレーニングしています。",
         "keyPoints": [
-          "この記事は「HNに報告：Opus 5.5は「生物学関連」のコードで動作を拒否」を扱っています。",
+          "この記事は「HNに報告：Opus 5.5は「生物学に関連する」コードでは動作しない」を扱っています。",
           "私はポスドクで、生物医学研究の分野で働いています。",
-          "私たちのグループは、ヒトの血球の計算分析に焦点を当てており、当グループのデータを使用して深層学習モデルを日常的にトレーニングしています。"
+          "私たちのグループは、ヒトの血球の計算解析に焦点を当てており、当グループのデータを使用して深層学習モデルを日常的にトレーニングしています。"
+        ]
+      },
+      {
+        "title": "Ask HN: How can one help improve open models?",
+        "url": "https://news.ycombinator.com/item?id=50960937",
+        "points": 121,
+        "comments": 152,
+        "author": "qwertyforce",
+        "createdAt": "2026-12-19T03:07:18Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "HNに質問：オープンモデルの改善にどのように貢献できるか？",
+        "summaryJa": "この記事は「HNに質問：オープンモデルの改善にどのように貢献できるか？」を扱っています。Anthropicによる事前学習研究の制限を受けて、オープンモデルの改善にどのように貢献できるのか、興味があります。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「HNに質問：オープンモデルの改善にどのように貢献できるか。",
+          "Anthropicによる事前学習研究の制限を受けて、オープンモデルの改善にどのように貢献できるのか、興味があります。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+        ]
+      },
+      {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "points": 105,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-19T20:43:28.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIニュース",
+        "impact": "高",
+        "titleJa": "FAAの内部告発者が、AIの導入により航空管制官が「混乱し、不満を抱いている」と述べています",
+        "summaryJa": "この記事は「FAAの内部告発者が、AIの導入により航空管制官が「混乱し、不満を抱いている」と述べています」を扱っています。米国連邦航空局（FAA）の航空管制官は、SMARTシステムと呼ばれるAIツールの「性急な導入」により、同僚たちが「混乱し、不満を抱いている」と述べました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「FAAの内部告発者が、AIの導入により航空管制官が「混乱し、不満を抱いている」と述べています」を扱っています。",
+          "米国連邦航空局（FAA）の航空管制官は、SMARTシステムと呼ばれるAIツールの「性急な導入」により、同僚たちが「混乱し、不満を抱いている」と述べました。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
         "title": "Expanding our safeguards on AI research",
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
         "points": 101,
-        "comments": 740,
+        "comments": 765,
         "author": "surprisetalk",
         "createdAt": "2026-12-19T01:45:19Z",
         "domain": "anthropic.com",
@@ -76,35 +96,15 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "AI研究に関する安全対策の強化",
-        "summaryJa": "この記事は「AI研究に関する安全対策の強化」を扱っています。当社の責任あるスケーリング担当責任者であるSam McCandlishが、Anthropicが次のOpusモデルにおける事前トレーニングの研究を停止し、LLMの研究開発におけるClaudeの改善速度を遅くする理由を説明します。研究・実装面では、手法の新しさ、再現性、既存モデルとの差分が見るべき点です。",
+        "summaryJa": "この記事は「AI研究に関する安全対策の強化」を扱っています。当社の責任あるスケーリング担当責任者であるSam McCandlishが、Anthropicが次のOpusモデルにおける事前トレーニングに関する研究を停止し、LLMの研究開発におけるClaudeの改善速度を遅くする理由を説明します。研究・実装面では、手法の新しさ、再現性、既存モデルとの差分が見るべき点です。",
         "keyPoints": [
           "この記事は「AI研究に関する安全対策の強化」を扱っています。",
-          "当社の責任あるスケーリング担当責任者であるSam McCandlishが、Anthropicが次のOpusモデルにおける事前トレーニングの研究を停止し、LLMの研究開発におけるClaudeの改善速度を遅くする理由を説明します。",
+          "当社の責任あるスケーリング担当責任者であるSam McCandlishが、Anthropicが次のOpusモデルにおける事前トレーニングに関する研究を停止し、LLMの研究開発におけるClaudeの改善速度を遅くする理由を説明します。",
           "研究・実装面では、手法の新しさ、再現性、既存モデルとの差分が見るべき点です。"
-        ]
-      },
-      {
-        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-        "url": "https://twitter.com/mark_k/status/2134189805395120497",
-        "points": 73,
-        "comments": 596,
-        "author": "fauigerzigerk",
-        "createdAt": "2026-12-19T14:06:24Z",
-        "domain": "twitter.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "アントロピックは、科学の自由に対する最大の脅威の1つになりつつあります。",
-        "summaryJa": "この記事は「アントロピックは、科学の自由に対する最大の脅威の1つになりつつあります。」を扱っています。twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
-        "keyPoints": [
-          "この記事は「アントロピックは、科学の自由に対する最大の脅威の1つになりつつあります。",
-          "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-19T21:13:45.213Z",
+    "fetchedAt": "2026-12-19T23:53:04.148Z",
     "mock": false
   },
   "xTrends": {
@@ -113,16 +113,16 @@
         "topic": "ニセモノAI",
         "locationLabel": "日本",
         "bestRank": 16,
-        "appearances": 7,
+        "appearances": 10,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/japan/",
-        "observedAt": "2026-12-19T21:13:45.113Z",
+        "observedAt": "2026-12-19T23:53:04.132Z",
         "url": "https://x.com/search?q=%E3%83%8B%E3%82%BB%E3%83%A2%E3%83%8EAI&src=typed_query&f=live",
         "articleTitle": "ニセモノAI",
         "articleTitleJa": "公開トレンド: ニセモノAI",
         "articleUrl": "https://trends24.in/japan/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-19T21:13:45.113Z",
+        "articlePublishedAt": "2026-12-19T23:53:04.132Z",
         "summaryJa": "日本のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
@@ -131,24 +131,24 @@
         "topic": "Gemini Helium",
         "locationLabel": "カナダ",
         "bestRank": 35,
-        "appearances": 14,
+        "appearances": 13,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/canada/",
-        "observedAt": "2026-12-19T21:13:45.172Z",
+        "observedAt": "2026-12-19T23:53:04.080Z",
         "url": "https://x.com/search?q=Gemini%20Helium&src=typed_query&f=live",
         "articleTitle": "Gemini Helium",
-        "articleTitleJa": "Geminiヘリウム",
+        "articleTitleJa": "Gemini・ヘリウム",
         "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
         "articleSource": "blog.google",
         "articlePublishedAt": "2026-12-18T16:33:12Z",
-        "summaryJa": "Google は、低レイテンシーと低コストで大量のワークフローとコーディング タスクを強化するために Gemini Helium を導入しました。新機能をご覧ください。",
+        "summaryJa": "GoogleがGemini Heliumを発表。低レイテンシーと低コストで、大量のワークフローとコーディングタスクを処理します。新機能をご覧ください。",
         "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-19T21:13:45.213Z",
+    "fetchedAt": "2026-12-19T23:53:04.148Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-19T21:13:47.742Z"
+    "articleFetchedAt": "2026-12-19T23:53:09.234Z"
   }
 }
