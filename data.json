@@ -14,12 +14,32 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末を恐れるべきでない理由",
-        "summaryJa": "この記事は「a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末を恐れるべきでない理由」を扱っています。アンドリーセン・ホロウィッツの著名なAI投資家であるマーティン・カサド氏は、AIに関して懸念していること（彼はそのリストを持っています）の中で、サイバーセキュリティは自分を怖がらせないと言います。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末論を恐れない理由",
+        "summaryJa": "この記事は「a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末論を恐れない理由」を扱っています。アンドリーセン・ホロウィッツの著名なAI投資家であるマーティン・カサド氏は、AIに関して懸念していること（彼はそのリストを持っています）の中で、サイバーセキュリティは自分を怖がらせるものではないと語っています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末を恐れるべきでない理由」を扱っています。",
-          "アンドリーセン・ホロウィッツの著名なAI投資家であるマーティン・カサド氏は、AIに関して懸念していること（彼はそのリストを持っています）の中で、サイバーセキュリティは自分を怖がらせないと言います。",
+          "この記事は「a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末論を恐れない理由」を扱っています。",
+          "アンドリーセン・ホロウィッツの著名なAI投資家であるマーティン・カサド氏は、AIに関して懸念していること（彼はそのリストを持っています）の中で、サイバーセキュリティは自分を怖がらせるものではないと語っています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "Ask HN: How can one help improve open models?",
+        "url": "https://news.ycombinator.com/item?id=50960937",
+        "points": 121,
+        "comments": 130,
+        "author": "qwertyforce",
+        "createdAt": "2026-12-19T03:07:18Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "HNに質問：オープンモデルの改善にどのように貢献できるでしょうか？",
+        "summaryJa": "この記事は「HNに質問：オープンモデルの改善にどのように貢献できるでしょうか？」を扱っています。Anthropicによる事前学習研究の制限を受けて、どのようにすればオープンモデルの改善に貢献できるのか、疑問に思っています。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「HNに質問：オープンモデルの改善にどのように貢献できるでしょうか。",
+          "Anthropicによる事前学習研究の制限を受けて、どのようにすればオープンモデルの改善に貢献できるのか、疑問に思っています。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       },
       {
@@ -35,19 +55,19 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "AnthropicはAI開発のペースをコントロールしたいと考えています。ウォール街は加速に賭けています。",
-        "summaryJa": "この記事は「AnthropicはAI開発のペースをコントロールしたいと考えています。ウォール街は加速に賭けています。」を扱っています。ウォール街は、AI企業、安全性に関する研究者、および議員がますます強力なAIモデルの開発速度の制限を推進しているにもかかわらず、Anthropicの収益が1兆ドルに達すると予測しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "AnthropicはAIの開発をペースアップしたいと考えています。ウォール街は加速に賭けています。",
+        "summaryJa": "この記事は「AnthropicはAIの開発をペースアップしたいと考えています。ウォール街は加速に賭けています。」を扱っています。ウォール街は、AI企業、安全性に関する研究者、および議員がますます強力になるAIモデルの開発速度の制限を推進しているにもかかわらず、Anthropicの収益が1兆ドルに達すると予測しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「AnthropicはAI開発のペースをコントロールしたいと考えています。",
+          "この記事は「AnthropicはAIの開発をペースアップしたいと考えています。",
           "ウォール街は加速に賭けています。",
-          "ウォール街は、AI企業、安全性に関する研究者、および議員がますます強力なAIモデルの開発速度の制限を推進しているにもかかわらず、Anthropicの収益が1兆ドルに達すると予測しています。"
+          "ウォール街は、AI企業、安全性に関する研究者、および議員がますます強力になるAIモデルの開発速度の制限を推進しているにもかかわらず、Anthropicの収益が1兆ドルに達すると予測しています。"
         ]
       },
       {
         "title": "Expanding our safeguards on AI research",
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
         "points": 101,
-        "comments": 580,
+        "comments": 672,
         "author": "surprisetalk",
         "createdAt": "2026-12-19T01:45:19Z",
         "domain": "anthropic.com",
@@ -56,67 +76,65 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "AI研究における安全対策の強化",
-        "summaryJa": "この記事は「AI研究における安全対策の強化」を扱っています。当社の責任あるスケーリング担当責任者であるSam McCandlishが、Anthropicが次のOpusモデルにおける事前トレーニングの研究を停止し、LLMの研究開発におけるClaudeの改善速度を遅くする理由を説明します。研究・実装面では、手法の新しさ、再現性、既存モデルとの差分が見るべき点です。",
+        "summaryJa": "この記事は「AI研究における安全対策の強化」を扱っています。当社の責任あるスケーリング担当責任者であるSam McCandlishが、Anthropicが次のOpusモデルにおける事前トレーニング研究を停止し、LLMの研究開発におけるClaudeの改善速度を遅くする理由を説明します。研究・実装面では、手法の新しさ、再現性、既存モデルとの差分が見るべき点です。",
         "keyPoints": [
           "この記事は「AI研究における安全対策の強化」を扱っています。",
-          "当社の責任あるスケーリング担当責任者であるSam McCandlishが、Anthropicが次のOpusモデルにおける事前トレーニングの研究を停止し、LLMの研究開発におけるClaudeの改善速度を遅くする理由を説明します。",
+          "当社の責任あるスケーリング担当責任者であるSam McCandlishが、Anthropicが次のOpusモデルにおける事前トレーニング研究を停止し、LLMの研究開発におけるClaudeの改善速度を遅くする理由を説明します。",
           "研究・実装面では、手法の新しさ、再現性、既存モデルとの差分が見るべき点です。"
         ]
       },
       {
-        "title": "Gemini Helium",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "url": "https://twitter.com/mark_k/status/2134189805395120497",
         "points": 73,
-        "comments": 588,
-        "author": "_hmj",
-        "createdAt": "2026-12-18T16:33:12Z",
-        "domain": "blog.google",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Gemini・ヘリウム",
-        "summaryJa": "この記事は「Gemini・ヘリウム」を扱っています。低レイテンシーと低コストで、大量のワークフローとコーディングタスクを処理します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
-        "keyPoints": [
-          "この記事は「Gemini・ヘリウム」を扱っています。",
-          "低レイテンシーと低コストで、大量のワークフローとコーディングタスクを処理します。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
-        ]
-      },
-      {
-        "title": "Anthropic's Rattle Language",
-        "url": "https://github.com/anthropics/rattle",
-        "points": 73,
-        "comments": 398,
-        "author": "guybedo",
-        "createdAt": "2026-12-18T16:15:01Z",
-        "domain": "github.com",
+        "comments": 215,
+        "author": "fauigerzigerk",
+        "createdAt": "2026-12-19T14:06:24Z",
+        "domain": "twitter.com",
         "sourceType": "hn",
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "AnthropicのRattle言語",
-        "summaryJa": "この記事は「AnthropicのRattle言語」を扱っています。GitHubでアカウントを作成して、anthropics/rattleの開発に貢献しましょう。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "アントロピックは、科学の自由に対する最大の脅威の1つになりつつあります。",
+        "summaryJa": "この記事は「アントロピックは、科学の自由に対する最大の脅威の1つになりつつあります。」を扱っています。twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「AnthropicのRattle言語」を扱っています。",
-          "GitHubでアカウントを作成して、anthropics/rattleの開発に貢献しましょう。",
+          "この記事は「アントロピックは、科学の自由に対する最大の脅威の1つになりつつあります。",
+          "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-19T11:58:09.080Z",
+    "fetchedAt": "2026-12-19T16:59:15.233Z",
     "mock": false
   },
   "xTrends": {
     "items": [
       {
+        "topic": "ニセモノAI",
+        "locationLabel": "日本",
+        "bestRank": 20,
+        "appearances": 3,
+        "trendSource": "Trends24",
+        "sourceUrl": "https://trends24.in/japan/",
+        "observedAt": "2026-12-19T16:59:15.171Z",
+        "url": "https://x.com/search?q=%E3%83%8B%E3%82%BB%E3%83%A2%E3%83%8EAI&src=typed_query&f=live",
+        "articleTitle": "ニセモノAI",
+        "articleTitleJa": "公開トレンド: ニセモノAI",
+        "articleUrl": "https://trends24.in/japan/",
+        "articleSource": "Trends24",
+        "articlePublishedAt": "2026-12-19T16:59:15.171Z",
+        "summaryJa": "日本のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
+        "translationVersion": 3,
+        "articleFallback": true
+      },
+      {
         "topic": "Gemini Helium",
         "locationLabel": "米国",
-        "bestRank": 1,
-        "appearances": 13,
+        "bestRank": 9,
+        "appearances": 14,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-19T11:58:08.940Z",
+        "observedAt": "2026-12-19T16:59:15.112Z",
         "url": "https://x.com/search?q=Gemini%20Helium&src=typed_query&f=live",
         "articleTitle": "Gemini Helium",
         "articleTitleJa": "Geminiヘリウム",
@@ -129,11 +147,11 @@
       {
         "topic": "GPT-Live-1.2",
         "locationLabel": "米国",
-        "bestRank": 10,
-        "appearances": 6,
+        "bestRank": 21,
+        "appearances": 2,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-19T11:58:08.940Z",
+        "observedAt": "2026-12-19T16:59:15.112Z",
         "url": "https://x.com/search?q=GPT-Live-1.2&src=typed_query&f=live",
         "articleTitle": "GPT‑Live‑1.2 with full-duplex video",
         "articleTitleJa": "全二重ビデオを備えた GPT‑Live‑1.2",
@@ -144,10 +162,10 @@
         "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-19T11:58:09.080Z",
+    "fetchedAt": "2026-12-19T16:59:15.233Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-19T11:58:10.103Z"
+    "articleFetchedAt": "2026-12-19T16:59:18.510Z"
   }
 }
