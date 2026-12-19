@@ -2,24 +2,24 @@
   "news": {
     "items": [
       {
-        "title": "Thinking Machines launches its real-time AI model in limited preview",
-        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-        "points": 107,
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "points": 133,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-18T01:32:25.000Z",
+        "createdAt": "2026-12-18T23:43:27.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
-        "category": "AIモデル",
+        "category": "AIニュース",
         "impact": "高",
-        "titleJa": "Thinking MachinesがリアルタイムAIモデルを限定プレビューで公開",
-        "summaryJa": "この記事は「Thinking MachinesがリアルタイムAIモデルを限定プレビューで公開」を扱っています。波乱の1年を経て、ムラティ氏のThinking Machinesは、小さながらも確かな成果を上げました。それは、同社が発表していたリアルタイムAIモデルです。",
+        "titleJa": "a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末論を恐れるべきでない理由",
+        "summaryJa": "この記事は「a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末論を恐れるべきでない理由」を扱っています。アンドリーセン・ホロウィッツの著名なAI投資家であるマーティン・カサド氏は、AIに関して懸念していること（彼はそのリストを持っています）の中で、サイバーセキュリティは自分を怖がらせるものではないと語っています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Thinking MachinesがリアルタイムAIモデルを限定プレビューで公開」を扱っています。",
-          "波乱の1年を経て、ムラティ氏のThinking Machinesは、小さながらも確かな成果を上げました。",
-          "それは、同社が発表していたリアルタイムAIモデルです。"
+          "この記事は「a16zのスター、マーティン・カサド氏が語る、AIセキュリティの終末論を恐れるべきでない理由」を扱っています。",
+          "アンドリーセン・ホロウィッツの著名なAI投資家であるマーティン・カサド氏は、AIに関して懸念していること（彼はそのリストを持っています）の中で、サイバーセキュリティは自分を怖がらせるものではないと語っています。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
@@ -35,19 +35,19 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "AnthropicはAIの開発ペースをコントロールしたいと考えています。ウォール街は加速に賭けています。",
-        "summaryJa": "この記事は「AnthropicはAIの開発ペースをコントロールしたいと考えています。ウォール街は加速に賭けています。」を扱っています。ウォール街は、AI企業であるAnthropicの収益が1兆ドルに達すると予測しています。これは、Anthropic、安全性に関する研究者、および議員が、ますます強力になるAIモデルの開発速度を制限するよう働きかけている最中でのことです。",
+        "titleJa": "AnthropicはAI開発のペースをコントロールしたいと考えています。ウォール街は加速に賭けています。",
+        "summaryJa": "この記事は「AnthropicはAI開発のペースをコントロールしたいと考えています。ウォール街は加速に賭けています。」を扱っています。ウォール街は、AI企業、安全性に関する研究者、および議員がますます強力なAIモデルの開発ペースを制限するよう働きかけているにもかかわらず、Anthropicの収益が1兆ドルに達すると予測しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「AnthropicはAIの開発ペースをコントロールしたいと考えています。",
+          "この記事は「AnthropicはAI開発のペースをコントロールしたいと考えています。",
           "ウォール街は加速に賭けています。",
-          "ウォール街は、AI企業であるAnthropicの収益が1兆ドルに達すると予測しています。"
+          "ウォール街は、AI企業、安全性に関する研究者、および議員がますます強力なAIモデルの開発ペースを制限するよう働きかけているにもかかわらず、Anthropicの収益が1兆ドルに達すると予測しています。"
         ]
       },
       {
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
         "url": "https://github.com/web-casa/divemakeup",
         "points": 101,
-        "comments": 115,
+        "comments": 122,
         "author": "bigwhite",
         "createdAt": "2026-12-18T05:30:04Z",
         "domain": "github.com",
@@ -55,11 +55,11 @@
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "OpenAI Skydiveに代わるオープンソースの約30 MBのGo",
-        "summaryJa": "この記事は「OpenAI Skydiveに代わるオープンソースの約30 MBのGo」を扱っています。macOS 14以降、Windows、Linux向けのOpenAI Skydiveに代わるオープンソースの約30 MBのGo製代替ツール — リアルタイム音声、クリック スルー画面注釈、デフォルトで読み取り専用、BYOK（Qwen、Gemini Live、OpenAI、Ollama）、MCP。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "OpenAI Skydiveに代わるオープンソースの約30 MBのGo言語版",
+        "summaryJa": "この記事は「OpenAI Skydiveに代わるオープンソースの約30 MBのGo言語版」を扱っています。macOS 14以降、Windows、Linux向けのOpenAI Skydiveに代わるオープンソースの約30 MBのGo製アプリ — リアルタイム音声、クリック スルー画面注釈、デフォルトで読み取り専用、BYOK（Qwen、Gemini Live、OpenAI、Ollama）、MCP。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「OpenAI Skydiveに代わるオープンソースの約30 MBのGo」を扱っています。",
-          "macOS 14以降、Windows、Linux向けのOpenAI Skydiveに代わるオープンソースの約30 MBのGo製代替ツール — リアルタイム音声、クリック スルー画面注釈、デフォルトで読み取り専用、BYOK（Qwen、Gemini Live、OpenAI、Ollama）、MCP。",
+          "この記事は「OpenAI Skydiveに代わるオープンソースの約30 MBのGo言語版」を扱っています。",
+          "macOS 14以降、Windows、Linux向けのOpenAI Skydiveに代わるオープンソースの約30 MBのGo製アプリ — リアルタイム音声、クリック スルー画面注釈、デフォルトで読み取り専用、BYOK（Qwen、Gemini Live、OpenAI、Ollama）、MCP。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       },
@@ -67,7 +67,7 @@
         "title": "Gemini Helium",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
         "points": 73,
-        "comments": 424,
+        "comments": 531,
         "author": "_hmj",
         "createdAt": "2026-12-18T16:33:12Z",
         "domain": "blog.google",
@@ -87,7 +87,7 @@
         "title": "Anthropic's Rattle Language",
         "url": "https://github.com/anthropics/rattle",
         "points": 73,
-        "comments": 321,
+        "comments": 370,
         "author": "guybedo",
         "createdAt": "2026-12-18T16:15:01Z",
         "domain": "github.com",
@@ -104,7 +104,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-18T21:55:40.514Z",
+    "fetchedAt": "2026-12-19T05:04:22.849Z",
     "mock": false
   },
   "xTrends": {
@@ -113,17 +113,17 @@
         "topic": "Gemini Helium",
         "locationLabel": "米国",
         "bestRank": 1,
-        "appearances": 8,
+        "appearances": 10,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-18T21:55:40.430Z",
+        "observedAt": "2026-12-19T05:04:22.729Z",
         "url": "https://x.com/search?q=Gemini%20Helium&src=typed_query&f=live",
         "articleTitle": "Gemini Helium",
         "articleTitleJa": "Gemini・ヘリウム",
         "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
         "articleSource": "blog.google",
         "articlePublishedAt": "2026-12-18T16:33:12Z",
-        "summaryJa": "GoogleがGemini Heliumを発表。低レイテンシーと低コストで大量のワークフローとコーディングタスクを処理します。新機能をご覧ください。",
+        "summaryJa": "GoogleがGemini Heliumを発表。低レイテンシーと低コストで、大量のワークフローとコーディングタスクを処理します。新機能をご覧ください。",
         "translationVersion": 3
       },
       {
@@ -133,7 +133,7 @@
         "appearances": 6,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-18T21:55:40.430Z",
+        "observedAt": "2026-12-19T05:04:22.729Z",
         "url": "https://x.com/search?q=GPT-Live-1.2&src=typed_query&f=live",
         "articleTitle": "GPT‑Live‑1.2 with full-duplex video",
         "articleTitleJa": "全二重ビデオ対応GPT‑Live‑1.2",
@@ -150,22 +150,22 @@
         "appearances": 6,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-18T21:55:40.430Z",
+        "observedAt": "2026-12-19T05:04:22.729Z",
         "url": "https://x.com/search?q=Grok%204.8&src=typed_query&f=live",
         "articleTitle": "Grok 4.8",
         "articleTitleJa": "公開トレンド: Grok 4.8",
         "articleUrl": "https://trends24.in/united-states/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-18T21:55:40.430Z",
+        "articlePublishedAt": "2026-12-19T05:04:22.729Z",
         "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
       }
     ],
-    "fetchedAt": "2026-12-18T21:55:40.514Z",
+    "fetchedAt": "2026-12-19T05:04:22.849Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-18T21:55:46.933Z"
+    "articleFetchedAt": "2026-12-19T05:04:29.776Z"
   }
 }
