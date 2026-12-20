@@ -2,72 +2,10 @@
   "news": {
     "items": [
       {
-        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-        "points": 133,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-19T20:05:57.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "研究",
-        "impact": "高",
-        "titleJa": "Anthropicは安全性のためにAI研究を制限しているのか、それとも競合他社を「足かせ」にしているのか？",
-        "summaryJa": "この記事は「Anthropicは安全性のためにAI研究を制限しているのか、それとも競合他社を「足かせ」にしているのか？」を扱っています。Anthropicは、「このアプローチが不評となることを予想しています」と述べています。一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。",
-        "keyPoints": [
-          "この記事は「Anthropicは安全性のためにAI研究を制限しているのか、それとも競合他社を「足かせ」にしているのか。",
-          "Anthropicは、「このアプローチが不評となることを予想しています」と述べています。",
-          "一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。"
-        ]
-      },
-      {
-        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-        "url": "https://news.ycombinator.com/item?id=50968353",
-        "points": 121,
-        "comments": 510,
-        "author": "f6v",
-        "createdAt": "2026-12-19T18:29:30Z",
-        "domain": "news.ycombinator.com",
-        "sourceType": "hn",
-        "category": "開発ツール",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "HNに報告：Opus 5.5が「生物学関連」のコードで動作を拒否",
-        "summaryJa": "この記事は「HNに報告：Opus 5.5が「生物学関連」のコードで動作を拒否」を扱っています。私はポスドクで、生物医学研究に携わっています。私たちのグループは、ヒトの血球の計算分析に焦点を当てており、当グループのデータを使用して深層学習モデルを日常的にトレーニングしています。",
-        "keyPoints": [
-          "この記事は「HNに報告：Opus 5.5が「生物学関連」のコードで動作を拒否」を扱っています。",
-          "私はポスドクで、生物医学研究に携わっています。",
-          "私たちのグループは、ヒトの血球の計算分析に焦点を当てており、当グループのデータを使用して深層学習モデルを日常的にトレーニングしています。"
-        ]
-      },
-      {
-        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-        "points": 105,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-19T20:43:28.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIニュース",
-        "impact": "高",
-        "titleJa": "FAAの内部告発者が、AIの導入により航空管制官が「混乱し、不満を抱いている」と述べています",
-        "summaryJa": "この記事は「FAAの内部告発者が、AIの導入により航空管制官が「混乱し、不満を抱いている」と述べています」を扱っています。米国連邦航空局（FAA）の航空管制官は、SMARTシステムと呼ばれるAIツールの「性急な導入」により、同僚たちが「混乱し、不満を抱いている」と述べました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
-        "keyPoints": [
-          "この記事は「FAAの内部告発者が、AIの導入により航空管制官が「混乱し、不満を抱いている」と述べています」を扱っています。",
-          "米国連邦航空局（FAA）の航空管制官は、SMARTシステムと呼ばれるAIツールの「性急な導入」により、同僚たちが「混乱し、不満を抱いている」と述べました。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
         "title": "Don't pay Claude API rates",
         "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
         "points": 101,
-        "comments": 412,
+        "comments": 429,
         "author": "lukasschwab",
         "createdAt": "2026-12-19T22:47:07Z",
         "domain": "lukasschwab.me",
@@ -87,7 +25,7 @@
         "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
         "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
         "points": 101,
-        "comments": 266,
+        "comments": 275,
         "author": "aghuang",
         "createdAt": "2026-12-20T00:59:15Z",
         "domain": "alphaxiv.org",
@@ -102,9 +40,71 @@
           "alphaxiv.orgが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
+      },
+      {
+        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+        "points": 79,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-20T17:26:34.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIニュース",
+        "impact": "中",
+        "titleJa": "ティモシー・シャラメがSNLの締めくくりでAIのガードレールを訴える",
+        "summaryJa": "この記事は「ティモシー・シャラメがSNLの締めくくりでAIのガードレールを訴える」を扱っています。ティモシー・シャラメさんは、「サタデー・ナイト・ライブ」の4回目の司会を、FワードとAI業界への訴えで締めくくりました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「ティモシー・シャラメがSNLの締めくくりでAIのガードレールを訴える」を扱っています。",
+          "ティモシー・シャラメさんは、「サタデー・ナイト・ライブ」の4回目の司会を、FワードとAI業界への訴えで締めくくりました。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+        "points": 79,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-20T16:10:00.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIニュース",
+        "impact": "中",
+        "titleJa": "a16zのマーティン・カサド氏はAI分野で大成功を収め、独自の「ウエストワールド」を構築しています",
+        "summaryJa": "この記事は「a16zのマーティン・カサド氏はAI分野で大成功を収め、独自の「ウエストワールド」を構築しています」を扱っています。マーティン・カサド氏は、AIに全面的に賭けており、『ウエストワールド』に触発された永続的な世界を構築しています。彼は自分の家をGrokbotに託し、「奇妙な科学」の家を建てさせています。",
+        "keyPoints": [
+          "この記事は「a16zのマーティン・カサド氏はAI分野で大成功を収め、独自の「ウエストワールド」を構築しています」を扱っています。",
+          "マーティン・カサド氏は、AIに全面的に賭けており、『ウエストワールド』に触発された永続的な世界を構築しています。",
+          "彼は自分の家をGrokbotに託し、「奇妙な科学」の家を建てさせています。"
+        ]
+      },
+      {
+        "title": "Block Anthropic traffic from your websites",
+        "url": "https://github.com/LEXUGE/robotic",
+        "points": 73,
+        "comments": 541,
+        "author": "ashbreaker",
+        "createdAt": "2026-12-20T12:37:23Z",
+        "domain": "github.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "ウェブサイトからのAnthropicトラフィックをブロックする",
+        "summaryJa": "この記事は「ウェブサイトからのAnthropicトラフィックをブロックする」を扱っています。既知のAnthropicソースネットワークをブロックします。GitHubでアカウントを作成して、LEXUGE/ロボット開発に貢献しましょう。",
+        "keyPoints": [
+          "この記事は「ウェブサイトからのAnthropicトラフィックをブロックする」を扱っています。",
+          "既知のAnthropicソースネットワークをブロックします。",
+          "GitHubでアカウントを作成して、LEXUGE/ロボット開発に貢献しましょう。"
+        ]
       }
     ],
-    "fetchedAt": "2026-12-20T17:17:39.417Z",
+    "fetchedAt": "2026-12-20T21:32:38.917Z",
     "mock": false
   },
   "xTrends": {
@@ -112,17 +112,17 @@
       {
         "topic": "ニセモノAI",
         "locationLabel": "日本",
-        "bestRank": 27,
-        "appearances": 4,
+        "bestRank": 21,
+        "appearances": 6,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/japan/",
-        "observedAt": "2026-12-20T17:17:39.360Z",
+        "observedAt": "2026-12-20T21:32:38.792Z",
         "url": "https://x.com/search?q=%E3%83%8B%E3%82%BB%E3%83%A2%E3%83%8EAI&src=typed_query&f=live",
         "articleTitle": "ニセモノAI",
         "articleTitleJa": "公開トレンド: ニセモノAI",
         "articleUrl": "https://trends24.in/japan/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-20T17:17:39.360Z",
+        "articlePublishedAt": "2026-12-20T21:32:38.792Z",
         "summaryJa": "日本のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
@@ -131,10 +131,10 @@
         "topic": "Anthropic",
         "locationLabel": "豪州",
         "bestRank": 17,
-        "appearances": 19,
+        "appearances": 24,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/australia/",
-        "observedAt": "2026-12-20T17:17:39.389Z",
+        "observedAt": "2026-12-20T21:32:38.897Z",
         "url": "https://x.com/search?q=Anthropic&src=typed_query&f=live",
         "articleTitle": "Anthropic is becoming one of the greatest threats to scientific freedom",
         "articleTitleJa": "アントロピックは、科学の自由に対する最大の脅威の1つになりつつあります。",
@@ -143,29 +143,12 @@
         "articlePublishedAt": "2026-12-19T14:06:24Z",
         "summaryJa": "https://twitter.com/ylecun/status/2134295429923676256もご覧ください。",
         "translationVersion": 3
-      },
-      {
-        "topic": "Gemini Helium",
-        "locationLabel": "豪州",
-        "bestRank": 49,
-        "appearances": 2,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/australia/",
-        "observedAt": "2026-12-20T17:17:39.389Z",
-        "url": "https://x.com/search?q=Gemini%20Helium&src=typed_query&f=live",
-        "articleTitle": "Gemini Helium",
-        "articleTitleJa": "Gemini・ヘリウム",
-        "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "articleSource": "blog.google",
-        "articlePublishedAt": "2026-12-18T16:33:12Z",
-        "summaryJa": "GoogleがGemini Heliumを発表。低レイテンシーと低コストで、大量のワークフローとコーディングタスクを処理します。新機能をご覧ください。",
-        "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-20T17:17:39.417Z",
+    "fetchedAt": "2026-12-20T21:32:38.917Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-20T17:17:46.506Z"
+    "articleFetchedAt": "2026-12-20T21:32:41.614Z"
   }
 }
