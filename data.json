@@ -2,92 +2,72 @@
   "news": {
     "items": [
       {
-        "title": "Don't pay Claude API rates",
-        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "title": "Anthropic's developer backlash has officially broken a GitHub record",
+        "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
         "points": 101,
-        "comments": 429,
-        "author": "lukasschwab",
-        "createdAt": "2026-12-19T22:47:07Z",
-        "domain": "lukasschwab.me",
+        "comments": 181,
+        "author": "g42gregory",
+        "createdAt": "2026-12-21T00:50:08Z",
+        "domain": "twitter.com",
         "sourceType": "hn",
-        "category": "AIモデル",
+        "category": "開発ツール",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "Claude APIの料金を支払わない",
-        "summaryJa": "この記事は「Claude APIの料金を支払わない」を扱っています。lukasschwab.meが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "Anthropicの開発者からの反発が、正式にGitHubの記録を破りました",
+        "summaryJa": "この記事は「Anthropicの開発者からの反発が、正式にGitHubの記録を破りました」を扱っています。twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、開発フロー、API、セキュリティ、運用コストへの影響が確認ポイントです。",
         "keyPoints": [
-          "この記事は「Claude APIの料金を支払わない」を扱っています。",
-          "lukasschwab.meが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+          "この記事は「Anthropicの開発者からの反発が、正式にGitHubの記録を破りました」を扱っています。",
+          "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術者にとっては、開発フロー、API、セキュリティ、運用コストへの影響が確認ポイントです。"
         ]
       },
       {
-        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-        "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-        "points": 101,
-        "comments": 275,
-        "author": "aghuang",
-        "createdAt": "2026-12-20T00:59:15Z",
-        "domain": "alphaxiv.org",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Q上の楕円曲線に関するバーチとスウィナートン＝ダイアーのランク予想",
-        "summaryJa": "この記事は「Q上の楕円曲線に関するバーチとスウィナートン＝ダイアーのランク予想」を扱っています。alphaxiv.orgが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
-        "keyPoints": [
-          "この記事は「Q上の楕円曲線に関するバーチとスウィナートン＝ダイアーのランク予想」を扱っています。",
-          "alphaxiv.orgが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
-        ]
-      },
-      {
-        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-        "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
         "points": 79,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-20T17:26:34.000Z",
+        "createdAt": "2026-12-21T01:00:00.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "中",
-        "titleJa": "ティモシー・シャラメがSNLの締めくくりでAIのガードレールを訴える",
-        "summaryJa": "この記事は「ティモシー・シャラメがSNLの締めくくりでAIのガードレールを訴える」を扱っています。ティモシー・シャラメさんは、「サタデー・ナイト・ライブ」の4回目の司会を、FワードとAI業界への訴えで締めくくりました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "インドでは、AIの力も借りて占星術アプリがマッチングアプリを上回る",
+        "summaryJa": "この記事は「インドでは、AIの力も借りて占星術アプリがマッチングアプリを上回る」を扱っています。インドにおける占星術アプリのダウンロード数は、1月から11月にかけて前年比100%以上増加しましたが、マッチングアプリのダウンロード数は15%減少しました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「ティモシー・シャラメがSNLの締めくくりでAIのガードレールを訴える」を扱っています。",
-          "ティモシー・シャラメさんは、「サタデー・ナイト・ライブ」の4回目の司会を、FワードとAI業界への訴えで締めくくりました。",
+          "この記事は「インドでは、AIの力も借りて占星術アプリがマッチングアプリを上回る」を扱っています。",
+          "インドにおける占星術アプリのダウンロード数は、1月から11月にかけて前年比100%以上増加しましたが、マッチングアプリのダウンロード数は15%減少しました。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
         "points": 79,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-20T16:10:00.000Z",
+        "createdAt": "2026-12-20T21:48:42.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "中",
-        "titleJa": "a16zのマーティン・カサド氏はAI分野で大成功を収め、独自の「ウエストワールド」を構築しています",
-        "summaryJa": "この記事は「a16zのマーティン・カサド氏はAI分野で大成功を収め、独自の「ウエストワールド」を構築しています」を扱っています。マーティン・カサド氏は、AIに全面的に賭けており、『ウエストワールド』に触発された永続的な世界を構築しています。彼は自分の家をGrokbotに託し、「奇妙な科学」の家を建てさせています。",
+        "titleJa": "『デューン』の監督が「この映画にAIは使われていない」と発言",
+        "summaryJa": "この記事は「『デューン』の監督が「この映画にAIは使われていない」と発言」を扱っています。「人間の創造性を置き換えるのであれば、問題があります」。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「a16zのマーティン・カサド氏はAI分野で大成功を収め、独自の「ウエストワールド」を構築しています」を扱っています。",
-          "マーティン・カサド氏は、AIに全面的に賭けており、『ウエストワールド』に触発された永続的な世界を構築しています。",
-          "彼は自分の家をGrokbotに託し、「奇妙な科学」の家を建てさせています。"
+          "この記事は「『デューン』の監督が「この映画にAIは使われていない」と発言」を扱っています。",
+          "「人間の創造性を置き換えるのであれば、問題があります」。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
         "title": "Block Anthropic traffic from your websites",
         "url": "https://github.com/LEXUGE/robotic",
         "points": 73,
-        "comments": 541,
+        "comments": 613,
         "author": "ashbreaker",
         "createdAt": "2026-12-20T12:37:23Z",
         "domain": "github.com",
@@ -102,9 +82,29 @@
           "既知のAnthropicソースネットワークをブロックします。",
           "GitHubでアカウントを作成して、LEXUGE/ロボット開発に貢献しましょう。"
         ]
+      },
+      {
+        "title": "Goodbye, Anthropic",
+        "url": "https://verne.sh/goodbye-anthropic/",
+        "points": 73,
+        "comments": 373,
+        "author": "v_e_r_n_e",
+        "createdAt": "2026-12-20T23:50:36Z",
+        "domain": "verne.sh",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "さようなら、Anthropic",
+        "summaryJa": "この記事は「さようなら、Anthropic」を扱っています。2024年3月以降、私はClaudeに5,945.90ドルと数百時間を費やしてきました。本日、すべてのサブスクリプションをキャンセルし、データをエクスポートし、アプリを削除します。",
+        "keyPoints": [
+          "この記事は「さようなら、Anthropic」を扱っています。",
+          "2024年3月以降、私はClaudeに5,945.90ドルと数百時間を費やしてきました。",
+          "本日、すべてのサブスクリプションをキャンセルし、データをエクスポートし、アプリを削除します。"
+        ]
       }
     ],
-    "fetchedAt": "2026-12-20T21:32:38.917Z",
+    "fetchedAt": "2026-12-21T05:31:29.531Z",
     "mock": false
   },
   "xTrends": {
@@ -113,16 +113,16 @@
         "topic": "ニセモノAI",
         "locationLabel": "日本",
         "bestRank": 21,
-        "appearances": 6,
+        "appearances": 7,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/japan/",
-        "observedAt": "2026-12-20T21:32:38.792Z",
+        "observedAt": "2026-12-21T05:31:29.517Z",
         "url": "https://x.com/search?q=%E3%83%8B%E3%82%BB%E3%83%A2%E3%83%8EAI&src=typed_query&f=live",
         "articleTitle": "ニセモノAI",
         "articleTitleJa": "公開トレンド: ニセモノAI",
         "articleUrl": "https://trends24.in/japan/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-20T21:32:38.792Z",
+        "articlePublishedAt": "2026-12-21T05:31:29.517Z",
         "summaryJa": "日本のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
@@ -130,11 +130,11 @@
       {
         "topic": "Anthropic",
         "locationLabel": "豪州",
-        "bestRank": 17,
+        "bestRank": 14,
         "appearances": 24,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/australia/",
-        "observedAt": "2026-12-20T21:32:38.897Z",
+        "observedAt": "2026-12-21T05:31:29.465Z",
         "url": "https://x.com/search?q=Anthropic&src=typed_query&f=live",
         "articleTitle": "Anthropic is becoming one of the greatest threats to scientific freedom",
         "articleTitleJa": "アントロピックは、科学の自由に対する最大の脅威の1つになりつつあります。",
@@ -145,10 +145,10 @@
         "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-20T21:32:38.917Z",
+    "fetchedAt": "2026-12-21T05:31:29.531Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-20T21:32:41.614Z"
+    "articleFetchedAt": "2026-12-21T05:31:32.598Z"
   }
 }
