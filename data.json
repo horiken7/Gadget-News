@@ -2,92 +2,72 @@
   "news": {
     "items": [
       {
-        "title": "Anthropic's developer backlash has officially broken a GitHub record",
-        "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-        "points": 101,
-        "comments": 181,
-        "author": "g42gregory",
-        "createdAt": "2026-12-21T00:50:08Z",
-        "domain": "twitter.com",
-        "sourceType": "hn",
-        "category": "開発ツール",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Anthropicの開発者からの反発が、正式にGitHubの記録を破りました",
-        "summaryJa": "この記事は「Anthropicの開発者からの反発が、正式にGitHubの記録を破りました」を扱っています。twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、開発フロー、API、セキュリティ、運用コストへの影響が確認ポイントです。",
-        "keyPoints": [
-          "この記事は「Anthropicの開発者からの反発が、正式にGitHubの記録を破りました」を扱っています。",
-          "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、開発フロー、API、セキュリティ、運用コストへの影響が確認ポイントです。"
-        ]
-      },
-      {
-        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-        "points": 79,
+        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "points": 107,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-21T01:00:00.000Z",
+        "createdAt": "2026-12-21T14:52:36.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
         "category": "AIニュース",
-        "impact": "中",
-        "titleJa": "インドでは、AIの力も借りて占星術アプリがマッチングアプリを上回る",
-        "summaryJa": "この記事は「インドでは、AIの力も借りて占星術アプリがマッチングアプリを上回る」を扱っています。インドにおける占星術アプリのダウンロード数は、1月から11月にかけて前年比100%以上増加しましたが、マッチングアプリのダウンロード数は15%減少しました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "impact": "高",
+        "titleJa": "AIエージェントのInstinctを使えばAmazonを閲覧できるようになりましたが、お会計にはAlexaを使用する必要があります",
+        "summaryJa": "この記事は「AIエージェントのInstinctを使えばAmazonを閲覧できるようになりましたが、お会計にはAlexaを使用する必要があります」を扱っています。AmazonとInstinctはエージェントコマースで提携しましたが、Amazonの契約ではAlexaが関与し続けます。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「インドでは、AIの力も借りて占星術アプリがマッチングアプリを上回る」を扱っています。",
-          "インドにおける占星術アプリのダウンロード数は、1月から11月にかけて前年比100%以上増加しましたが、マッチングアプリのダウンロード数は15%減少しました。",
+          "この記事は「AIエージェントのInstinctを使えばAmazonを閲覧できるようになりましたが、お会計にはAlexaを使用する必要があります」を扱っています。",
+          "AmazonとInstinctはエージェントコマースで提携しましたが、Amazonの契約ではAlexaが関与し続けます。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "‘Dune’ director says ‘there’s no AI in the film’",
-        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "points": 93,
+        "comments": 125,
+        "author": "pcvarmint",
+        "createdAt": "2026-12-21T01:30:52Z",
+        "domain": "cnbc.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Anthropicが、Claudeが新しいAIモデルの事前トレーニングに使用されるのを阻止",
+        "summaryJa": "この記事は「Anthropicが、Claudeが新しいAIモデルの事前トレーニングに使用されるのを阻止」を扱っています。また、Anthropicは設立以来、AI安全性運動と密接に関連してきました。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「Anthropicが、Claudeが新しいAIモデルの事前トレーニングに使用されるのを阻止」を扱っています。",
+          "また、Anthropicは設立以来、AI安全性運動と密接に関連してきました。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+        ]
+      },
+      {
+        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+        "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
         "points": 79,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-20T21:48:42.000Z",
+        "createdAt": "2026-12-21T14:34:10.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
-        "category": "AIニュース",
+        "category": "研究",
         "impact": "中",
-        "titleJa": "『デューン』の監督が「この映画にAIは使われていない」と発言",
-        "summaryJa": "この記事は「『デューン』の監督が「この映画にAIは使われていない」と発言」を扱っています。「人間の創造性を置き換えるのであれば、問題があります」。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "OpenAIは、「パープレキシティ」がAIの速度制限に役立つ可能性があると考えています。研究者たちはいくつかの盲点を見出しています",
+        "summaryJa": "この記事は「OpenAIは、「パープレキシティ」がAIの速度制限に役立つ可能性があると考えています。研究者たちはいくつかの盲点を見出しています」を扱っています。パープレキシティは、最先端のAIモデルの能力を正確に測定する方法を提供しますが、それは聞くほど単純なことではありません。一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。",
         "keyPoints": [
-          "この記事は「『デューン』の監督が「この映画にAIは使われていない」と発言」を扱っています。",
-          "「人間の創造性を置き換えるのであれば、問題があります」。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "Block Anthropic traffic from your websites",
-        "url": "https://github.com/LEXUGE/robotic",
-        "points": 73,
-        "comments": 613,
-        "author": "ashbreaker",
-        "createdAt": "2026-12-20T12:37:23Z",
-        "domain": "github.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "ウェブサイトからのAnthropicトラフィックをブロックする",
-        "summaryJa": "この記事は「ウェブサイトからのAnthropicトラフィックをブロックする」を扱っています。既知のAnthropicソースネットワークをブロックします。GitHubでアカウントを作成して、LEXUGE/ロボット開発に貢献しましょう。",
-        "keyPoints": [
-          "この記事は「ウェブサイトからのAnthropicトラフィックをブロックする」を扱っています。",
-          "既知のAnthropicソースネットワークをブロックします。",
-          "GitHubでアカウントを作成して、LEXUGE/ロボット開発に貢献しましょう。"
+          "この記事は「OpenAIは、「パープレキシティ」がAIの速度制限に役立つ可能性があると考えています。",
+          "研究者たちはいくつかの盲点を見出しています」を扱っています。",
+          "パープレキシティは、最先端のAIモデルの能力を正確に測定する方法を提供しますが、それは聞くほど単純なことではありません。"
         ]
       },
       {
         "title": "Goodbye, Anthropic",
         "url": "https://verne.sh/goodbye-anthropic/",
         "points": 73,
-        "comments": 373,
+        "comments": 821,
         "author": "v_e_r_n_e",
         "createdAt": "2026-12-20T23:50:36Z",
         "domain": "verne.sh",
@@ -102,9 +82,29 @@
           "2024年3月以降、私はClaudeに5,945.90ドルと数百時間を費やしてきました。",
           "本日、すべてのサブスクリプションをキャンセルし、データをエクスポートし、アプリを削除します。"
         ]
+      },
+      {
+        "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+        "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+        "points": 73,
+        "comments": 344,
+        "author": "matthieu_bl",
+        "createdAt": "2026-12-21T09:32:34Z",
+        "domain": "twitter.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Anthropic社に対して：「他者から学んだことを還元するのに、あまり良い方法ではありません」",
+        "summaryJa": "この記事は「Anthropic社に対して：「他者から学んだことを還元するのに、あまり良い方法ではありません」」を扱っています。twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "keyPoints": [
+          "この記事は「Anthropic社に対して：「他者から学んだことを還元するのに、あまり良い方法ではありません」」を扱っています。",
+          "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+        ]
       }
     ],
-    "fetchedAt": "2026-12-21T05:31:29.531Z",
+    "fetchedAt": "2026-12-21T15:05:58.613Z",
     "mock": false
   },
   "xTrends": {
@@ -113,28 +113,45 @@
         "topic": "ニセモノAI",
         "locationLabel": "日本",
         "bestRank": 21,
-        "appearances": 7,
+        "appearances": 5,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/japan/",
-        "observedAt": "2026-12-21T05:31:29.517Z",
+        "observedAt": "2026-12-21T15:05:58.594Z",
         "url": "https://x.com/search?q=%E3%83%8B%E3%82%BB%E3%83%A2%E3%83%8EAI&src=typed_query&f=live",
         "articleTitle": "ニセモノAI",
         "articleTitleJa": "公開トレンド: ニセモノAI",
         "articleUrl": "https://trends24.in/japan/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-21T05:31:29.517Z",
+        "articlePublishedAt": "2026-12-21T15:05:58.594Z",
         "summaryJa": "日本のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
       },
       {
+        "topic": "GPT-Ada",
+        "locationLabel": "米国",
+        "bestRank": 7,
+        "appearances": 2,
+        "trendSource": "Trends24",
+        "sourceUrl": "https://trends24.in/united-states/",
+        "observedAt": "2026-12-21T15:05:58.550Z",
+        "url": "https://x.com/search?q=GPT-Ada&src=typed_query&f=live",
+        "articleTitle": "GPT‑Ada helps physicists make progress on decades-old problems",
+        "articleTitleJa": "GPT‑Adaは、物理学者が数十年来の問題を解決するのに役立ちます",
+        "articleUrl": "https://openai.com/index/gpt-ada-physics/",
+        "articleSource": "openai.com",
+        "articlePublishedAt": "2026-12-21T13:56:21Z",
+        "summaryJa": "2つのプレプリント論文において、物理学者たちはGPT-Adaがどのように宇宙の加速膨張をモデル化し、標準模型のリアルタイムシミュレーションに近づくのに役立ったかを説明しています。",
+        "translationVersion": 3
+      },
+      {
         "topic": "Anthropic",
         "locationLabel": "豪州",
         "bestRank": 14,
-        "appearances": 24,
+        "appearances": 15,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/australia/",
-        "observedAt": "2026-12-21T05:31:29.465Z",
+        "observedAt": "2026-12-21T15:05:58.521Z",
         "url": "https://x.com/search?q=Anthropic&src=typed_query&f=live",
         "articleTitle": "Anthropic is becoming one of the greatest threats to scientific freedom",
         "articleTitleJa": "アントロピックは、科学の自由に対する最大の脅威の1つになりつつあります。",
@@ -145,10 +162,10 @@
         "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-21T05:31:29.531Z",
+    "fetchedAt": "2026-12-21T15:05:58.613Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-21T05:31:32.598Z"
+    "articleFetchedAt": "2026-12-21T15:06:05.197Z"
   }
 }
