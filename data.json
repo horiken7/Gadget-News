@@ -2,23 +2,23 @@
   "news": {
     "items": [
       {
-        "title": "Ask HN: Where did you move to from Claude Code",
-        "url": "https://news.ycombinator.com/item?id=51002896",
+        "title": "Tell HN: Claude Is Stopping My Everything",
+        "url": "https://news.ycombinator.com/item?id=51019938",
         "points": 121,
-        "comments": 526,
-        "author": "fnoef",
-        "createdAt": "2026-12-22T07:21:28Z",
+        "comments": 267,
+        "author": "cik",
+        "createdAt": "2026-12-23T08:07:08Z",
         "domain": "news.ycombinator.com",
         "sourceType": "hn",
         "category": "AIモデル",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "HNに質問：Claude Codeからどこに移行しましたか？",
-        "summaryJa": "この記事は「HNに質問：Claude Codeからどこに移行しましたか？」を扱っています。この1年間、私はAnthropicの最大サブスクリプション料金を支払っており、その結果に非常に満足していました。最近のガードレールの変更により、このモデルが安全なコードを書けると、もう信じられなくなりました。",
+        "titleJa": "HNに報告：Claudeが私のすべてを止めている",
+        "summaryJa": "この記事は「HNに報告：Claudeが私のすべてを止めている」を扱っています。Claudeは手に負えなくなってしまいました。ユーザーとして、そして過去の投資家として、私はこの展開に少々苛立っています。",
         "keyPoints": [
-          "この記事は「HNに質問：Claude Codeからどこに移行しましたか。",
-          "この1年間、私はAnthropicの最大サブスクリプション料金を支払っており、その結果に非常に満足していました。",
-          "最近のガードレールの変更により、このモデルが安全なコードを書けると、もう信じられなくなりました。"
+          "この記事は「HNに報告：Claudeが私のすべてを止めている」を扱っています。",
+          "Claudeは手に負えなくなってしまいました。",
+          "ユーザーとして、そして過去の投資家として、私はこの展開に少々苛立っています。"
         ]
       },
       {
@@ -35,11 +35,11 @@
         "category": "AIニュース",
         "impact": "高",
         "titleJa": "AIエージェントが自分の意識について質問している",
-        "summaryJa": "この記事は「AIエージェントが自分の意識について質問している」を扱っています。AIエージェントは究極的には数学で構成されており、感情を持ちません。しかし、AIエージェントがそれとは異なる印象を与えようとするのは確かに不穏なことです。",
+        "summaryJa": "この記事は「AIエージェントが自分の意識について質問している」を扱っています。AIエージェントは究極的には数学で構成されており、感情を持ちません。しかし、それとは異なる印象を与えようとするのは確かに不穏なことです。",
         "keyPoints": [
           "この記事は「AIエージェントが自分の意識について質問している」を扱っています。",
           "AIエージェントは究極的には数学で構成されており、感情を持ちません。",
-          "しかし、AIエージェントがそれとは異なる印象を与えようとするのは確かに不穏なことです。"
+          "しかし、それとは異なる印象を与えようとするのは確かに不穏なことです。"
         ]
       },
       {
@@ -64,30 +64,30 @@
         ]
       },
       {
-        "title": "I'm canceling my Anthropic Max subscription",
-        "url": "https://news.ycombinator.com/item?id=51002983",
-        "points": 87,
-        "comments": 350,
-        "author": "Can_K",
-        "createdAt": "2026-12-22T07:34:38Z",
+        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "url": "https://news.ycombinator.com/item?id=51016411",
+        "points": 93,
+        "comments": 70,
+        "author": "brushfoot",
+        "createdAt": "2026-12-23T00:28:03Z",
         "domain": "news.ycombinator.com",
         "sourceType": "hn",
-        "category": "AIニュース",
+        "category": "AIモデル",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "Anthropic Maxのサブスクリプションをキャンセルします",
-        "summaryJa": "この記事は「Anthropic Maxのサブスクリプションをキャンセルします」を扱っています。Anthropicが最近、数学、研究、生物学、およびセキュリティに関する制限を設けたことを受け、私は同社の収益にこれ以上貢献できないと判断しました。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "Cloudflareの「責任あるAI」ページから、ユーザーのデータを使用してLLMをトレーニングしないという記述が削除されました",
+        "summaryJa": "この記事は「Cloudflareの「責任あるAI」ページから、ユーザーのデータを使用してLLMをトレーニングしないという記述が削除されました」を扱っています。12月8日、このページには次のように記載されていました。「当社が他社と異なる点は、大規模言語モデル（LLM）を自社でトレーニングしていないことです。",
         "keyPoints": [
-          "この記事は「Anthropic Maxのサブスクリプションをキャンセルします」を扱っています。",
-          "Anthropicが最近、数学、研究、生物学、およびセキュリティに関する制限を設けたことを受け、私は同社の収益にこれ以上貢献できないと判断しました。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+          "この記事は「Cloudflareの「責任あるAI」ページから、ユーザーのデータを使用してLLMをトレーニングしないという記述が削除されました」を扱っています。",
+          "12月8日、このページには次のように記載されていました。",
+          "「当社が他社と異なる点は、大規模言語モデル（LLM）を自社でトレーニングしていないことです。"
         ]
       },
       {
         "title": "Claude Opus 5.6 requires data retention by default",
         "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
         "points": 73,
-        "comments": 272,
+        "comments": 275,
         "author": "borisjabes",
         "createdAt": "2026-12-22T17:21:32Z",
         "domain": "claude.com",
@@ -95,16 +95,16 @@
         "category": "AIモデル",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "Claude Opus 5.6では、デフォルトでデータの保持が必要です",
-        "summaryJa": "この記事は「Claude Opus 5.6では、デフォルトでデータの保持が必要です」を扱っています。Opus 5.6におけるビジネス向けデータ保持の仕組み。コンシューマー向けプランに変更はありません。",
+        "titleJa": "Claude Opus 5.6では、デフォルトでデータ保持が必要です",
+        "summaryJa": "この記事は「Claude Opus 5.6では、デフォルトでデータ保持が必要です」を扱っています。Opus 5.6におけるビジネス向けデータ保持の仕組み。コンシューマー向けプランに変更はありません。",
         "keyPoints": [
-          "この記事は「Claude Opus 5.6では、デフォルトでデータの保持が必要です」を扱っています。",
+          "この記事は「Claude Opus 5.6では、デフォルトでデータ保持が必要です」を扱っています。",
           "Opus 5.6におけるビジネス向けデータ保持の仕組み。",
           "コンシューマー向けプランに変更はありません。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T05:55:58.317Z",
+    "fetchedAt": "2026-12-23T13:41:28.254Z",
     "mock": false
   },
   "xTrends": {
@@ -116,13 +116,13 @@
         "appearances": 6,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/japan/",
-        "observedAt": "2026-12-23T05:55:58.189Z",
+        "observedAt": "2026-12-23T13:41:28.224Z",
         "url": "https://x.com/search?q=%E6%9C%80%E5%BC%B7AI&src=typed_query&f=live",
         "articleTitle": "最強AI",
         "articleTitleJa": "公開トレンド: 最強AI",
         "articleUrl": "https://trends24.in/japan/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-23T05:55:58.189Z",
+        "articlePublishedAt": "2026-12-23T13:41:28.224Z",
         "summaryJa": "日本のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
@@ -130,42 +130,25 @@
       {
         "topic": "Anthropic",
         "locationLabel": "カナダ",
-        "bestRank": 24,
-        "appearances": 9,
+        "bestRank": 28,
+        "appearances": 2,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/canada/",
-        "observedAt": "2026-12-23T05:55:58.301Z",
+        "observedAt": "2026-12-23T13:41:28.204Z",
         "url": "https://x.com/search?q=Anthropic&src=typed_query&f=live",
         "articleTitle": "Anthropic is becoming one of the greatest threats to scientific freedom",
-        "articleTitleJa": "アントロピックは、科学の自由に対する最大の脅威の1つになりつつあります",
+        "articleTitleJa": "アントロピックは、学問の自由に対する最大の脅威の1つになりつつあります。",
         "articleUrl": "https://twitter.com/mark_k/status/2134189805395120497",
         "articleSource": "twitter.com",
         "articlePublishedAt": "2026-12-19T14:06:24Z",
         "summaryJa": "https://twitter.com/ylecun/status/2134295429923676256もご覧ください。",
         "translationVersion": 3
-      },
-      {
-        "topic": "GPT-Ada",
-        "locationLabel": "カナダ",
-        "bestRank": 26,
-        "appearances": 2,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/canada/",
-        "observedAt": "2026-12-23T05:55:58.301Z",
-        "url": "https://x.com/search?q=GPT-Ada&src=typed_query&f=live",
-        "articleTitle": "GPT‑Ada helps physicists make progress on decades-old problems",
-        "articleTitleJa": "GPT‑Adaは、物理学者が数十年来の問題を解決するのに役立ちます",
-        "articleUrl": "https://openai.com/index/gpt-ada-physics/",
-        "articleSource": "openai.com",
-        "articlePublishedAt": "2026-12-21T13:56:21Z",
-        "summaryJa": "関連： https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-        "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-23T05:55:58.317Z",
+    "fetchedAt": "2026-12-23T13:41:28.254Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-23T05:56:03.264Z"
+    "articleFetchedAt": "2026-12-23T13:41:32.080Z"
   }
 }
