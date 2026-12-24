@@ -2,26 +2,6 @@
   "news": {
     "items": [
       {
-        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-        "url": "https://news.ycombinator.com/item?id=51020354",
-        "points": 147,
-        "comments": 418,
-        "author": "fouc",
-        "createdAt": "2026-12-23T08:57:45Z",
-        "domain": "news.ycombinator.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "HNに質問：最終的に「AIの安全性とガードレール」はディストピアにつながるでしょうか？",
-        "summaryJa": "この記事は「HNに質問：最終的に「AIの安全性とガードレール」はディストピアにつながるでしょうか？」を扱っています。10年か20年以内に、AIが私たちがテクノロジーと接する主なインターフェースになる可能性は十分にありそうです。すべてのデスクトッププログラム、モバイルアプリ、そしてウェブのほとんどが、あらゆることに対してAIを直接使用することで統合されるでしょう。",
-        "keyPoints": [
-          "この記事は「HNに質問：最終的に「AIの安全性とガードレール」はディストピアにつながるでしょうか。",
-          "10年か20年以内に、AIが私たちがテクノロジーと接する主なインターフェースになる可能性は十分にありそうです。",
-          "すべてのデスクトッププログラム、モバイルアプリ、そしてウェブのほとんどが、あらゆることに対してAIを直接使用することで統合されるでしょう。"
-        ]
-      },
-      {
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "points": 133,
@@ -34,11 +14,11 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている",
-        "summaryJa": "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている」を扱っています。従業員およびフロンティアラボに所属する独立系研究者による2つの最新レポートによると、株式公開を果たした初のAI企業であるAnthropicは、何万人ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしています",
+        "summaryJa": "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしています」を扱っています。従業員およびフロンティアラボに所属する独立系研究者による2つの最新レポートによると、株式公開を果たした初のAI企業であるAnthropicは、何万ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている」を扱っています。",
-          "従業員およびフロンティアラボに所属する独立系研究者による2つの最新レポートによると、株式公開を果たした初のAI企業であるAnthropicは、何万人ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。",
+          "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしています」を扱っています。",
+          "従業員およびフロンティアラボに所属する独立系研究者による2つの最新レポートによると、株式公開を果たした初のAI企業であるAnthropicは、何万ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
@@ -56,38 +36,18 @@
         "category": "AIニュース",
         "impact": "高",
         "titleJa": "Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応の問い合わせが3,000%増加したと報告",
-        "summaryJa": "この記事は「Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応の問い合わせが3,000%増加したと報告」を扱っています。AIを活用したハッキングツールにより、国家を含む攻撃者はキャンペーンを加速し、見過ごされがちなセキュリティの脆弱性を悪用できるようになっています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "summaryJa": "この記事は「Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応の問い合わせが3,000%増加したと報告」を扱っています。AIを搭載したハッキングツールにより、国家を含む攻撃者はキャンペーンを加速し、見過ごされたセキュリティの脆弱性を悪用できるようになっています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
           "この記事は「Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応の問い合わせが3,000%増加したと報告」を扱っています。",
-          "AIを活用したハッキングツールにより、国家を含む攻撃者はキャンペーンを加速し、見過ごされがちなセキュリティの脆弱性を悪用できるようになっています。",
+          "AIを搭載したハッキングツールにより、国家を含む攻撃者はキャンペーンを加速し、見過ごされたセキュリティの脆弱性を悪用できるようになっています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "Tell HN: Claude is stopping my everything",
-        "url": "https://news.ycombinator.com/item?id=51019938",
-        "points": 121,
-        "comments": 708,
-        "author": "cik",
-        "createdAt": "2026-12-23T08:07:08Z",
-        "domain": "news.ycombinator.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "HNに投稿：Claudeが私のすべてを止めている",
-        "summaryJa": "この記事は「HNに投稿：Claudeが私のすべてを止めている」を扱っています。Claudeは手に負えなくなってしまいました。ユーザーとして、そして過去の投資家として、私はこの展開に少々苛立っています。",
-        "keyPoints": [
-          "この記事は「HNに投稿：Claudeが私のすべてを止めている」を扱っています。",
-          "Claudeは手に負えなくなってしまいました。",
-          "ユーザーとして、そして過去の投資家として、私はこの展開に少々苛立っています。"
         ]
       },
       {
         "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
         "url": "https://github.com/erfanzar/inferrex",
         "points": 101,
-        "comments": 89,
+        "comments": 97,
         "author": "erfanzar",
         "createdAt": "2026-12-23T13:43:24Z",
         "domain": "github.com",
@@ -96,23 +56,63 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "Show HN：Inferrax – RustとMetal 4.1 LLMエンジンが23 GiBで95B MoEを実行",
-        "summaryJa": "この記事は「Show HN：Inferrax – RustとMetal 4.1 LLMエンジンが23 GiBで95B MoEを実行」を扱っています。Appleシリコン向け独立型Rust + Metal 4.1 LLM推論およびサービングエンジン — 95B MoEモデルを約23 GiBのRAMで実行 - erfanzar/inferrax。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "summaryJa": "この記事は「Show HN：Inferrax – RustとMetal 4.1 LLMエンジンが23 GiBで95B MoEを実行」を扱っています。Apple Silicon用の独立したRust + Metal 4.1 LLM推論およびサービングエンジン — 約23 GiBのRAMで95B MoEモデルを実行 - erfanzar/inferrax。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
           "この記事は「Show HN：Inferrax – RustとMetal 4.1 LLMエンジンが23 GiBで95B MoEを実行」を扱っています。",
-          "Appleシリコン向け独立型Rust + Metal 4.1 LLM推論およびサービングエンジン — 95B MoEモデルを約23 GiBのRAMで実行 - erfanzar/inferrax。",
+          "Apple Silicon用の独立したRust + Metal 4.1 LLM推論およびサービングエンジン — 約23 GiBのRAMで95B MoEモデルを実行 - erfanzar/inferrax。",
           "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+        ]
+      },
+      {
+        "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+        "url": "https://news.ycombinator.com/item?id=51027707",
+        "points": 93,
+        "comments": 213,
+        "author": "stackghost",
+        "createdAt": "2026-12-23T19:26:21Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています",
+        "summaryJa": "この記事は「HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています」を扱っています。今日は、クリスマスをテーマにした楽しいミニCTFに参加していました。https://rootkit.zone/challenges/ 別件で、Daybreak Blueへのアクセス権があり、Anthropicの「エンシッティフィケーション（質の低下）」が伝染しているかどうかを試してみようと思いました。",
+        "keyPoints": [
+          "この記事は「HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています」を扱っています。",
+          "今日は、クリスマスをテーマにした楽しいミニCTFに参加していました。",
+          "https://rootkit.zone/challenges/ 別件で、Daybreak Blueへのアクセス権があり、Anthropicの「エンシッティフィケーション（質の低下）」が伝染しているかどうかを試してみようと思いました。"
+        ]
+      },
+      {
+        "title": "Tell HN: Anthropic doesn't need you forever",
+        "url": "https://news.ycombinator.com/item?id=51025030",
+        "points": 93,
+        "comments": 353,
+        "author": "ianmatson",
+        "createdAt": "2026-12-23T16:13:27Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "HNに伝える：Anthropicは永遠にあなたを必要としません",
+        "summaryJa": "この記事は「HNに伝える：Anthropicは永遠にあなたを必要としません」を扱っています。先週、Anthropicが最新の5.6モデルにおける事前トレーニングのユースケースを制限する決定を下したことに対し、大きな憤りが広がりました。多くの人がこの機会に「デ・Claude」を行い、サブスクリプションを解約して競合他社に乗り換え、Anthropicに圧力をかけることを期待し始めています。",
+        "keyPoints": [
+          "この記事は「HNに伝える：Anthropicは永遠にあなたを必要としません」を扱っています。",
+          "先週、Anthropicが最新の5.6モデルにおける事前トレーニングのユースケースを制限する決定を下したことに対し、大きな憤りが広がりました。",
+          "多くの人がこの機会に「デ・Claude」を行い、サブスクリプションを解約して競合他社に乗り換え、Anthropicに圧力をかけることを期待し始めています。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T01:24:53.445Z",
+    "fetchedAt": "2026-12-24T10:15:01.027Z",
     "mock": false
   },
   "xTrends": {
     "items": [],
-    "fetchedAt": "2026-12-24T01:24:53.445Z",
+    "fetchedAt": "2026-12-24T10:15:01.027Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-24T01:24:53.559Z"
+    "articleFetchedAt": "2026-12-24T10:15:01.156Z"
   }
 }
