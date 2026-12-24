@@ -14,60 +14,60 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしています",
-        "summaryJa": "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしています」を扱っています。従業員およびフロンティアラボに所属する独立系研究者による2つの最新レポートによると、株式公開を果たした初のAI企業であるAnthropicは、何万ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている",
+        "summaryJa": "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている」を扱っています。独立系研究者がフロンティアラボに潜入して作成した2つの最新レポートと従業員によると、株式公開を果たした初のAI企業であるAnthropicは、何万人ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしています」を扱っています。",
-          "従業員およびフロンティアラボに所属する独立系研究者による2つの最新レポートによると、株式公開を果たした初のAI企業であるAnthropicは、何万ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。",
+          "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている」を扱っています。",
+          "独立系研究者がフロンティアラボに潜入して作成した2つの最新レポートと従業員によると、株式公開を果たした初のAI企業であるAnthropicは、何万人ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-        "points": 133,
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "points": 105,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-23T16:43:29.000Z",
+        "createdAt": "2026-12-23T22:19:38.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応の問い合わせが3,000%増加したと報告",
-        "summaryJa": "この記事は「Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応の問い合わせが3,000%増加したと報告」を扱っています。AIを搭載したハッキングツールにより、国家を含む攻撃者はキャンペーンを加速し、見過ごされたセキュリティの脆弱性を悪用できるようになっています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "サム・アルトマン氏が新しい連邦機関の設立を提案。AIの安全性は「連邦政府の注目を必要としている」と述べる",
+        "summaryJa": "この記事は「サム・アルトマン氏が新しい連邦機関の設立を提案。AIの安全性は「連邦政府の注目を必要としている」と述べる」を扱っています。「モデルは今、いくつかの重要な点で人間よりも賢くなっています」とアルトマン氏はXの投稿で述べています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応の問い合わせが3,000%増加したと報告」を扱っています。",
-          "AIを搭載したハッキングツールにより、国家を含む攻撃者はキャンペーンを加速し、見過ごされたセキュリティの脆弱性を悪用できるようになっています。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+          "この記事は「サム・アルトマン氏が新しい連邦機関の設立を提案。",
+          "AIの安全性は「連邦政府の注目を必要としている」と述べる」を扱っています。",
+          "「モデルは今、いくつかの重要な点で人間よりも賢くなっています」とアルトマン氏はXの投稿で述べています。"
         ]
       },
       {
-        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-        "url": "https://github.com/erfanzar/inferrex",
-        "points": 101,
-        "comments": 97,
-        "author": "erfanzar",
-        "createdAt": "2026-12-23T13:43:24Z",
-        "domain": "github.com",
+        "title": "Anthropic's \"shadow company\" of AI agents",
+        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+        "points": 94,
+        "comments": 93,
+        "author": "yigalirani",
+        "createdAt": "2026-12-23T20:58:30Z",
+        "domain": "the-decoder.com",
         "sourceType": "hn",
-        "category": "AIモデル",
+        "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "Show HN：Inferrax – RustとMetal 4.1 LLMエンジンが23 GiBで95B MoEを実行",
-        "summaryJa": "この記事は「Show HN：Inferrax – RustとMetal 4.1 LLMエンジンが23 GiBで95B MoEを実行」を扱っています。Apple Silicon用の独立したRust + Metal 4.1 LLM推論およびサービングエンジン — 約23 GiBのRAMで95B MoEモデルを実行 - erfanzar/inferrax。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "AnthropicのAIエージェントの「影の会社」",
+        "summaryJa": "この記事は「AnthropicのAIエージェントの「影の会社」」を扱っています。「何ヶ月もの間、Anthropicの従業員が自らコードを書くことはありません」と語るのは、同社のスケーラブルな監視を担当する責任者、サミュエル・マークス氏です。代わりに、膨大な数のエージェントがほとんどの作業を処理しています。",
         "keyPoints": [
-          "この記事は「Show HN：Inferrax – RustとMetal 4.1 LLMエンジンが23 GiBで95B MoEを実行」を扱っています。",
-          "Apple Silicon用の独立したRust + Metal 4.1 LLM推論およびサービングエンジン — 約23 GiBのRAMで95B MoEモデルを実行 - erfanzar/inferrax。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+          "この記事は「AnthropicのAIエージェントの「影の会社」」を扱っています。",
+          "「何ヶ月もの間、Anthropicの従業員が自らコードを書くことはありません」と語るのは、同社のスケーラブルな監視を担当する責任者、サミュエル・マークス氏です。",
+          "代わりに、膨大な数のエージェントがほとんどの作業を処理しています。"
         ]
       },
       {
         "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
         "url": "https://news.ycombinator.com/item?id=51027707",
         "points": 93,
-        "comments": 213,
+        "comments": 220,
         "author": "stackghost",
         "createdAt": "2026-12-23T19:26:21Z",
         "domain": "news.ycombinator.com",
@@ -75,44 +75,44 @@
         "category": "AIモデル",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています",
-        "summaryJa": "この記事は「HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています」を扱っています。今日は、クリスマスをテーマにした楽しいミニCTFに参加していました。https://rootkit.zone/challenges/ 別件で、Daybreak Blueへのアクセス権があり、Anthropicの「エンシッティフィケーション（質の低下）」が伝染しているかどうかを試してみようと思いました。",
+        "titleJa": "HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています。",
+        "summaryJa": "この記事は「HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています。」を扱っています。今日は、クリスマスをテーマにした楽しいミニCTFに参加していました。https://rootkit.zone/challenges/ 別件で、Daybreak Blueへのアクセス権があり、Anthropicの「エンシッティフィケーション（悪質化）」が伝染しているかどうかを試してみようと思いました。",
         "keyPoints": [
-          "この記事は「HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています」を扱っています。",
+          "この記事は「HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています。",
           "今日は、クリスマスをテーマにした楽しいミニCTFに参加していました。",
-          "https://rootkit.zone/challenges/ 別件で、Daybreak Blueへのアクセス権があり、Anthropicの「エンシッティフィケーション（質の低下）」が伝染しているかどうかを試してみようと思いました。"
+          "https://rootkit.zone/challenges/ 別件で、Daybreak Blueへのアクセス権があり、Anthropicの「エンシッティフィケーション（悪質化）」が伝染しているかどうかを試してみようと思いました。"
         ]
       },
       {
-        "title": "Tell HN: Anthropic doesn't need you forever",
-        "url": "https://news.ycombinator.com/item?id=51025030",
+        "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+        "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
         "points": 93,
-        "comments": 353,
-        "author": "ianmatson",
-        "createdAt": "2026-12-23T16:13:27Z",
-        "domain": "news.ycombinator.com",
+        "comments": 140,
+        "author": "Michelangelo11",
+        "createdAt": "2026-12-23T19:02:35Z",
+        "domain": "theatlantic.com",
         "sourceType": "hn",
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "HNに伝える：Anthropicは永遠にあなたを必要としません",
-        "summaryJa": "この記事は「HNに伝える：Anthropicは永遠にあなたを必要としません」を扱っています。先週、Anthropicが最新の5.6モデルにおける事前トレーニングのユースケースを制限する決定を下したことに対し、大きな憤りが広がりました。多くの人がこの機会に「デ・Claude」を行い、サブスクリプションを解約して競合他社に乗り換え、Anthropicに圧力をかけることを期待し始めています。",
+        "titleJa": "監査官がAnthropic社をのぞき見。彼らは恐怖を抱いて立ち去りました",
+        "summaryJa": "この記事は「監査官がAnthropic社をのぞき見。彼らは恐怖を抱いて立ち去りました」を扱っています。theatlantic.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「HNに伝える：Anthropicは永遠にあなたを必要としません」を扱っています。",
-          "先週、Anthropicが最新の5.6モデルにおける事前トレーニングのユースケースを制限する決定を下したことに対し、大きな憤りが広がりました。",
-          "多くの人がこの機会に「デ・Claude」を行い、サブスクリプションを解約して競合他社に乗り換え、Anthropicに圧力をかけることを期待し始めています。"
+          "この記事は「監査官がAnthropic社をのぞき見。",
+          "彼らは恐怖を抱いて立ち去りました」を扱っています。",
+          "theatlantic.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T10:15:01.027Z",
+    "fetchedAt": "2026-12-24T18:42:27.875Z",
     "mock": false
   },
   "xTrends": {
     "items": [],
-    "fetchedAt": "2026-12-24T10:15:01.027Z",
+    "fetchedAt": "2026-12-24T18:42:27.875Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-24T10:15:01.156Z"
+    "articleFetchedAt": "2026-12-24T18:42:28.068Z"
   }
 }
