@@ -5,7 +5,7 @@
         "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
         "url": "https://news.ycombinator.com/item?id=51020354",
         "points": 147,
-        "comments": 384,
+        "comments": 418,
         "author": "fouc",
         "createdAt": "2026-12-23T08:57:45Z",
         "domain": "news.ycombinator.com",
@@ -13,11 +13,11 @@
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "HNに質問：最終的に「AIの安全性とガードレール」はディストピアにつながるのでしょうか？",
-        "summaryJa": "この記事は「HNに質問：最終的に「AIの安全性とガードレール」はディストピアにつながるのでしょうか？」を扱っています。10年か20年のうちに、AIが私たちがテクノロジーと接する際の主要なインターフェースになる可能性は十分にありそうです。すべてのデスクトッププログラム、モバイルアプリ、そしてウェブのほとんどが、あらゆることに対してAIを直接使用することで統合されるでしょう。",
+        "titleJa": "HNに質問：最終的に「AIの安全性とガードレール」はディストピアにつながるでしょうか？",
+        "summaryJa": "この記事は「HNに質問：最終的に「AIの安全性とガードレール」はディストピアにつながるでしょうか？」を扱っています。10年か20年以内に、AIが私たちがテクノロジーと接する主なインターフェースになる可能性は十分にありそうです。すべてのデスクトッププログラム、モバイルアプリ、そしてウェブのほとんどが、あらゆることに対してAIを直接使用することで統合されるでしょう。",
         "keyPoints": [
-          "この記事は「HNに質問：最終的に「AIの安全性とガードレール」はディストピアにつながるのでしょうか。",
-          "10年か20年のうちに、AIが私たちがテクノロジーと接する際の主要なインターフェースになる可能性は十分にありそうです。",
+          "この記事は「HNに質問：最終的に「AIの安全性とガードレール」はディストピアにつながるでしょうか。",
+          "10年か20年以内に、AIが私たちがテクノロジーと接する主なインターフェースになる可能性は十分にありそうです。",
           "すべてのデスクトッププログラム、モバイルアプリ、そしてウェブのほとんどが、あらゆることに対してAIを直接使用することで統合されるでしょう。"
         ]
       },
@@ -35,10 +35,10 @@
         "category": "AIニュース",
         "impact": "高",
         "titleJa": "Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている",
-        "summaryJa": "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている」を扱っています。独立系研究者がフロンティアラボに潜入して作成した2つの新しいレポートと従業員によると、最初の上場AI企業であるAnthropicは、何万人ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "summaryJa": "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている」を扱っています。従業員およびフロンティアラボに所属する独立系研究者による2つの最新レポートによると、株式公開を果たした初のAI企業であるAnthropicは、何万人ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
           "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている」を扱っています。",
-          "独立系研究者がフロンティアラボに潜入して作成した2つの新しいレポートと従業員によると、最初の上場AI企業であるAnthropicは、何万人ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。",
+          "従業員およびフロンティアラボに所属する独立系研究者による2つの最新レポートによると、株式公開を果たした初のAI企業であるAnthropicは、何万人ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
@@ -55,11 +55,11 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応に関する問い合わせが3,000%増加したと報告",
-        "summaryJa": "この記事は「Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応に関する問い合わせが3,000%増加したと報告」を扱っています。AIを搭載したハッキングツールにより、国家を含む攻撃者はキャンペーンを加速し、見過ごされたセキュリティの脆弱性を悪用できるようになっています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応の問い合わせが3,000%増加したと報告",
+        "summaryJa": "この記事は「Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応の問い合わせが3,000%増加したと報告」を扱っています。AIを活用したハッキングツールにより、国家を含む攻撃者はキャンペーンを加速し、見過ごされがちなセキュリティの脆弱性を悪用できるようになっています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応に関する問い合わせが3,000%増加したと報告」を扱っています。",
-          "AIを搭載したハッキングツールにより、国家を含む攻撃者はキャンペーンを加速し、見過ごされたセキュリティの脆弱性を悪用できるようになっています。",
+          "この記事は「Cloudflareが、AIハッキングの急増に伴い、12月のサイバー攻撃対応の問い合わせが3,000%増加したと報告」を扱っています。",
+          "AIを活用したハッキングツールにより、国家を含む攻撃者はキャンペーンを加速し、見過ごされがちなセキュリティの脆弱性を悪用できるようになっています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
@@ -67,7 +67,7 @@
         "title": "Tell HN: Claude is stopping my everything",
         "url": "https://news.ycombinator.com/item?id=51019938",
         "points": 121,
-        "comments": 683,
+        "comments": 708,
         "author": "cik",
         "createdAt": "2026-12-23T08:07:08Z",
         "domain": "news.ycombinator.com",
@@ -87,7 +87,7 @@
         "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
         "url": "https://github.com/erfanzar/inferrex",
         "points": 101,
-        "comments": 75,
+        "comments": 89,
         "author": "erfanzar",
         "createdAt": "2026-12-23T13:43:24Z",
         "domain": "github.com",
@@ -96,42 +96,23 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "Show HN：Inferrax – RustとMetal 4.1 LLMエンジンが23 GiBで95B MoEを実行",
-        "summaryJa": "この記事は「Show HN：Inferrax – RustとMetal 4.1 LLMエンジンが23 GiBで95B MoEを実行」を扱っています。Apple Silicon用の独立したRust + Metal 4.1 LLM推論およびサービングエンジン — 約23 GiBのRAMで95B MoEモデルを実行 - erfanzar/inferrax。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "summaryJa": "この記事は「Show HN：Inferrax – RustとMetal 4.1 LLMエンジンが23 GiBで95B MoEを実行」を扱っています。Appleシリコン向け独立型Rust + Metal 4.1 LLM推論およびサービングエンジン — 95B MoEモデルを約23 GiBのRAMで実行 - erfanzar/inferrax。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
           "この記事は「Show HN：Inferrax – RustとMetal 4.1 LLMエンジンが23 GiBで95B MoEを実行」を扱っています。",
-          "Apple Silicon用の独立したRust + Metal 4.1 LLM推論およびサービングエンジン — 約23 GiBのRAMで95B MoEモデルを実行 - erfanzar/inferrax。",
+          "Appleシリコン向け独立型Rust + Metal 4.1 LLM推論およびサービングエンジン — 95B MoEモデルを約23 GiBのRAMで実行 - erfanzar/inferrax。",
           "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-23T20:39:16.904Z",
+    "fetchedAt": "2026-12-24T01:24:53.445Z",
     "mock": false
   },
   "xTrends": {
-    "items": [
-      {
-        "topic": "最強AI",
-        "locationLabel": "日本",
-        "bestRank": 45,
-        "appearances": 1,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/japan/",
-        "observedAt": "2026-12-23T20:39:16.892Z",
-        "url": "https://x.com/search?q=%E6%9C%80%E5%BC%B7AI&src=typed_query&f=live",
-        "articleTitle": "最強AI",
-        "articleTitleJa": "公開トレンド: 最強AI",
-        "articleUrl": "https://trends24.in/japan/",
-        "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-23T20:39:16.892Z",
-        "summaryJa": "日本のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
-        "translationVersion": 3,
-        "articleFallback": true
-      }
-    ],
-    "fetchedAt": "2026-12-23T20:39:16.904Z",
+    "items": [],
+    "fetchedAt": "2026-12-24T01:24:53.445Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-23T20:39:17.585Z"
+    "articleFetchedAt": "2026-12-24T01:24:53.559Z"
   }
 }
