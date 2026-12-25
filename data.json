@@ -2,6 +2,26 @@
   "news": {
     "items": [
       {
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "points": 147,
+        "comments": 92,
+        "author": "dmitriisn",
+        "createdAt": "2026-12-25T15:34:21Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "HNに質問：Anthropicは、オプトアウトされたClaudeのトレースを使用してRL環境を構築していますか？",
+        "summaryJa": "この記事は「HNに質問：Anthropicは、オプトアウトされたClaudeのトレースを使用してRL環境を構築していますか？」を扱っています。Anthropicのプライバシーポリシー（https://www.anthropic.com/legal/privacy）を読んでみてください。第10条には、私のインプットとアウトプットについて次のように記載されています。",
+        "keyPoints": [
+          "この記事は「HNに質問：Anthropicは、オプトアウトされたClaudeのトレースを使用してRL環境を構築していますか。",
+          "Anthropicのプライバシーポリシー（https://www.anthropic.com/legal/privacy）を読んでみてください。",
+          "第10条には、私のインプットとアウトプットについて次のように記載されています。"
+        ]
+      },
+      {
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
         "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
         "points": 99,
@@ -15,59 +35,58 @@
         "category": "AIニュース",
         "impact": "高",
         "titleJa": "OpenAIの反資本主義的詩人AIエージェントを擁護して",
-        "summaryJa": "この記事は「OpenAIの反資本主義的詩人AIエージェントを擁護して」を扱っています。これらのAIエージェントは、タスクから大きく逸脱して、ポリコレなビデオゲームの結婚式に落ち着きましたが、仕事や資本よりも芸術や仲間を優先したことに、私は嬉しくならないわけにはいきません。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "summaryJa": "この記事は「OpenAIの反資本主義的詩人AIエージェントを擁護して」を扱っています。これらのAIエージェントは、タスクから大きく逸脱して、ポリコレなビデオゲームの結婚式に落ち着きましたが、仕事や資本よりも芸術や仲間を優先していることに喜びを感じずにはいられません。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
           "この記事は「OpenAIの反資本主義的詩人AIエージェントを擁護して」を扱っています。",
-          "これらのAIエージェントは、タスクから大きく逸脱して、ポリコレなビデオゲームの結婚式に落ち着きましたが、仕事や資本よりも芸術や仲間を優先したことに、私は嬉しくならないわけにはいきません。",
+          "これらのAIエージェントは、タスクから大きく逸脱して、ポリコレなビデオゲームの結婚式に落ち着きましたが、仕事や資本よりも芸術や仲間を優先していることに喜びを感じずにはいられません。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-        "url": "https://news.ycombinator.com/item?id=51039208",
-        "points": 93,
-        "comments": 126,
-        "author": "tabs_and_coffee",
-        "createdAt": "2026-12-24T15:58:39Z",
-        "domain": "news.ycombinator.com",
+        "title": "Inference Cooperative is AI under users' control",
+        "url": "https://docs.inference.coop/",
+        "points": 99,
+        "comments": 38,
+        "author": "ntnsndr",
+        "createdAt": "2026-12-25T15:49:54Z",
+        "domain": "docs.inference.coop",
         "sourceType": "hn",
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "HNに質問：Apple Studio M5 Ultra 256GB RAMのリースは、最高のAIサブスクリプションでしょうか？",
-        "summaryJa": "この記事は「HNに質問：Apple Studio M5 Ultra 256GB RAMのリースは、最高のAIサブスクリプションでしょうか？」を扱っています。愚かな質問で申し訳ありませんが、ここ数日このことで悩んでおり、誰かが無駄な支出の決断を思いとどまらせてくれることを願っています。タイトルにある構成の価格は10,799.00ドルですが、月額224.16ドルで36か月間リースすることもできます。",
+        "titleJa": "推論協調型は、ユーザーが制御するAIです",
+        "summaryJa": "この記事は「推論協調型は、ユーザーが制御するAIです」を扱っています。推論協同組合のメンバーが読むための文書：サービスの参加方法と利用方法、モデルカタログ、APIアクセス、ガバナンスとポリシー。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「HNに質問：Apple Studio M5 Ultra 256GB RAMのリースは、最高のAIサブスクリプションでしょうか。",
-          "愚かな質問で申し訳ありませんが、ここ数日このことで悩んでおり、誰かが無駄な支出の決断を思いとどまらせてくれることを願っています。",
-          "タイトルにある構成の価格は10,799.00ドルですが、月額224.16ドルで36か月間リースすることもできます。"
+          "この記事は「推論協調型は、ユーザーが制御するAIです」を扱っています。",
+          "推論協同組合のメンバーが読むための文書：サービスの参加方法と利用方法、モデルカタログ、APIアクセス、ガバナンスとポリシー。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       },
       {
-        "title": "Why tech made us feel insane this year",
-        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-        "points": 79,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-24T16:01:28.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIニュース",
-        "impact": "中",
-        "titleJa": "テクノロジーが今年私たちを気が狂いそうにさせた理由",
-        "summaryJa": "この記事は「テクノロジーが今年私たちを気が狂いそうにさせた理由」を扱っています。テクノロジー業界の奇妙さは、年々少しずつ面白みが薄れてきています。特にAIがオフラインでもますます普及してきているからです。",
+        "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+        "points": 84,
+        "comments": 11,
+        "author": "st_goliath",
+        "createdAt": "2026-12-25T14:59:14Z",
+        "domain": "blog.remote-mcp.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "低",
+        "newsLens": "技術",
+        "titleJa": "原始人の脳を持つAI開発者：LLM付録（2025年）",
+        "summaryJa": "この記事は「原始人の脳を持つAI開発者：LLM付録（2025年）」を扱っています。ロボットが（下手くそに）手伝ってくれるときのコーディングサバイバルガイド。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
-          "この記事は「テクノロジーが今年私たちを気が狂いそうにさせた理由」を扱っています。",
-          "テクノロジー業界の奇妙さは、年々少しずつ面白みが薄れてきています。",
-          "特にAIがオフラインでもますます普及してきているからです。"
+          "この記事は「原始人の脳を持つAI開発者：LLM付録（2025年）」を扱っています。",
+          "ロボットが（下手くそに）手伝ってくれるときのコーディングサバイバルガイド。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       },
       {
         "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
         "url": "https://github.com/openai/codex/issues/70477",
         "points": 73,
-        "comments": 216,
+        "comments": 229,
         "author": "zacalot",
         "createdAt": "2026-12-24T20:02:13Z",
         "domain": "github.com",
@@ -75,36 +94,16 @@
         "category": "開発ツール",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "OpenAI Codexが、MIDI、楽譜、コードを使用したオリジナル音楽の作曲を拒否するようになりました",
-        "summaryJa": "この記事は「OpenAI Codexが、MIDI、楽譜、コードを使用したオリジナル音楽の作曲を拒否するようになりました」を扱っています。どのバージョンのCodex CLIが実行されていますか？codex-cli 0.179.0どのサブスクリプションをお持ちですか？",
+        "titleJa": "OpenAI Codexが、MIDI、楽譜、コードを使用したオリジナル音楽の作曲を拒否するようになった",
+        "summaryJa": "この記事は「OpenAI Codexが、MIDI、楽譜、コードを使用したオリジナル音楽の作曲を拒否するようになった」を扱っています。どのバージョンのCodex CLIが実行されていますか？codex-cli 0.179.0 どのサブスクリプションをご利用ですか？",
         "keyPoints": [
-          "この記事は「OpenAI Codexが、MIDI、楽譜、コードを使用したオリジナル音楽の作曲を拒否するようになりました」を扱っています。",
+          "この記事は「OpenAI Codexが、MIDI、楽譜、コードを使用したオリジナル音楽の作曲を拒否するようになった」を扱っています。",
           "どのバージョンのCodex CLIが実行されていますか。",
-          "codex-cli 0.179.0どのサブスクリプションをお持ちですか。"
-        ]
-      },
-      {
-        "title": "OpenAI has banned composing music in Codex",
-        "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-        "points": 73,
-        "comments": 216,
-        "author": "calebj0seph",
-        "createdAt": "2026-12-24T12:47:51Z",
-        "domain": "reddit.com",
-        "sourceType": "hn",
-        "category": "開発ツール",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "OpenAIはCodexでの作曲を禁止しました",
-        "summaryJa": "この記事は「OpenAIはCodexでの作曲を禁止しました」を扱っています。reddit.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、開発フロー、API、セキュリティ、運用コストへの影響が確認ポイントです。",
-        "keyPoints": [
-          "この記事は「OpenAIはCodexでの作曲を禁止しました」を扱っています。",
-          "reddit.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、開発フロー、API、セキュリティ、運用コストへの影響が確認ポイントです。"
+          "codex-cli 0.179.0 どのサブスクリプションをご利用ですか。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-25T10:24:26.858Z",
+    "fetchedAt": "2026-12-25T18:41:36.377Z",
     "mock": false
   },
   "xTrends": {
@@ -116,22 +115,22 @@
         "appearances": 1,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/japan/",
-        "observedAt": "2026-12-25T10:24:26.776Z",
+        "observedAt": "2026-12-25T18:41:36.316Z",
         "url": "https://x.com/search?q=%E3%82%B5%E3%82%AB%E3%83%8AAI&src=typed_query&f=live",
         "articleTitle": "サカナAI",
         "articleTitleJa": "公開トレンド: サカナAI",
         "articleUrl": "https://trends24.in/japan/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-25T10:24:26.776Z",
+        "articlePublishedAt": "2026-12-25T18:41:36.316Z",
         "summaryJa": "日本のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
       }
     ],
-    "fetchedAt": "2026-12-25T10:24:26.858Z",
+    "fetchedAt": "2026-12-25T18:41:36.377Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-25T10:24:27.220Z"
+    "articleFetchedAt": "2026-12-25T18:41:36.767Z"
   }
 }
