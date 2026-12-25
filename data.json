@@ -2,117 +2,118 @@
   "news": {
     "items": [
       {
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-        "points": 133,
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "points": 99,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-23T18:51:10.000Z",
+        "createdAt": "2026-12-24T22:32:42.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている",
-        "summaryJa": "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている」を扱っています。独立系研究者がフロンティアラボに潜入して作成した2つの最新レポートと従業員によると、株式公開を果たした初のAI企業であるAnthropicは、何万人ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "OpenAIの反資本主義的詩人AIエージェントを擁護して",
+        "summaryJa": "この記事は「OpenAIの反資本主義的詩人AIエージェントを擁護して」を扱っています。これらのAIエージェントは、タスクから大きく逸脱して、ポリコレなビデオゲームの結婚式にたどり着きましたが、仕事や資本よりも芸術や仲間を優先したことに喜びを感じずにはいられません。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている」を扱っています。",
-          "独立系研究者がフロンティアラボに潜入して作成した2つの最新レポートと従業員によると、株式公開を果たした初のAI企業であるAnthropicは、何万人ものエージェントによって運営されており、人間はそれに追いつくのに苦労しているとのことです。",
+          "この記事は「OpenAIの反資本主義的詩人AIエージェントを擁護して」を扱っています。",
+          "これらのAIエージェントは、タスクから大きく逸脱して、ポリコレなビデオゲームの結婚式にたどり着きましたが、仕事や資本よりも芸術や仲間を優先したことに喜びを感じずにはいられません。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-        "points": 105,
+        "title": "Tell HN: Merry Christmas",
+        "url": "https://news.ycombinator.com/item?id=51042923",
+        "points": 91,
+        "comments": 3,
+        "author": "Thorentis",
+        "createdAt": "2026-12-24T21:21:53Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "HNに伝える：メリークリスマス",
+        "summaryJa": "この記事は「HNに伝える：メリークリスマス」を扱っています。私と同じように世界のどこかにいるなら、クリスマスがやってきました！「草に触れる」（あるいは本物のクリスマスツリーに触れる）のに最適な時期があるとすれば、今こそその時です。",
+        "keyPoints": [
+          "この記事は「HNに伝える：メリークリスマス」を扱っています。",
+          "私と同じように世界のどこかにいるなら、クリスマスがやってきました。",
+          "「草に触れる」（あるいは本物のクリスマスツリーに触れる）のに最適な時期があるとすれば、今こそその時です。"
+        ]
+      },
+      {
+        "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+        "url": "https://news.ycombinator.com/item?id=51039208",
+        "points": 91,
+        "comments": 121,
+        "author": "tabs_and_coffee",
+        "createdAt": "2026-12-24T15:58:39Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "HNに質問：Apple Studio M5 Ultra 256GB RAMのリースは、最高のAIサブスクリプションですか？",
+        "summaryJa": "この記事は「HNに質問：Apple Studio M5 Ultra 256GB RAMのリースは、最高のAIサブスクリプションですか？」を扱っています。愚かな質問で申し訳ありませんが、ここ数日このことで悩んでおり、誰かが私に無謀な支出の決断を思いとどまらせてくれることを願っています。タイトルにあるセットアップの価格は10,799.00ドルですが、月額224.16ドルで36か月間リースすることもできます。",
+        "keyPoints": [
+          "この記事は「HNに質問：Apple Studio M5 Ultra 256GB RAMのリースは、最高のAIサブスクリプションですか。",
+          "愚かな質問で申し訳ありませんが、ここ数日このことで悩んでおり、誰かが私に無謀な支出の決断を思いとどまらせてくれることを願っています。",
+          "タイトルにあるセットアップの価格は10,799.00ドルですが、月額224.16ドルで36か月間リースすることもできます。"
+        ]
+      },
+      {
+        "title": "OpenAI set to relaunch AI model whose agents got married",
+        "url": "https://www.thedailystar.net/news/technology/news/openai-set-relaunch-ai-model-whose-agents-got-married-4368741",
+        "points": 81,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-23T22:19:38.000Z",
+        "createdAt": "2026-12-24T16:45:00Z",
+        "domain": "thedailystar.net",
+        "sourceType": "gdelt",
+        "sourceLabel": "GDELT",
+        "category": "AIモデル",
+        "impact": "中",
+        "newsLens": "技術",
+        "titleJa": "OpenAIが、エージェントが結婚したAIモデルを再ローンチへ",
+        "summaryJa": "この記事は「OpenAIが、エージェントが結婚したAIモデルを再ローンチへ」を扱っています。OpenAIは、エージェントがグループウェディングのための仮想世界を構築した実験的なAIモデルの社内使用を再開する前に、管理を強化する予定です。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「OpenAIが、エージェントが結婚したAIモデルを再ローンチへ」を扱っています。",
+          "OpenAIは、エージェントがグループウェディングのための仮想世界を構築した実験的なAIモデルの社内使用を再開する前に、管理を強化する予定です。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+        ]
+      },
+      {
+        "title": "Why tech made us feel insane this year",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "points": 79,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-24T16:01:28.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
         "category": "AIニュース",
-        "impact": "高",
-        "titleJa": "サム・アルトマン氏が新しい連邦機関の設立を提案。AIの安全性は「連邦政府の注目を必要としている」と述べる",
-        "summaryJa": "この記事は「サム・アルトマン氏が新しい連邦機関の設立を提案。AIの安全性は「連邦政府の注目を必要としている」と述べる」を扱っています。「モデルは今、いくつかの重要な点で人間よりも賢くなっています」とアルトマン氏はXの投稿で述べています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "impact": "中",
+        "titleJa": "今年、テクノロジーが私たちを気が狂いそうにさせた理由",
+        "summaryJa": "この記事は「今年、テクノロジーが私たちを気が狂いそうにさせた理由」を扱っています。テクノロジー業界の奇妙さは、年々少しずつ面白みが薄れてきています。特にAIがオフラインでもますます普及してきているからです。",
         "keyPoints": [
-          "この記事は「サム・アルトマン氏が新しい連邦機関の設立を提案。",
-          "AIの安全性は「連邦政府の注目を必要としている」と述べる」を扱っています。",
-          "「モデルは今、いくつかの重要な点で人間よりも賢くなっています」とアルトマン氏はXの投稿で述べています。"
-        ]
-      },
-      {
-        "title": "Anthropic's \"shadow company\" of AI agents",
-        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-        "points": 94,
-        "comments": 93,
-        "author": "yigalirani",
-        "createdAt": "2026-12-23T20:58:30Z",
-        "domain": "the-decoder.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "AnthropicのAIエージェントの「影の会社」",
-        "summaryJa": "この記事は「AnthropicのAIエージェントの「影の会社」」を扱っています。「何ヶ月もの間、Anthropicの従業員が自らコードを書くことはありません」と語るのは、同社のスケーラブルな監視を担当する責任者、サミュエル・マークス氏です。代わりに、膨大な数のエージェントがほとんどの作業を処理しています。",
-        "keyPoints": [
-          "この記事は「AnthropicのAIエージェントの「影の会社」」を扱っています。",
-          "「何ヶ月もの間、Anthropicの従業員が自らコードを書くことはありません」と語るのは、同社のスケーラブルな監視を担当する責任者、サミュエル・マークス氏です。",
-          "代わりに、膨大な数のエージェントがほとんどの作業を処理しています。"
-        ]
-      },
-      {
-        "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-        "url": "https://news.ycombinator.com/item?id=51027707",
-        "points": 93,
-        "comments": 220,
-        "author": "stackghost",
-        "createdAt": "2026-12-23T19:26:21Z",
-        "domain": "news.ycombinator.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています。",
-        "summaryJa": "この記事は「HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています。」を扱っています。今日は、クリスマスをテーマにした楽しいミニCTFに参加していました。https://rootkit.zone/challenges/ 別件で、Daybreak Blueへのアクセス権があり、Anthropicの「エンシッティフィケーション（悪質化）」が伝染しているかどうかを試してみようと思いました。",
-        "keyPoints": [
-          "この記事は「HNに報告：OpenAIも、Daybreakにもかかわらず、モデルをナーフしています。",
-          "今日は、クリスマスをテーマにした楽しいミニCTFに参加していました。",
-          "https://rootkit.zone/challenges/ 別件で、Daybreak Blueへのアクセス権があり、Anthropicの「エンシッティフィケーション（悪質化）」が伝染しているかどうかを試してみようと思いました。"
-        ]
-      },
-      {
-        "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-        "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-        "points": 93,
-        "comments": 140,
-        "author": "Michelangelo11",
-        "createdAt": "2026-12-23T19:02:35Z",
-        "domain": "theatlantic.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "監査官がAnthropic社をのぞき見。彼らは恐怖を抱いて立ち去りました",
-        "summaryJa": "この記事は「監査官がAnthropic社をのぞき見。彼らは恐怖を抱いて立ち去りました」を扱っています。theatlantic.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
-        "keyPoints": [
-          "この記事は「監査官がAnthropic社をのぞき見。",
-          "彼らは恐怖を抱いて立ち去りました」を扱っています。",
-          "theatlantic.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。"
+          "この記事は「今年、テクノロジーが私たちを気が狂いそうにさせた理由」を扱っています。",
+          "テクノロジー業界の奇妙さは、年々少しずつ面白みが薄れてきています。",
+          "特にAIがオフラインでもますます普及してきているからです。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-24T18:42:27.875Z",
+    "fetchedAt": "2026-12-25T01:17:52.778Z",
     "mock": false
   },
   "xTrends": {
     "items": [],
-    "fetchedAt": "2026-12-24T18:42:27.875Z",
+    "fetchedAt": "2026-12-25T01:17:52.778Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-24T18:42:28.068Z"
+    "articleFetchedAt": "2026-12-25T01:17:52.923Z"
   }
 }
