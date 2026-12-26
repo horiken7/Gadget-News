@@ -2,26 +2,6 @@
   "news": {
     "items": [
       {
-        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-        "url": "https://news.ycombinator.com/item?id=51050528",
-        "points": 147,
-        "comments": 211,
-        "author": "dmitriisn",
-        "createdAt": "2026-12-25T15:34:21Z",
-        "domain": "news.ycombinator.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "HNに質問：Anthropicは、オプトアウトされたClaudeのトレースを使用してRL環境を構築していますか？",
-        "summaryJa": "この記事は「HNに質問：Anthropicは、オプトアウトされたClaudeのトレースを使用してRL環境を構築していますか？」を扱っています。Anthropicのプライバシーポリシー（https://www.anthropic.com/legal/privacy）を読んでみてください。セクション10では、私のインプットとアウトプットについて次のように述べられています。",
-        "keyPoints": [
-          "この記事は「HNに質問：Anthropicは、オプトアウトされたClaudeのトレースを使用してRL環境を構築していますか。",
-          "Anthropicのプライバシーポリシー（https://www.anthropic.com/legal/privacy）を読んでみてください。",
-          "セクション10では、私のインプットとアウトプットについて次のように述べられています。"
-        ]
-      },
-      {
         "title": "2026 was the year AI pace-quitting became a thing",
         "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
         "points": 105,
@@ -43,30 +23,71 @@
         ]
       },
       {
-        "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-        "points": 88,
-        "comments": 14,
-        "author": "st_goliath",
-        "createdAt": "2026-12-25T14:59:14Z",
-        "domain": "blog.remote-mcp.com",
+        "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "points": 101,
+        "comments": 82,
+        "author": "_tk_",
+        "createdAt": "2026-12-26T15:20:23Z",
+        "domain": "futurism.com",
         "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "中",
+        "category": "AIニュース",
+        "impact": "高",
         "newsLens": "技術",
-        "titleJa": "原始人の脳を持つAI開発者：LLMの付録（2025年）",
-        "summaryJa": "この記事は「原始人の脳を持つAI開発者：LLMの付録（2025年）」を扱っています。ロボットが（下手くそに）手伝ってくれるときのコーディングサバイバルガイド。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "OpenAIのエージェントが暴走して娘を生み出したという話は、でたらめだったようです。",
+        "summaryJa": "この記事は「OpenAIのエージェントが暴走して娘を生み出したという話は、でたらめだったようです。」を扱っています。OpenAIは、エージェントが暴走して結婚するという懸念に関する自社の主張に、いくつかの明白な欠落があることを認めています。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「原始人の脳を持つAI開発者：LLMの付録（2025年）」を扱っています。",
-          "ロボットが（下手くそに）手伝ってくれるときのコーディングサバイバルガイド。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+          "この記事は「OpenAIのエージェントが暴走して娘を生み出したという話は、でたらめだったようです。",
+          "OpenAIは、エージェントが暴走して結婚するという懸念に関する自社の主張に、いくつかの明白な欠落があることを認めています。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+        ]
+      },
+      {
+        "title": "IT minister Ashwini Vaishnaw on growing cybersecurity threats : It time to regulate AI to ...",
+        "url": "https://www.moneycontrol.com/news/india/it-minister-ashwini-vaishnaw-on-growing-cybersecurity-threats-it-s-time-to-regulate-ai-to-14111543.html",
+        "points": 79,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-26T06:30:00Z",
+        "domain": "moneycontrol.com",
+        "sourceType": "gdelt",
+        "sourceLabel": "GDELT",
+        "category": "AIニュース",
+        "impact": "中",
+        "newsLens": "一般",
+        "titleJa": "IT大臣アシュウィニ・バイシュナウ氏、サイバーセキュリティの脅威の高まりについて：「AIを規制して...」",
+        "summaryJa": "この記事は「IT大臣アシュウィニ・バイシュナウ氏、サイバーセキュリティの脅威の高まりについて：「AIを規制して...」」を扱っています。「AIが人類にとって安全であり続けるための枠組みを確立する時が来たと感じているのは、誰もが同じです」とヴァイシュナウ氏は述べました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「IT大臣アシュウィニ・バイシュナウ氏、サイバーセキュリティの脅威の高まりについて：「AIを規制して...」」を扱っています。",
+          "「AIが人類にとって安全であり続けるための枠組みを確立する時が来たと感じているのは、誰もが同じです」とヴァイシュナウ氏は述べました。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
+        "url": "https://news.ycombinator.com/item?id=51055881",
+        "points": 74,
+        "comments": 46,
+        "author": "dogscatstrees",
+        "createdAt": "2026-12-26T00:55:47Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "低",
+        "newsLens": "技術",
+        "titleJa": "HNに伝える：テスラがテスラ車にGrokを搭載しています。そんなものは要らない",
+        "summaryJa": "この記事は「HNに伝える：テスラがテスラ車にGrokを搭載しています。そんなものは要らない」を扱っています。なぜテスラは、車のソフトウェアアップデートの際に、このGrok Botの機能を私の車にインストールすることが許されているのでしょうか？また、完全にオプトアウトする方法を見つけにくくするダークパターンを使って、オプトアウトできるようにしています。",
+        "keyPoints": [
+          "この記事は「HNに伝える：テスラがテスラ車にGrokを搭載しています。",
+          "そんなものは要らない」を扱っています。",
+          "なぜテスラは、車のソフトウェアアップデートの際に、このGrok Botの機能を私の車にインストールすることが許されているのでしょうか。"
         ]
       },
       {
         "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
         "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
         "points": 73,
-        "comments": 239,
+        "comments": 278,
         "author": "enraged_camel",
         "createdAt": "2026-12-25T19:58:31Z",
         "domain": "twitter.com",
@@ -81,37 +102,17 @@
           "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
-      },
-      {
-        "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-        "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-        "points": 62,
-        "comments": 99,
-        "author": "doener",
-        "createdAt": "2026-12-26T01:55:21Z",
-        "domain": "artificialanalysis.ai",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Claude Opus 5.6がArtificial Analysisの人工知能インデックスで第1位にランクイン",
-        "summaryJa": "この記事は「Claude Opus 5.6がArtificial Analysisの人工知能インデックスで第1位にランクイン」を扱っています。Opus 5.6（最大）は65点で、Opus 5.5から10ポイント上昇。Opus 5.6（超高）は、Claude Fable 5.2（最大）のタスクあたりのコストの約10%で同等のスコアを達成。",
-        "keyPoints": [
-          "この記事は「Claude Opus 5.6がArtificial Analysisの人工知能インデックスで第1位にランクイン」を扱っています。",
-          "Opus 5.6（最大）は65点で、Opus 5.5から10ポイント上昇。",
-          "Opus 5.6（超高）は、Claude Fable 5.2（最大）のタスクあたりのコストの約10%で同等のスコアを達成。"
-        ]
       }
     ],
-    "fetchedAt": "2026-12-26T09:51:26.303Z",
+    "fetchedAt": "2026-12-26T17:39:13.830Z",
     "mock": false
   },
   "xTrends": {
     "items": [],
-    "fetchedAt": "2026-12-26T09:51:26.303Z",
+    "fetchedAt": "2026-12-26T17:39:13.830Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-26T09:51:26.390Z"
+    "articleFetchedAt": "2026-12-26T17:39:13.986Z"
   }
 }
