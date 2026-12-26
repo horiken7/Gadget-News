@@ -5,7 +5,7 @@
         "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
         "url": "https://news.ycombinator.com/item?id=51050528",
         "points": 147,
-        "comments": 167,
+        "comments": 211,
         "author": "dmitriisn",
         "createdAt": "2026-12-25T15:34:21Z",
         "domain": "news.ycombinator.com",
@@ -14,11 +14,11 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "HNに質問：Anthropicは、オプトアウトされたClaudeのトレースを使用してRL環境を構築していますか？",
-        "summaryJa": "この記事は「HNに質問：Anthropicは、オプトアウトされたClaudeのトレースを使用してRL環境を構築していますか？」を扱っています。Anthropicのプライバシーポリシー（https://www.anthropic.com/legal/privacy）を読んでみてください。第10条には、私のインプットとアウトプットについて次のように記載されています。",
+        "summaryJa": "この記事は「HNに質問：Anthropicは、オプトアウトされたClaudeのトレースを使用してRL環境を構築していますか？」を扱っています。Anthropicのプライバシーポリシー（https://www.anthropic.com/legal/privacy）を読んでみてください。セクション10では、私のインプットとアウトプットについて次のように述べられています。",
         "keyPoints": [
           "この記事は「HNに質問：Anthropicは、オプトアウトされたClaudeのトレースを使用してRL環境を構築していますか。",
           "Anthropicのプライバシーポリシー（https://www.anthropic.com/legal/privacy）を読んでみてください。",
-          "第10条には、私のインプットとアウトプットについて次のように記載されています。"
+          "セクション10では、私のインプットとアウトプットについて次のように述べられています。"
         ]
       },
       {
@@ -35,18 +35,18 @@
         "category": "AIニュース",
         "impact": "高",
         "titleJa": "2026年は、AIペース・クウィッティングが一般的になった年でした。",
-        "summaryJa": "この記事は「2026年は、AIペース・クウィッティングが一般的になった年でした。」を扱っています。AI研究者たちは、開発が安全性を上回っているという懸念から、ペースを落として退職しています。これにより、2027年以降の超知能競争のあり方を左右する可能性のある規制の動きが勢いを増しています。",
+        "summaryJa": "この記事は「2026年は、AIペース・クウィッティングが一般的になった年でした。」を扱っています。AI研究者たちは、開発が安全性を上回っているという懸念から、ペースを落として退職しています。これにより、2027年以降の超知能に向けた競争のあり方を変化させる可能性のある規制の動きが勢いを増しています。",
         "keyPoints": [
           "この記事は「2026年は、AIペース・クウィッティングが一般的になった年でした。",
           "AI研究者たちは、開発が安全性を上回っているという懸念から、ペースを落として退職しています。",
-          "これにより、2027年以降の超知能競争のあり方を左右する可能性のある規制の動きが勢いを増しています。"
+          "これにより、2027年以降の超知能に向けた競争のあり方を変化させる可能性のある規制の動きが勢いを増しています。"
         ]
       },
       {
         "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
         "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-        "points": 86,
-        "comments": 13,
+        "points": 88,
+        "comments": 14,
         "author": "st_goliath",
         "createdAt": "2026-12-25T14:59:14Z",
         "domain": "blog.remote-mcp.com",
@@ -54,10 +54,10 @@
         "category": "AIモデル",
         "impact": "中",
         "newsLens": "技術",
-        "titleJa": "原始人の脳を持つAIデベロッパー：LLM付録（2025年）",
-        "summaryJa": "この記事は「原始人の脳を持つAIデベロッパー：LLM付録（2025年）」を扱っています。ロボットが（下手くそに）手伝ってくれるときのコーディングサバイバルガイド。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "原始人の脳を持つAI開発者：LLMの付録（2025年）",
+        "summaryJa": "この記事は「原始人の脳を持つAI開発者：LLMの付録（2025年）」を扱っています。ロボットが（下手くそに）手伝ってくれるときのコーディングサバイバルガイド。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
-          "この記事は「原始人の脳を持つAIデベロッパー：LLM付録（2025年）」を扱っています。",
+          "この記事は「原始人の脳を持つAI開発者：LLMの付録（2025年）」を扱っています。",
           "ロボットが（下手くそに）手伝ってくれるときのコーディングサバイバルガイド。",
           "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
@@ -66,7 +66,7 @@
         "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
         "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
         "points": 73,
-        "comments": 116,
+        "comments": 239,
         "author": "enraged_camel",
         "createdAt": "2026-12-25T19:58:31Z",
         "domain": "twitter.com",
@@ -83,54 +83,35 @@
         ]
       },
       {
-        "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-        "url": "https://github.com/ErikHellman/kiri/",
-        "points": 54,
-        "comments": 46,
-        "author": "ehellman",
-        "createdAt": "2026-12-25T17:15:56Z",
-        "domain": "github.com",
+        "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+        "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+        "points": 62,
+        "comments": 99,
+        "author": "doener",
+        "createdAt": "2026-12-26T01:55:21Z",
+        "domain": "artificialanalysis.ai",
         "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "低",
+        "category": "AIモデル",
+        "impact": "高",
         "newsLens": "技術",
-        "titleJa": "Show HN：Kiri – SSH、GBファイル、ライブMarkdownプレビューを備えたmacOSテキストエディター",
-        "summaryJa": "この記事は「Show HN：Kiri – SSH、GBファイル、ライブMarkdownプレビューを備えたmacOSテキストエディター」を扱っています。私は、軽量で、さまざまなプロジェクトでちょっとした編集を行うという私のニーズに対応できるテキストエディターを求めていました。これはIDEの代わりとなるものではなく、あらゆる種類のファイルを開いて読み、必要に応じて素早く編集できるエディターです。",
+        "titleJa": "Claude Opus 5.6がArtificial Analysisの人工知能インデックスで第1位にランクイン",
+        "summaryJa": "この記事は「Claude Opus 5.6がArtificial Analysisの人工知能インデックスで第1位にランクイン」を扱っています。Opus 5.6（最大）は65点で、Opus 5.5から10ポイント上昇。Opus 5.6（超高）は、Claude Fable 5.2（最大）のタスクあたりのコストの約10%で同等のスコアを達成。",
         "keyPoints": [
-          "この記事は「Show HN：Kiri – SSH、GBファイル、ライブMarkdownプレビューを備えたmacOSテキストエディター」を扱っています。",
-          "私は、軽量で、さまざまなプロジェクトでちょっとした編集を行うという私のニーズに対応できるテキストエディターを求めていました。",
-          "これはIDEの代わりとなるものではなく、あらゆる種類のファイルを開いて読み、必要に応じて素早く編集できるエディターです。"
+          "この記事は「Claude Opus 5.6がArtificial Analysisの人工知能インデックスで第1位にランクイン」を扱っています。",
+          "Opus 5.6（最大）は65点で、Opus 5.5から10ポイント上昇。",
+          "Opus 5.6（超高）は、Claude Fable 5.2（最大）のタスクあたりのコストの約10%で同等のスコアを達成。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T01:07:45.108Z",
+    "fetchedAt": "2026-12-26T09:51:26.303Z",
     "mock": false
   },
   "xTrends": {
-    "items": [
-      {
-        "topic": "サカナAI",
-        "locationLabel": "日本",
-        "bestRank": 39,
-        "appearances": 1,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/japan/",
-        "observedAt": "2026-12-26T01:07:45.083Z",
-        "url": "https://x.com/search?q=%E3%82%B5%E3%82%AB%E3%83%8AAI&src=typed_query&f=live",
-        "articleTitle": "サカナAI",
-        "articleTitleJa": "公開トレンド: サカナAI",
-        "articleUrl": "https://trends24.in/japan/",
-        "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-26T01:07:45.083Z",
-        "summaryJa": "日本のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
-        "translationVersion": 3,
-        "articleFallback": true
-      }
-    ],
-    "fetchedAt": "2026-12-26T01:07:45.108Z",
+    "items": [],
+    "fetchedAt": "2026-12-26T09:51:26.303Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-26T01:07:45.471Z"
+    "articleFetchedAt": "2026-12-26T09:51:26.390Z"
   }
 }
