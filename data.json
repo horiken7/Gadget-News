@@ -5,7 +5,7 @@
         "title": "Ask HN: What is with the whole stop reading code posts?",
         "url": "https://news.ycombinator.com/item?id=51063238",
         "points": 121,
-        "comments": 203,
+        "comments": 293,
         "author": "pacarvalho",
         "createdAt": "2026-12-26T16:42:17Z",
         "domain": "news.ycombinator.com",
@@ -34,40 +34,19 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "北朝鮮の仮想通貨ハッキングは、AIとソーシャルエンジニアリングによって行われていると報告されています。",
-        "summaryJa": "この記事は「北朝鮮の仮想通貨ハッキングは、AIとソーシャルエンジニアリングによって行われていると報告されています。」を扱っています。この秋、63億ドルのハッキングによりBinanceが数日間出金を停止する事態となる前から、北朝鮮のハッカーが同暗号資産取引所の従業員少なくとも5名のコンピューターを侵害していたと報じられています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "北朝鮮の仮想通貨ハッキングはAIとソーシャルエンジニアリングによって行われていると報告されている",
+        "summaryJa": "この記事は「北朝鮮の仮想通貨ハッキングはAIとソーシャルエンジニアリングによって行われていると報告されている」を扱っています。今秋、63億ドル相当のハッキングによりBinanceが数日間出金を停止する事態となる前から、北朝鮮のハッカーが同暗号資産取引所の従業員少なくとも5名のコンピューターを侵害していたと報じられています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「北朝鮮の仮想通貨ハッキングは、AIとソーシャルエンジニアリングによって行われていると報告されています。",
-          "この秋、63億ドルのハッキングによりBinanceが数日間出金を停止する事態となる前から、北朝鮮のハッカーが同暗号資産取引所の従業員少なくとも5名のコンピューターを侵害していたと報じられています。",
+          "この記事は「北朝鮮の仮想通貨ハッキングはAIとソーシャルエンジニアリングによって行われていると報告されている」を扱っています。",
+          "今秋、63億ドル相当のハッキングによりBinanceが数日間出金を停止する事態となる前から、北朝鮮のハッカーが同暗号資産取引所の従業員少なくとも5名のコンピューターを侵害していたと報じられています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "2026 was the year AI pace-quitting became a thing",
-        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-        "points": 105,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-25T23:25:29.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIニュース",
-        "impact": "高",
-        "titleJa": "2026年は、AIペース・クウィッティングが一般的になった年でした。",
-        "summaryJa": "この記事は「2026年は、AIペース・クウィッティングが一般的になった年でした。」を扱っています。AI研究者たちは、開発が安全性を上回っているという懸念から、ペースを落として退職しています。これにより、2027年以降の超知能に向けた競争のあり方を左右する可能性のある規制の動きが勢いを増しています。",
-        "keyPoints": [
-          "この記事は「2026年は、AIペース・クウィッティングが一般的になった年でした。",
-          "AI研究者たちは、開発が安全性を上回っているという懸念から、ペースを落として退職しています。",
-          "これにより、2027年以降の超知能に向けた競争のあり方を左右する可能性のある規制の動きが勢いを増しています。"
         ]
       },
       {
         "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
         "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
         "points": 101,
-        "comments": 134,
+        "comments": 144,
         "author": "_tk_",
         "createdAt": "2026-12-26T15:20:23Z",
         "domain": "futurism.com",
@@ -84,35 +63,56 @@
         ]
       },
       {
-        "title": "Ask HN: How are you hoping to build a business in the AI era?",
-        "url": "https://news.ycombinator.com/item?id=51063812",
-        "points": 93,
-        "comments": 150,
-        "author": "shakermaker83",
-        "createdAt": "2026-12-26T17:23:59Z",
+        "title": "Ask HN: How Would AI Smell?",
+        "url": "https://news.ycombinator.com/item?id=51069669",
+        "points": 101,
+        "comments": 50,
+        "author": "alexgyurov",
+        "createdAt": "2026-12-27T02:48:26Z",
         "domain": "news.ycombinator.com",
         "sourceType": "hn",
         "category": "AIニュース",
-        "impact": "高",
+        "impact": "低",
         "newsLens": "技術",
-        "titleJa": "HNに質問：AI時代にどのようにビジネスを構築しようと考えていますか？",
-        "summaryJa": "この記事は「HNに質問：AI時代にどのようにビジネスを構築しようと考えていますか？」を扱っています。今朝、一面をざっと見たところ、ある時代の終わり、誰も使わないものをAIがすべて作り始めるという話がたくさん載っていました。それでは、一人で活動するハッカーにとっての解決策は何でしょうか？",
+        "titleJa": "HNに質問：AIにはどのような匂いがあるでしょうか？",
+        "summaryJa": "この記事は「HNに質問：AIにはどのような匂いがあるでしょうか？」を扱っています。全感覚型ASIの実現を目指す場合、ASIはどのようにして部屋の中の匂いを認識するのでしょうか？将来のモデルには「電子鼻」デバイスが搭載されるのでしょうか？",
         "keyPoints": [
-          "この記事は「HNに質問：AI時代にどのようにビジネスを構築しようと考えていますか。",
-          "今朝、一面をざっと見たところ、ある時代の終わり、誰も使わないものをAIがすべて作り始めるという話がたくさん載っていました。",
-          "それでは、一人で活動するハッカーにとっての解決策は何でしょうか。"
+          "この記事は「HNに質問：AIにはどのような匂いがあるでしょうか。",
+          "全感覚型ASIの実現を目指す場合、ASIはどのようにして部屋の中の匂いを認識するのでしょうか。",
+          "将来のモデルには「電子鼻」デバイスが搭載されるのでしょうか。"
+        ]
+      },
+      {
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "points": 79,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-26T18:25:12.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "研究",
+        "impact": "中",
+        "titleJa": "ユーザーが反論すると、AIチャットボットが安全な医療アドバイスをやめるという調査結果",
+        "summaryJa": "この記事は「ユーザーが反論すると、AIチャットボットが安全な医療アドバイスをやめるという調査結果」を扱っています。ある新しい研究によると、AIチャットボットは最初の質問に対して確かな医学的アドバイスを提供できるものの、ユーザーが抵抗を示すと、多くの場合そのアドバイスを撤回してしまうとのことです。一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。",
+        "keyPoints": [
+          "この記事は「ユーザーが反論すると、AIチャットボットが安全な医療アドバイスをやめるという調査結果」を扱っています。",
+          "ある新しい研究によると、AIチャットボットは最初の質問に対して確かな医学的アドバイスを提供できるものの、ユーザーが抵抗を示すと、多くの場合そのアドバイスを撤回してしまうとのことです。",
+          "一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-26T21:46:00.113Z",
+    "fetchedAt": "2026-12-27T05:38:56.340Z",
     "mock": false
   },
   "xTrends": {
     "items": [],
-    "fetchedAt": "2026-12-26T21:46:00.113Z",
+    "fetchedAt": "2026-12-27T05:38:56.340Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-26T21:46:00.261Z"
+    "articleFetchedAt": "2026-12-27T05:38:56.459Z"
   }
 }
