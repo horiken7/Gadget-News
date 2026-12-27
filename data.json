@@ -5,7 +5,7 @@
         "title": "Ask HN: What is with the whole stop reading code posts?",
         "url": "https://news.ycombinator.com/item?id=51063238",
         "points": 121,
-        "comments": 293,
+        "comments": 303,
         "author": "pacarvalho",
         "createdAt": "2026-12-26T16:42:17Z",
         "domain": "news.ycombinator.com",
@@ -22,6 +22,26 @@
         ]
       },
       {
+        "title": "Ask HN: How Would AI Smell?",
+        "url": "https://news.ycombinator.com/item?id=51069669",
+        "points": 106,
+        "comments": 76,
+        "author": "alexgyurov",
+        "createdAt": "2026-12-27T02:48:26Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "中",
+        "newsLens": "技術",
+        "titleJa": "HNに質問：AIにはどのような匂いがあるでしょうか？",
+        "summaryJa": "この記事は「HNに質問：AIにはどのような匂いがあるでしょうか？」を扱っています。全感覚型ASIの実現を目指す場合、ASIは部屋の中の匂いをどのように認識するのでしょうか？将来のモデルには「電子鼻」デバイスが搭載されるのでしょうか？",
+        "keyPoints": [
+          "この記事は「HNに質問：AIにはどのような匂いがあるでしょうか。",
+          "全感覚型ASIの実現を目指す場合、ASIは部屋の中の匂いをどのように認識するのでしょうか。",
+          "将来のモデルには「電子鼻」デバイスが搭載されるのでしょうか。"
+        ]
+      },
+      {
         "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
         "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
         "points": 105,
@@ -34,11 +54,11 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "北朝鮮の仮想通貨ハッキングはAIとソーシャルエンジニアリングによって行われていると報告されている",
-        "summaryJa": "この記事は「北朝鮮の仮想通貨ハッキングはAIとソーシャルエンジニアリングによって行われていると報告されている」を扱っています。今秋、63億ドル相当のハッキングによりBinanceが数日間出金を停止する事態となる前から、北朝鮮のハッカーが同暗号資産取引所の従業員少なくとも5名のコンピューターを侵害していたと報じられています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "北朝鮮の仮想通貨ハッキングは、AIとソーシャルエンジニアリングによって行われていると報告されています。",
+        "summaryJa": "この記事は「北朝鮮の仮想通貨ハッキングは、AIとソーシャルエンジニアリングによって行われていると報告されています。」を扱っています。今秋、63億ドル相当のハッキングによりBinanceが数日間出金を停止する事態となる前から、北朝鮮のハッカーが同暗号資産取引所の従業員少なくとも5名のコンピューターを侵害していたと報告されています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「北朝鮮の仮想通貨ハッキングはAIとソーシャルエンジニアリングによって行われていると報告されている」を扱っています。",
-          "今秋、63億ドル相当のハッキングによりBinanceが数日間出金を停止する事態となる前から、北朝鮮のハッカーが同暗号資産取引所の従業員少なくとも5名のコンピューターを侵害していたと報じられています。",
+          "この記事は「北朝鮮の仮想通貨ハッキングは、AIとソーシャルエンジニアリングによって行われていると報告されています。",
+          "今秋、63億ドル相当のハッキングによりBinanceが数日間出金を停止する事態となる前から、北朝鮮のハッカーが同暗号資産取引所の従業員少なくとも5名のコンピューターを侵害していたと報告されています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
@@ -46,7 +66,7 @@
         "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
         "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
         "points": 101,
-        "comments": 144,
+        "comments": 146,
         "author": "_tk_",
         "createdAt": "2026-12-26T15:20:23Z",
         "domain": "futurism.com",
@@ -63,56 +83,35 @@
         ]
       },
       {
-        "title": "Ask HN: How Would AI Smell?",
-        "url": "https://news.ycombinator.com/item?id=51069669",
-        "points": 101,
-        "comments": 50,
-        "author": "alexgyurov",
-        "createdAt": "2026-12-27T02:48:26Z",
-        "domain": "news.ycombinator.com",
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "url": "https://www.nippon.com/en/articles/-/58275",
+        "points": 99,
+        "comments": 116,
+        "author": "DeepLogin",
+        "createdAt": "2026-12-27T09:16:39Z",
+        "domain": "nippon.com",
         "sourceType": "hn",
         "category": "AIニュース",
-        "impact": "低",
-        "newsLens": "技術",
-        "titleJa": "HNに質問：AIにはどのような匂いがあるでしょうか？",
-        "summaryJa": "この記事は「HNに質問：AIにはどのような匂いがあるでしょうか？」を扱っています。全感覚型ASIの実現を目指す場合、ASIはどのようにして部屋の中の匂いを認識するのでしょうか？将来のモデルには「電子鼻」デバイスが搭載されるのでしょうか？",
-        "keyPoints": [
-          "この記事は「HNに質問：AIにはどのような匂いがあるでしょうか。",
-          "全感覚型ASIの実現を目指す場合、ASIはどのようにして部屋の中の匂いを認識するのでしょうか。",
-          "将来のモデルには「電子鼻」デバイスが搭載されるのでしょうか。"
-        ]
-      },
-      {
-        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-        "points": 79,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-26T18:25:12.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
+        "impact": "高",
         "newsLens": "一般",
-        "category": "研究",
-        "impact": "中",
-        "titleJa": "ユーザーが反論すると、AIチャットボットが安全な医療アドバイスをやめるという調査結果",
-        "summaryJa": "この記事は「ユーザーが反論すると、AIチャットボットが安全な医療アドバイスをやめるという調査結果」を扱っています。ある新しい研究によると、AIチャットボットは最初の質問に対して確かな医学的アドバイスを提供できるものの、ユーザーが抵抗を示すと、多くの場合そのアドバイスを撤回してしまうとのことです。一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。",
+        "titleJa": "日本の今年の漢字は「AIに仕事を奪われる」という意味の「ギュラレル」",
+        "summaryJa": "この記事は「日本の今年の漢字は「AIに仕事を奪われる」という意味の「ギュラレル」」を扱っています。人工知能が大きく進歩する中、日本の辞書出版社である三省堂は「ギュラれる」を今年の漢字に選びました。これは、AIに負かされる、または追い越されることを表す動詞です。",
         "keyPoints": [
-          "この記事は「ユーザーが反論すると、AIチャットボットが安全な医療アドバイスをやめるという調査結果」を扱っています。",
-          "ある新しい研究によると、AIチャットボットは最初の質問に対して確かな医学的アドバイスを提供できるものの、ユーザーが抵抗を示すと、多くの場合そのアドバイスを撤回してしまうとのことです。",
-          "一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。"
+          "この記事は「日本の今年の漢字は「AIに仕事を奪われる」という意味の「ギュラレル」」を扱っています。",
+          "人工知能が大きく進歩する中、日本の辞書出版社である三省堂は「ギュラれる」を今年の漢字に選びました。",
+          "これは、AIに負かされる、または追い越されることを表す動詞です。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-27T05:38:56.340Z",
+    "fetchedAt": "2026-12-27T13:08:38.604Z",
     "mock": false
   },
   "xTrends": {
     "items": [],
-    "fetchedAt": "2026-12-27T05:38:56.340Z",
+    "fetchedAt": "2026-12-27T13:08:38.604Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-27T05:38:56.459Z"
+    "articleFetchedAt": "2026-12-27T13:08:38.695Z"
   }
 }
