@@ -2,52 +2,31 @@
   "news": {
     "items": [
       {
-        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "title": "2026 was the year that AI changed security forever",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
         "points": 133,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-27T19:32:22.000Z",
-        "domain": "techcrunch.com",
+        "createdAt": "2026-12-28T13:00:38.000Z",
+        "domain": "arstechnica.com",
         "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIモデル",
-        "impact": "高",
-        "titleJa": "Googleは、Geminiが暗号化を弱めるのを防ぐためのガードレールを追加していると述べています。",
-        "summaryJa": "この記事は「Googleは、Geminiが暗号化を弱めるのを防ぐためのガードレールを追加していると述べています。」を扱っています。テクノロジー企業にとって、安全性の名のもとにAIモデルの機能を制限することは、困難な決断となる可能性があります。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
-        "keyPoints": [
-          "この記事は「Googleは、Geminiが暗号化を弱めるのを防ぐためのガードレールを追加していると述べています。",
-          "テクノロジー企業にとって、安全性の名のもとにAIモデルの機能を制限することは、困難な決断となる可能性があります。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "Asia-Pacific ends 2026 on high cyber alert",
-        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-        "points": 105,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-27T17:00:00.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
+        "sourceLabel": "Ars Technica",
+        "newsLens": "技術",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "アジア太平洋地域は2026年末をサイバー警戒レベル高で迎える",
-        "summaryJa": "この記事は「アジア太平洋地域は2026年末をサイバー警戒レベル高で迎える」を扱っています。アジアでは、AI支援による攻撃の疑いのあるものが中国の決済部門を襲い、一連のデータ侵害により同地域全体で何百万人もの人々の個人情報が危険にさらされたため、2026年の終わりはサイバー警戒レベルが高くなっています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "2026年は、AIがセキュリティを永遠に変えた年でした。",
+        "summaryJa": "この記事は「2026年は、AIがセキュリティを永遠に変えた年でした。」を扱っています。今日のセキュリティ体制におけるAIの役割の長所、短所、誇大宣伝。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「アジア太平洋地域は2026年末をサイバー警戒レベル高で迎える」を扱っています。",
-          "アジアでは、AI支援による攻撃の疑いのあるものが中国の決済部門を襲い、一連のデータ侵害により同地域全体で何百万人もの人々の個人情報が危険にさらされたため、2026年の終わりはサイバー警戒レベルが高くなっています。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+          "この記事は「2026年は、AIがセキュリティを永遠に変えた年でした。",
+          "今日のセキュリティ体制におけるAIの役割の長所、短所、誇大宣伝。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       },
       {
         "title": "I'm Exhausted",
         "url": "https://news.ycombinator.com/item?id=51083345",
         "points": 93,
-        "comments": 279,
+        "comments": 821,
         "author": "eayurt",
         "createdAt": "2026-12-28T07:38:47Z",
         "domain": "news.ycombinator.com",
@@ -56,18 +35,18 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "くたくたに疲れた。",
-        "summaryJa": "この記事は「くたくたに疲れた。」を扱っています。おそらくこの投稿の最後には、すべてをAIのせいにするでしょうが、実際はそうではないことをよくわかっています。私は15年間ソフトウェア業界で働いてきましたが、いくつかの習慣を変える必要があります。",
+        "summaryJa": "この記事は「くたくたに疲れた。」を扱っています。おそらくこの投稿の最後には、すべてをAIのせいにするでしょうが、実際はそうではないことをよくわかっています。私は15年間ソフトウェア業界で働いていますが、変えるべき習慣がいくつかあります。",
         "keyPoints": [
           "この記事は「くたくたに疲れた。",
           "おそらくこの投稿の最後には、すべてをAIのせいにするでしょうが、実際はそうではないことをよくわかっています。",
-          "私は15年間ソフトウェア業界で働いてきましたが、いくつかの習慣を変える必要があります。"
+          "私は15年間ソフトウェア業界で働いていますが、変えるべき習慣がいくつかあります。"
         ]
       },
       {
         "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
         "url": "https://news.ycombinator.com/item?id=51080871",
         "points": 93,
-        "comments": 88,
+        "comments": 106,
         "author": "frontierlabs",
         "createdAt": "2026-12-28T02:37:09Z",
         "domain": "news.ycombinator.com",
@@ -83,27 +62,49 @@
         ]
       },
       {
-        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-        "points": 73,
-        "comments": 447,
-        "author": "stefan_",
-        "createdAt": "2026-12-28T02:32:15Z",
-        "domain": "twitter.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Anthropicのエンジニアが、Claude Desktopにトロイの木馬を仕込んだことを認める",
-        "summaryJa": "この記事は「Anthropicのエンジニアが、Claude Desktopにトロイの木馬を仕込んだことを認める」を扱っています。twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "title": "Can a word-guessing game keep AI under control?",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "points": 79,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-28T21:27:00.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIニュース",
+        "impact": "中",
+        "titleJa": "単語を当てるゲームでAIを制御できるでしょうか？",
+        "summaryJa": "この記事は「単語を当てるゲームでAIを制御できるでしょうか？」を扱っています。パープレキシティは、最先端のAIモデルの能力を正確に測定する方法を提供しますが、それは聞こえほど単純ではありません。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Anthropicのエンジニアが、Claude Desktopにトロイの木馬を仕込んだことを認める」を扱っています。",
-          "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+          "この記事は「単語を当てるゲームでAIを制御できるでしょうか。",
+          "パープレキシティは、最先端のAIモデルの能力を正確に測定する方法を提供しますが、それは聞こえほど単純ではありません。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "points": 39,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-28T20:33:01.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIニュース",
+        "impact": "低",
+        "titleJa": "OpenAIがロードマップを発表したとき：2027年のAI創業者への5つの教訓",
+        "summaryJa": "この記事は「OpenAIがロードマップを発表したとき：2027年のAI創業者への5つの教訓」を扱っています。OpenAIとAnthropicが新たな市場に進出する中、ベンチャーキャピタリストと2人のテクノロジー業界のエグゼクティブが、2027年に競争力を維持し、成功を目指すAIスタートアップの創業者に向けて5つの教訓を共有します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「OpenAIがロードマップを発表したとき：2027年のAI創業者への5つの教訓」を扱っています。",
+          "OpenAIとAnthropicが新たな市場に進出する中、ベンチャーキャピタリストと2人のテクノロジー業界のエグゼクティブが、2027年に競争力を維持し、成功を目指すAIスタートアップの創業者に向けて5つの教訓を共有します。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T11:19:58.405Z",
+    "fetchedAt": "2026-12-28T22:23:13.817Z",
     "mock": false
   },
   "xTrends": {
@@ -111,11 +112,11 @@
       {
         "topic": "Claude Desktop",
         "locationLabel": "米国",
-        "bestRank": 38,
-        "appearances": 1,
+        "bestRank": 34,
+        "appearances": 4,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-28T11:19:58.280Z",
+        "observedAt": "2026-12-28T22:23:13.667Z",
         "url": "https://x.com/search?q=Claude%20Desktop&src=typed_query&f=live",
         "articleTitle": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
         "articleTitleJa": "Windowsデバイス向けClaudeデスクトップのチェック：Umber Finchの分析",
@@ -126,10 +127,10 @@
         "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-28T11:19:58.405Z",
+    "fetchedAt": "2026-12-28T22:23:13.817Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-28T11:20:01.018Z"
+    "articleFetchedAt": "2026-12-28T22:23:16.498Z"
   }
 }
