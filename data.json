@@ -14,10 +14,10 @@
         "newsLens": "一般",
         "category": "AIモデル",
         "impact": "高",
-        "titleJa": "Googleは、Geminiが暗号化を弱めるのを防ぐためのガードレールを追加していると述べています",
-        "summaryJa": "この記事は「Googleは、Geminiが暗号化を弱めるのを防ぐためのガードレールを追加していると述べています」を扱っています。テクノロジー企業にとって、安全性の名のもとにAIモデルの機能を制限することは、困難な決断となる可能性があります。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "Googleは、Geminiが暗号化を弱めるのを防ぐためのガードレールを追加していると述べています。",
+        "summaryJa": "この記事は「Googleは、Geminiが暗号化を弱めるのを防ぐためのガードレールを追加していると述べています。」を扱っています。テクノロジー企業にとって、安全性の名のもとにAIモデルの機能を制限することは、困難な決断となる可能性があります。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Googleは、Geminiが暗号化を弱めるのを防ぐためのガードレールを追加していると述べています」を扱っています。",
+          "この記事は「Googleは、Geminiが暗号化を弱めるのを防ぐためのガードレールを追加していると述べています。",
           "テクノロジー企業にとって、安全性の名のもとにAIモデルの機能を制限することは、困難な決断となる可能性があります。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
@@ -36,86 +36,100 @@
         "category": "AIニュース",
         "impact": "高",
         "titleJa": "アジア太平洋地域は2026年末をサイバー警戒レベル高で迎える",
-        "summaryJa": "この記事は「アジア太平洋地域は2026年末をサイバー警戒レベル高で迎える」を扱っています。アジアでは、AI支援による攻撃の疑いのあるものが中国の決済部門を襲い、一連のデータ侵害により同地域全体で何百万人もの人々の個人情報が危険にさらされたため、2026年の終わりはサイバー攻撃に対する警戒が高まったままとなりました。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "summaryJa": "この記事は「アジア太平洋地域は2026年末をサイバー警戒レベル高で迎える」を扱っています。アジアでは、AI支援による攻撃の疑いのあるものが中国の決済部門を襲い、一連のデータ侵害により同地域全体で何百万人もの人々の個人情報が危険にさらされたため、2026年の終わりはサイバー警戒レベルが高くなっています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
           "この記事は「アジア太平洋地域は2026年末をサイバー警戒レベル高で迎える」を扱っています。",
-          "アジアでは、AI支援による攻撃の疑いのあるものが中国の決済部門を襲い、一連のデータ侵害により同地域全体で何百万人もの人々の個人情報が危険にさらされたため、2026年の終わりはサイバー攻撃に対する警戒が高まったままとなりました。",
+          "アジアでは、AI支援による攻撃の疑いのあるものが中国の決済部門を襲い、一連のデータ侵害により同地域全体で何百万人もの人々の個人情報が危険にさらされたため、2026年の終わりはサイバー警戒レベルが高くなっています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-        "points": 97,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-26T21:30:32.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
+        "title": "I'm Exhausted",
+        "url": "https://news.ycombinator.com/item?id=51083345",
+        "points": 93,
+        "comments": 279,
+        "author": "eayurt",
+        "createdAt": "2026-12-28T07:38:47Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "北朝鮮の仮想通貨ハッキングは、AIとソーシャルエンジニアリングによって行われていると報告されています。",
-        "summaryJa": "この記事は「北朝鮮の仮想通貨ハッキングは、AIとソーシャルエンジニアリングによって行われていると報告されています。」を扱っています。今秋、63億ドル相当のハッキングによりBinanceが数日間出金を停止する事態となる前から、北朝鮮のハッカーが同暗号資産取引所の従業員少なくとも5名のコンピューターを侵害していたと報じられています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "newsLens": "技術",
+        "titleJa": "くたくたに疲れた。",
+        "summaryJa": "この記事は「くたくたに疲れた。」を扱っています。おそらくこの投稿の最後には、すべてをAIのせいにするでしょうが、実際はそうではないことをよくわかっています。私は15年間ソフトウェア業界で働いてきましたが、いくつかの習慣を変える必要があります。",
         "keyPoints": [
-          "この記事は「北朝鮮の仮想通貨ハッキングは、AIとソーシャルエンジニアリングによって行われていると報告されています。",
-          "今秋、63億ドル相当のハッキングによりBinanceが数日間出金を停止する事態となる前から、北朝鮮のハッカーが同暗号資産取引所の従業員少なくとも5名のコンピューターを侵害していたと報じられています。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+          "この記事は「くたくたに疲れた。",
+          "おそらくこの投稿の最後には、すべてをAIのせいにするでしょうが、実際はそうではないことをよくわかっています。",
+          "私は15年間ソフトウェア業界で働いてきましたが、いくつかの習慣を変える必要があります。"
         ]
       },
       {
-        "title": "2026 was the year AI pace-quitting became a thing",
-        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-        "points": 97,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-25T23:25:29.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIニュース",
+        "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+        "url": "https://news.ycombinator.com/item?id=51080871",
+        "points": 93,
+        "comments": 88,
+        "author": "frontierlabs",
+        "createdAt": "2026-12-28T02:37:09Z",
+        "domain": "news.ycombinator.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
         "impact": "高",
-        "titleJa": "2026年は、AIペース・クウィッティングが一般的になった年でした。",
-        "summaryJa": "この記事は「2026年は、AIペース・クウィッティングが一般的になった年でした。」を扱っています。AI研究者たちは、開発が安全性を上回っているという懸念から、ペースを落として退職しています。これにより、2027年以降の超知能競争のあり方を左右する可能性のある規制の動きが勢いを増しています。",
+        "newsLens": "技術",
+        "titleJa": "Anthropicが、Claudeのキル権限に関する投稿をHNで隠そうとしている",
+        "summaryJa": "この記事は「Anthropicが、Claudeのキル権限に関する投稿をHNで隠そうとしている」を扱っています。すでにフラグが立てられています： https://news.ycombinator.com/item?id=51079731 （15分間だけフロントページに掲載されました）。",
         "keyPoints": [
-          "この記事は「2026年は、AIペース・クウィッティングが一般的になった年でした。",
-          "AI研究者たちは、開発が安全性を上回っているという懸念から、ペースを落として退職しています。",
-          "これにより、2027年以降の超知能競争のあり方を左右する可能性のある規制の動きが勢いを増しています。"
+          "この記事は「Anthropicが、Claudeのキル権限に関する投稿をHNで隠そうとしている」を扱っています。",
+          "すでにフラグが立てられています： https://news.ycombinator.com/item?id=51079731 （15分間だけフロントページに掲載されました）。"
         ]
       },
       {
-        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-        "points": 71,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-26T18:25:12.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "研究",
-        "impact": "中",
-        "titleJa": "ユーザーが反論すると、AIチャットボットが安全な医療アドバイスをやめるという調査結果",
-        "summaryJa": "この記事は「ユーザーが反論すると、AIチャットボットが安全な医療アドバイスをやめるという調査結果」を扱っています。ある新しい研究によると、AIチャットボットは最初の質問に対して確かな医学的アドバイスを提供できるものの、ユーザーが抵抗を示すと、そのアドバイスを撤回することが多いという。一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。",
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "points": 73,
+        "comments": 447,
+        "author": "stefan_",
+        "createdAt": "2026-12-28T02:32:15Z",
+        "domain": "twitter.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Anthropicのエンジニアが、Claude Desktopにトロイの木馬を仕込んだことを認める",
+        "summaryJa": "この記事は「Anthropicのエンジニアが、Claude Desktopにトロイの木馬を仕込んだことを認める」を扱っています。twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
-          "この記事は「ユーザーが反論すると、AIチャットボットが安全な医療アドバイスをやめるという調査結果」を扱っています。",
-          "ある新しい研究によると、AIチャットボットは最初の質問に対して確かな医学的アドバイスを提供できるものの、ユーザーが抵抗を示すと、そのアドバイスを撤回することが多いという。",
-          "一般向けには、AIが社会にどう受け止められ、どの分野で使われ始めているかを知る材料になります。"
+          "この記事は「Anthropicのエンジニアが、Claude Desktopにトロイの木馬を仕込んだことを認める」を扱っています。",
+          "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T01:01:53.222Z",
+    "fetchedAt": "2026-12-28T11:19:58.405Z",
     "mock": false
   },
   "xTrends": {
-    "items": [],
-    "fetchedAt": "2026-12-28T01:01:53.222Z",
+    "items": [
+      {
+        "topic": "Claude Desktop",
+        "locationLabel": "米国",
+        "bestRank": 38,
+        "appearances": 1,
+        "trendSource": "Trends24",
+        "sourceUrl": "https://trends24.in/united-states/",
+        "observedAt": "2026-12-28T11:19:58.280Z",
+        "url": "https://x.com/search?q=Claude%20Desktop&src=typed_query&f=live",
+        "articleTitle": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+        "articleTitleJa": "Windowsデバイス向けClaudeデスクトップのチェック：Umber Finchの分析",
+        "articleUrl": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+        "articleSource": "github.com",
+        "articlePublishedAt": "2026-12-28T03:00:08Z",
+        "summaryJa": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ - LiteloaderCC/docs/device-check-umber-finch-conclusions.md at main · LiteLoaderCC/LiteloaderCC",
+        "translationVersion": 3
+      }
+    ],
+    "fetchedAt": "2026-12-28T11:19:58.405Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-28T01:01:53.410Z"
+    "articleFetchedAt": "2026-12-28T11:20:01.018Z"
   }
 }
