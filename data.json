@@ -14,19 +14,40 @@
         "newsLens": "技術",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "2026年は、AIがセキュリティを永遠に変えた年でした。",
-        "summaryJa": "この記事は「2026年は、AIがセキュリティを永遠に変えた年でした。」を扱っています。今日のセキュリティ体制におけるAIの役割の長所、短所、誇大宣伝。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "titleJa": "AIニュース: 2026 was the year that AI changed security forever",
+        "summaryJa": "この記事は「2026 was the year that AI changed security forever」を扱っています。arstechnica.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「2026年は、AIがセキュリティを永遠に変えた年でした。",
-          "今日のセキュリティ体制におけるAIの役割の長所、短所、誇大宣伝。",
+          "この記事は「2026 was the year that AI changed security forever」を扱っています。",
+          "arstechnica.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+        ]
+      },
+      {
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "points": 133,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-28T22:30:28.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIニュース",
+        "impact": "高",
+        "titleJa": "AIニュース: AI’s gift to workers in 2027 could be more security holes to patch",
+        "summaryJa": "この記事は「AI’s gift to workers in 2027 could be more security holes to patch」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「AI’s gift to workers in 2027 could be more security holes to patch」を扱っています。",
+          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
         "title": "I'm Exhausted",
         "url": "https://news.ycombinator.com/item?id=51083345",
         "points": 93,
-        "comments": 821,
+        "comments": 851,
         "author": "eayurt",
         "createdAt": "2026-12-28T07:38:47Z",
         "domain": "news.ycombinator.com",
@@ -34,31 +55,33 @@
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "くたくたに疲れた。",
-        "summaryJa": "この記事は「くたくたに疲れた。」を扱っています。おそらくこの投稿の最後には、すべてをAIのせいにするでしょうが、実際はそうではないことをよくわかっています。私は15年間ソフトウェア業界で働いていますが、変えるべき習慣がいくつかあります。",
+        "titleJa": "AIニュース: I'm Exhausted",
+        "summaryJa": "この記事は「I'm Exhausted」を扱っています。news.ycombinator.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「くたくたに疲れた。",
-          "おそらくこの投稿の最後には、すべてをAIのせいにするでしょうが、実際はそうではないことをよくわかっています。",
-          "私は15年間ソフトウェア業界で働いていますが、変えるべき習慣がいくつかあります。"
+          "この記事は「I'm Exhausted」を扱っています。",
+          "news.ycombinator.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       },
       {
-        "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-        "url": "https://news.ycombinator.com/item?id=51080871",
-        "points": 93,
-        "comments": 106,
-        "author": "frontierlabs",
-        "createdAt": "2026-12-28T02:37:09Z",
-        "domain": "news.ycombinator.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
+        "title": "AI training : Cornell study shows AI favours introverts while peer training retains extroverts",
+        "url": "https://www.deccanherald.com/business/jobs-and-careers/ai-training-favours-introverts-human-training-retains-extroverts-study-4270855",
+        "points": 81,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-29T06:30:00Z",
+        "domain": "deccanherald.com",
+        "sourceType": "gdelt",
+        "sourceLabel": "GDELT",
+        "category": "研究",
+        "impact": "中",
         "newsLens": "技術",
-        "titleJa": "Anthropicが、Claudeのキル権限に関する投稿をHNで隠そうとしている",
-        "summaryJa": "この記事は「Anthropicが、Claudeのキル権限に関する投稿をHNで隠そうとしている」を扱っています。すでにフラグが立てられています： https://news.ycombinator.com/item?id=51079731 （15分間だけフロントページに掲載されました）。",
+        "titleJa": "AIニュース: AI training : Cornell study shows AI favours introverts while peer training retains extroverts",
+        "summaryJa": "この記事は「AI training : Cornell study shows AI favours introverts while peer training retains extroverts」を扱っています。deccanherald.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。研究・実装面では、手法の新しさ、再現性、既存モデルとの差分が見るべき点です。",
         "keyPoints": [
-          "この記事は「Anthropicが、Claudeのキル権限に関する投稿をHNで隠そうとしている」を扱っています。",
-          "すでにフラグが立てられています： https://news.ycombinator.com/item?id=51079731 （15分間だけフロントページに掲載されました）。"
+          "この記事は「AI training : Cornell study shows AI favours introverts while peer training retains extroverts」を扱っています。",
+          "deccanherald.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "研究・実装面では、手法の新しさ、再現性、既存モデルとの差分が見るべき点です。"
         ]
       },
       {
@@ -74,37 +97,16 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "中",
-        "titleJa": "単語を当てるゲームでAIを制御できるでしょうか？",
-        "summaryJa": "この記事は「単語を当てるゲームでAIを制御できるでしょうか？」を扱っています。パープレキシティは、最先端のAIモデルの能力を正確に測定する方法を提供しますが、それは聞こえほど単純ではありません。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "AIニュース: Can a word-guessing game keep AI under control?",
+        "summaryJa": "この記事は「Can a word-guessing game keep AI under control?」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「単語を当てるゲームでAIを制御できるでしょうか。",
-          "パープレキシティは、最先端のAIモデルの能力を正確に測定する方法を提供しますが、それは聞こえほど単純ではありません。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-        "points": 39,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-28T20:33:01.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIニュース",
-        "impact": "低",
-        "titleJa": "OpenAIがロードマップを発表したとき：2027年のAI創業者への5つの教訓",
-        "summaryJa": "この記事は「OpenAIがロードマップを発表したとき：2027年のAI創業者への5つの教訓」を扱っています。OpenAIとAnthropicが新たな市場に進出する中、ベンチャーキャピタリストと2人のテクノロジー業界のエグゼクティブが、2027年に競争力を維持し、成功を目指すAIスタートアップの創業者に向けて5つの教訓を共有します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
-        "keyPoints": [
-          "この記事は「OpenAIがロードマップを発表したとき：2027年のAI創業者への5つの教訓」を扱っています。",
-          "OpenAIとAnthropicが新たな市場に進出する中、ベンチャーキャピタリストと2人のテクノロジー業界のエグゼクティブが、2027年に競争力を維持し、成功を目指すAIスタートアップの創業者に向けて5つの教訓を共有します。",
+          "この記事は「Can a word-guessing game keep AI under control?」を扱っています。",
+          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-28T22:23:13.817Z",
+    "fetchedAt": "2026-12-29T06:59:55.385Z",
     "mock": false
   },
   "xTrends": {
@@ -116,21 +118,21 @@
         "appearances": 4,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-28T22:23:13.667Z",
+        "observedAt": "2026-12-29T06:59:55.250Z",
         "url": "https://x.com/search?q=Claude%20Desktop&src=typed_query&f=live",
-        "articleTitle": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
-        "articleTitleJa": "Windowsデバイス向けClaudeデスクトップのチェック：Umber Finchの分析",
-        "articleUrl": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+        "articleTitle": "Check if Claude Desktop's hidden device check ran on your computer",
+        "articleTitleJa": "Claude Desktop の隠しデバイス チェックがコンピュータ上で実行されたかどうかを確認します。",
+        "articleUrl": "https://github.com/LayoutXML/Umber-Finch-check",
         "articleSource": "github.com",
-        "articlePublishedAt": "2026-12-28T03:00:08Z",
-        "summaryJa": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ - LiteloaderCC/docs/device-check-umber-finch-conclusions.md at main · LiteLoaderCC/LiteloaderCC",
+        "articlePublishedAt": "2026-12-28T20:36:56Z",
+        "summaryJa": "Claude Desktop の隠しデバイス チェックがコンピュータ上で実行されたかどうか、およびそれがインストールされているかどうかを確認します - LayoutXML/Umber-Finch-check",
         "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-28T22:23:13.817Z",
+    "fetchedAt": "2026-12-29T06:59:55.385Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-28T22:23:16.498Z"
+    "articleFetchedAt": "2026-12-29T06:59:57.350Z"
   }
 }
