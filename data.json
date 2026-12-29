@@ -2,27 +2,6 @@
   "news": {
     "items": [
       {
-        "title": "2026 was the year that AI changed security forever",
-        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-        "points": 133,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-28T13:00:38.000Z",
-        "domain": "arstechnica.com",
-        "sourceType": "rss",
-        "sourceLabel": "Ars Technica",
-        "newsLens": "技術",
-        "category": "AIニュース",
-        "impact": "高",
-        "titleJa": "AIニュース: 2026 was the year that AI changed security forever",
-        "summaryJa": "この記事は「2026 was the year that AI changed security forever」を扱っています。arstechnica.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
-        "keyPoints": [
-          "この記事は「2026 was the year that AI changed security forever」を扱っています。",
-          "arstechnica.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
-        ]
-      },
-      {
         "title": "AI’s gift to workers in 2027 could be more security holes to patch",
         "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
         "points": 133,
@@ -35,78 +14,97 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "高",
-        "titleJa": "AIニュース: AI’s gift to workers in 2027 could be more security holes to patch",
-        "summaryJa": "この記事は「AI’s gift to workers in 2027 could be more security holes to patch」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "2027年、AIが労働者に与えるものは、修正すべきセキュリティホールが増えることかもしれません",
+        "summaryJa": "この記事は「2027年、AIが労働者に与えるものは、修正すべきセキュリティホールが増えることかもしれません」を扱っています。AIはまだ雇用の終焉をもたらしていませんが、建設作業を生み出し、サイバー脅威から身を守るための人材の需要を潜在的に高めながら、若手のプログラマーを締め出しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「AI’s gift to workers in 2027 could be more security holes to patch」を扱っています。",
-          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "この記事は「2027年、AIが労働者に与えるものは、修正すべきセキュリティホールが増えることかもしれません」を扱っています。",
+          "AIはまだ雇用の終焉をもたらしていませんが、建設作業を生み出し、サイバー脅威から身を守るための人材の需要を潜在的に高めながら、若手のプログラマーを締め出しています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "I'm Exhausted",
-        "url": "https://news.ycombinator.com/item?id=51083345",
-        "points": 93,
-        "comments": 851,
-        "author": "eayurt",
-        "createdAt": "2026-12-28T07:38:47Z",
-        "domain": "news.ycombinator.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "AIニュース: I'm Exhausted",
-        "summaryJa": "この記事は「I'm Exhausted」を扱っています。news.ycombinator.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
-        "keyPoints": [
-          "この記事は「I'm Exhausted」を扱っています。",
-          "news.ycombinator.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
-        ]
-      },
-      {
-        "title": "AI training : Cornell study shows AI favours introverts while peer training retains extroverts",
-        "url": "https://www.deccanherald.com/business/jobs-and-careers/ai-training-favours-introverts-human-training-retains-extroverts-study-4270855",
-        "points": 81,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-29T06:30:00Z",
-        "domain": "deccanherald.com",
-        "sourceType": "gdelt",
-        "sourceLabel": "GDELT",
-        "category": "研究",
-        "impact": "中",
-        "newsLens": "技術",
-        "titleJa": "AIニュース: AI training : Cornell study shows AI favours introverts while peer training retains extroverts",
-        "summaryJa": "この記事は「AI training : Cornell study shows AI favours introverts while peer training retains extroverts」を扱っています。deccanherald.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。研究・実装面では、手法の新しさ、再現性、既存モデルとの差分が見るべき点です。",
-        "keyPoints": [
-          "この記事は「AI training : Cornell study shows AI favours introverts while peer training retains extroverts」を扱っています。",
-          "deccanherald.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "研究・実装面では、手法の新しさ、再現性、既存モデルとの差分が見るべき点です。"
-        ]
-      },
-      {
-        "title": "Can a word-guessing game keep AI under control?",
-        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "title": "AI will get cheaper to use, and pricier to build, in 2027",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
         "points": 79,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-28T21:27:00.000Z",
+        "createdAt": "2026-12-29T15:45:00.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "中",
-        "titleJa": "AIニュース: Can a word-guessing game keep AI under control?",
-        "summaryJa": "この記事は「Can a word-guessing game keep AI under control?」を扱っています。techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "2027年には、AIの利用コストは低下し、構築コストは上昇するでしょう。",
+        "summaryJa": "この記事は「2027年には、AIの利用コストは低下し、構築コストは上昇するでしょう。」を扱っています。AI投資家と創業者らは、2027年にはインテリジェンスの低価格化、インフラの統合、最先端ラボの価格設定力に対する圧力が高まり、AI企業の競争のあり方や投資家の次の投資先が変わると予測しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Can a word-guessing game keep AI under control?」を扱っています。",
-          "techcrunch.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "この記事は「2027年には、AIの利用コストは低下し、構築コストは上昇するでしょう。",
+          "AI投資家と創業者らは、2027年にはインテリジェンスの低価格化、インフラの統合、最先端ラボの価格設定力に対する圧力が高まり、AI企業の競争のあり方や投資家の次の投資先が変わると予測しています。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+        ]
+      },
+      {
+        "title": "Check if Claude Desktop's hidden device check ran on your computer",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check",
+        "points": 73,
+        "comments": 371,
+        "author": "prototo3",
+        "createdAt": "2026-12-28T20:36:56Z",
+        "domain": "github.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Claude Desktopの非表示デバイスチェックがコンピューターで実行されたかどうかを確認する",
+        "summaryJa": "この記事は「Claude Desktopの非表示デバイスチェックがコンピューターで実行されたかどうかを確認する」を扱っています。Claude Desktopの非表示デバイスチェックがコンピュータ上で実行されたかどうか、およびインストールされたかどうかを確認する - LayoutXML/Umber-Finch-check。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「Claude Desktopの非表示デバイスチェックがコンピューターで実行されたかどうかを確認する」を扱っています。",
+          "Claude Desktopの非表示デバイスチェックがコンピュータ上で実行されたかどうか、およびインストールされたかどうかを確認する - LayoutXML/Umber-Finch-check。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+        ]
+      },
+      {
+        "title": "Removing a fraud prevention test from Claude",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "points": 73,
+        "comments": 703,
+        "author": "matthieu_bl",
+        "createdAt": "2026-12-29T01:18:53Z",
+        "domain": "support.claude.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Claudeから不正防止テストを削除する",
+        "summaryJa": "この記事は「Claudeから不正防止テストを削除する」を扱っています。support.claude.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「Claudeから不正防止テストを削除する」を扱っています。",
+          "support.claude.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+        ]
+      },
+      {
+        "title": "The Mind of a DeepSeek Engineer",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "points": 73,
+        "comments": 395,
+        "author": "airhangerf15",
+        "createdAt": "2026-12-28T19:51:59Z",
+        "domain": "fredgao.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "DeepSeekエンジニアの思考",
+        "summaryJa": "この記事は「DeepSeekエンジニアの思考」を扱っています。最近公開された年末のエッセイで、DeepSeekのエンジニアである劉盛宇氏は、中国と米国のAI競争、人類の未来、そしてすでに失われた黄金時代のように感じられる夏について振り返っています。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "keyPoints": [
+          "この記事は「DeepSeekエンジニアの思考」を扱っています。",
+          "最近公開された年末のエッセイで、DeepSeekのエンジニアである劉盛宇氏は、中国と米国のAI競争、人類の未来、そしてすでに失われた黄金時代のように感じられる夏について振り返っています。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-29T06:59:55.385Z",
+    "fetchedAt": "2026-12-29T17:12:55.041Z",
     "mock": false
   },
   "xTrends": {
@@ -114,11 +112,11 @@
       {
         "topic": "Claude Desktop",
         "locationLabel": "米国",
-        "bestRank": 34,
-        "appearances": 4,
+        "bestRank": 32,
+        "appearances": 2,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-29T06:59:55.250Z",
+        "observedAt": "2026-12-29T17:12:54.896Z",
         "url": "https://x.com/search?q=Claude%20Desktop&src=typed_query&f=live",
         "articleTitle": "Check if Claude Desktop's hidden device check ran on your computer",
         "articleTitleJa": "Claude Desktop の隠しデバイス チェックがコンピュータ上で実行されたかどうかを確認します。",
@@ -127,12 +125,29 @@
         "articlePublishedAt": "2026-12-28T20:36:56Z",
         "summaryJa": "Claude Desktop の隠しデバイス チェックがコンピュータ上で実行されたかどうか、およびそれがインストールされているかどうかを確認します - LayoutXML/Umber-Finch-check",
         "translationVersion": 3
+      },
+      {
+        "topic": "Gemini 4 Hydrogen and Carbon",
+        "locationLabel": "米国",
+        "bestRank": 18,
+        "appearances": 1,
+        "trendSource": "Trends24",
+        "sourceUrl": "https://trends24.in/united-states/",
+        "observedAt": "2026-12-29T17:12:54.896Z",
+        "url": "https://x.com/search?q=Gemini%204%20Hydrogen%20and%20Carbon&src=typed_query&f=live",
+        "articleTitle": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+        "articleTitleJa": "Google、攻撃者がGemini 4の水素と炭素のコードをコピーしたと発表",
+        "articleUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "articleSource": "blog.google",
+        "articlePublishedAt": "2026-12-29T14:16:35Z",
+        "summaryJa": "2026 年 12 月 24 日と 25 日、Google は Gemini モデルをホストするスタンドアロンのクラウド テスト環境へのサイバー侵入を経験しました。攻撃者は、従業員の資格情報に関連する脆弱性を悪用して、広く利用されている 2 つの AI モデル (Gemini 4 Hydrogen と Gemini 4 Carbon) のバージョンからコードのコピーを取得しました。当社のセキュリティ チームは、テスト環境への攻撃者のアクセスをブロックしました。モデルの改ざんの兆候はなく、内部関係者が関与しています",
+        "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-29T06:59:55.385Z",
+    "fetchedAt": "2026-12-29T17:12:55.041Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-29T06:59:57.350Z"
+    "articleFetchedAt": "2026-12-29T17:12:56.499Z"
   }
 }
