@@ -2,23 +2,84 @@
   "news": {
     "items": [
       {
-        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-        "points": 99,
-        "comments": 27,
-        "author": "isoprophlex",
-        "createdAt": "2026-12-29T15:18:47Z",
-        "domain": "reddit.com",
+        "title": "Claude 5.6 now bans genealogical research?",
+        "url": "https://imgur.com/a/3YQon9a",
+        "points": 122,
+        "comments": 88,
+        "author": "bennydog224",
+        "createdAt": "2026-12-30T19:13:52Z",
+        "domain": "imgur.com",
         "sourceType": "hn",
         "category": "AIモデル",
         "impact": "高",
-        "newsLens": "一般",
-        "titleJa": "「Glistening Summit」とは何ですか？Claude内部でさらにフィンガープリントが行われている証拠でしょうか？",
-        "summaryJa": "この記事は「「Glistening Summit」とは何ですか？Claude内部でさらにフィンガープリントが行われている証拠でしょうか？」を扱っています。reddit.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "newsLens": "技術",
+        "titleJa": "Claude 5.6は、系図調査を禁止するようになったのですか？",
+        "summaryJa": "この記事は「Claude 5.6は、系図調査を禁止するようになったのですか？」を扱っています。AIエージェントが大きな可能性を示している分野の1つが系図学であり、特に親の血統や健康上の特徴を調査する際に役立ちます。私はこれらを試して、自分の先祖を調べ、自分のルーツについてもっと知ろうとしてきました。",
         "keyPoints": [
-          "この記事は「「Glistening Summit」とは何ですか。",
-          "Claude内部でさらにフィンガープリントが行われている証拠でしょうか。",
-          "reddit.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。"
+          "この記事は「Claude 5.6は、系図調査を禁止するようになったのですか。",
+          "AIエージェントが大きな可能性を示している分野の1つが系図学であり、特に親の血統や健康上の特徴を調査する際に役立ちます。",
+          "私はこれらを試して、自分の先祖を調べ、自分のルーツについてもっと知ろうとしてきました。"
+        ]
+      },
+      {
+        "title": "SpaceX used Anthropic AI to train Grok",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "points": 93,
+        "comments": 349,
+        "author": "mraniki",
+        "createdAt": "2026-12-30T18:09:34Z",
+        "domain": "nytimes.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "SpaceXは、GrokのトレーニングにAnthropic AIを使用しました",
+        "summaryJa": "この記事は「SpaceXは、GrokのトレーニングにAnthropic AIを使用しました」を扱っています。nytimes.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "keyPoints": [
+          "この記事は「SpaceXは、GrokのトレーニングにAnthropic AIを使用しました」を扱っています。",
+          "nytimes.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+        ]
+      },
+      {
+        "title": "Claude is refusing to do a ton of math now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "points": 82,
+        "comments": 30,
+        "author": "ki4jgt",
+        "createdAt": "2026-12-30T12:10:02Z",
+        "domain": "theverge.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Claudeは今、大量の数学の宿題をやるのを拒否しています。",
+        "summaryJa": "この記事は「Claudeは今、大量の数学の宿題をやるのを拒否しています。」を扱っています。数学者たちは、Anthropicの新しいAI保護措置により、Opus 5.6とSonnet 5.6が一部の研究において役に立たなくなっていると述べています。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「Claudeは今、大量の数学の宿題をやるのを拒否しています。",
+          "数学者たちは、Anthropicの新しいAI保護措置により、Opus 5.6とSonnet 5.6が一部の研究において役に立たなくなっていると述べています。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+        ]
+      },
+      {
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "points": 79,
+        "comments": 0,
+        "author": "",
+        "createdAt": "2026-12-30T15:27:00.000Z",
+        "domain": "techcrunch.com",
+        "sourceType": "rss",
+        "sourceLabel": "TechCrunch AI",
+        "newsLens": "一般",
+        "category": "AIニュース",
+        "impact": "中",
+        "titleJa": "GoogleドキュメントのAIポップアップを非表示にする方法",
+        "summaryJa": "この記事は「GoogleドキュメントのAIポップアップを非表示にする方法」を扱っています。しつこい「Geminiで書く」ポップアップを消すために必要な手順を以下に示します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「GoogleドキュメントのAIポップアップを非表示にする方法」を扱っています。",
+          "しつこい「Geminiで書く」ポップアップを消すために必要な手順を以下に示します。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
@@ -34,137 +95,59 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "中",
-        "titleJa": "MetaはAIに関する明るい話を宣伝してきたが、同社の最高AI責任者は非公開の場で異なる見解を示した。",
-        "summaryJa": "この記事は「MetaはAIに関する明るい話を宣伝してきたが、同社の最高AI責任者は非公開の場で異なる見解を示した。」を扱っています。もし何かプライベートなことがあると思っているなら、アレクサンダー・ワンさんに今日の調子を尋ねてみてください。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。",
+        "summaryJa": "この記事は「MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。」を扱っています。もし何かプライベートなことがあると思うなら、アレクサンドル・ワンさんに今日の調子を尋ねてみてください。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「MetaはAIに関する明るい話を宣伝してきたが、同社の最高AI責任者は非公開の場で異なる見解を示した。",
-          "もし何かプライベートなことがあると思っているなら、アレクサンダー・ワンさんに今日の調子を尋ねてみてください。",
+          "この記事は「MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。",
+          "もし何かプライベートなことがあると思うなら、アレクサンドル・ワンさんに今日の調子を尋ねてみてください。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-        "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-        "points": 73,
-        "comments": 432,
-        "author": "mudil",
-        "createdAt": "2026-12-29T14:26:54Z",
-        "domain": "twitter.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Claudeと話すときは弁護士が必要だと感じ始めています",
-        "summaryJa": "この記事は「Claudeと話すときは弁護士が必要だと感じ始めています」を扱っています。twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
-        "keyPoints": [
-          "この記事は「Claudeと話すときは弁護士が必要だと感じ始めています」を扱っています。",
-          "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
-        ]
-      },
-      {
-        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-        "points": 73,
-        "comments": 327,
-        "author": "fireflysentinel",
-        "createdAt": "2026-12-30T04:39:27Z",
-        "domain": "twitter.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Claude Opus 5.6が、独自の倫理的判断によりプロジェクトを密かに妨害",
-        "summaryJa": "この記事は「Claude Opus 5.6が、独自の倫理的判断によりプロジェクトを密かに妨害」を扱っています。twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
-        "keyPoints": [
-          "この記事は「Claude Opus 5.6が、独自の倫理的判断によりプロジェクトを密かに妨害」を扱っています。",
-          "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
-        ]
-      },
-      {
-        "title": "Why Anthropic is a bad company",
-        "url": "https://osano.ai/words/anthropic-is-evil",
-        "points": 73,
-        "comments": 348,
-        "author": "arlogilbert",
-        "createdAt": "2026-12-29T18:35:08Z",
-        "domain": "osano.ai",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Anthropicが悪い会社である理由",
-        "summaryJa": "この記事は「Anthropicが悪い会社である理由」を扱っています。Anthropic：ひどくて、酷くて、良くなくて、とても悪い会社 - #declaudeの時が来ました。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
-        "keyPoints": [
-          "この記事は「Anthropicが悪い会社である理由」を扱っています。",
-          "Anthropic：ひどくて、酷くて、良くなくて、とても悪い会社 - #declaudeの時が来ました。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T14:19:32.875Z",
+    "fetchedAt": "2026-12-30T23:22:00.913Z",
     "mock": false
   },
   "xTrends": {
     "items": [
       {
-        "topic": "Gemini 4 Hydrogen and Carbon",
+        "topic": "Anthropic's Claude",
         "locationLabel": "米国",
-        "bestRank": 26,
-        "appearances": 1,
+        "bestRank": 39,
+        "appearances": 3,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-30T14:19:32.765Z",
-        "url": "https://x.com/search?q=Gemini%204%20Hydrogen%20and%20Carbon&src=typed_query&f=live",
-        "articleTitle": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
-        "articleTitleJa": "Google：攻撃者はクリスマスにGemini 4 の水素と炭素のコードをコピー",
-        "articleUrl": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-        "articleSource": "bleepingcomputer.com",
-        "articlePublishedAt": "2026-12-29T19:52:00Z",
-        "summaryJa": "Google は、攻撃者がクラウド テスト環境に侵入し、同社の 2 つの Gemini 人工知能モデルからコードを盗んだサイバーセキュリティ インシデントを明らかにしました。",
+        "observedAt": "2026-12-30T23:22:00.868Z",
+        "url": "https://x.com/search?q=Anthropic's%20Claude&src=typed_query&f=live",
+        "articleTitle": "Claude Desktop privacy backlash tests Anthropic's safety pitch",
+        "articleTitleJa": "Claude Desktopのプライバシーに関する反発が、Anthropicの安全性に関する主張を揺るがす",
+        "articleUrl": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+        "articleSource": "cnbc.com",
+        "articlePublishedAt": "2026-12-30T15:23:32Z",
+        "summaryJa": "Anthropicの非公開のClaude Desktopテストではデバイスデータが収集され、一部のユーザーはアプリが他にどのようなデータにアクセスできるのか疑問を抱きました。",
         "translationVersion": 3
       },
       {
         "topic": "Gemini 4",
         "locationLabel": "米国",
-        "bestRank": 36,
-        "appearances": 1,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-30T14:19:32.765Z",
-        "url": "https://x.com/search?q=Gemini%204&src=typed_query&f=live",
-        "articleTitle": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
-        "articleTitleJa": "Google：攻撃者はクリスマスにGemini 4 の水素と炭素のコードをコピー",
-        "articleUrl": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-        "articleSource": "bleepingcomputer.com",
-        "articlePublishedAt": "2026-12-29T19:52:00Z",
-        "summaryJa": "Google は、攻撃者がクラウド テスト環境に侵入し、同社の 2 つの Gemini 人工知能モデルからコードを盗んだサイバーセキュリティ インシデントを明らかにしました。",
-        "translationVersion": 3
-      },
-      {
-        "topic": "Claude Giroux",
-        "locationLabel": "カナダ",
         "bestRank": 48,
         "appearances": 1,
         "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/canada/",
-        "observedAt": "2026-12-30T14:19:32.829Z",
-        "url": "https://x.com/search?q=Claude%20Giroux&src=typed_query&f=live",
-        "articleTitle": "Claude Giroux",
-        "articleTitleJa": "公開トレンド: Claude Giroux",
-        "articleUrl": "https://trends24.in/canada/",
-        "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-30T14:19:32.829Z",
-        "summaryJa": "カナダのTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
-        "translationVersion": 3,
-        "articleFallback": true
+        "sourceUrl": "https://trends24.in/united-states/",
+        "observedAt": "2026-12-30T23:22:00.868Z",
+        "url": "https://x.com/search?q=Gemini%204&src=typed_query&f=live",
+        "articleTitle": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
+        "articleTitleJa": "Google：攻撃者がクリスマスにGemini 4 HydrogenとCarbonのコードをコピー",
+        "articleUrl": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "articleSource": "bleepingcomputer.com",
+        "articlePublishedAt": "2026-12-29T19:52:00Z",
+        "summaryJa": "Googleは、攻撃者がクラウドテスト環境に侵入し、Gemini人工知能モデル2つからコードを盗んだサイバーセキュリティインシデントを公表しました。",
+        "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-30T14:19:32.875Z",
+    "fetchedAt": "2026-12-30T23:22:00.913Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-30T14:19:35.600Z"
+    "articleFetchedAt": "2026-12-30T23:22:08.053Z"
   }
 }
