@@ -2,10 +2,30 @@
   "news": {
     "items": [
       {
+        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+        "points": 99,
+        "comments": 27,
+        "author": "isoprophlex",
+        "createdAt": "2026-12-29T15:18:47Z",
+        "domain": "reddit.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "一般",
+        "titleJa": "「Glistening Summit」とは何ですか？Claude内部でさらにフィンガープリントが行われている証拠でしょうか？",
+        "summaryJa": "この記事は「「Glistening Summit」とは何ですか？Claude内部でさらにフィンガープリントが行われている証拠でしょうか？」を扱っています。reddit.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「「Glistening Summit」とは何ですか。",
+          "Claude内部でさらにフィンガープリントが行われている証拠でしょうか。",
+          "reddit.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。"
+        ]
+      },
+      {
         "title": "Anthropic removes Claude feature that silently scanned your devices",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
         "points": 93,
-        "comments": 243,
+        "comments": 254,
         "author": "frabjoused",
         "createdAt": "2026-12-29T11:12:53Z",
         "domain": "theverge.com",
@@ -22,72 +42,31 @@
         ]
       },
       {
-        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
         "points": 79,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-29T23:23:56.000Z",
+        "createdAt": "2026-12-30T00:02:26.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "中",
-        "titleJa": "調査し、しつこく食い下がり、記事を公開しました。2026年の当社の注目スクープ",
-        "summaryJa": "この記事は「調査し、しつこく食い下がり、記事を公開しました。2026年の当社の注目スクープ」を扱っています。以下は、サイバーセキュリティと防衛、AI、EVと自動運転車、ベンチャーキャピタル、気候テックに関する当社のお気に入りの記事の一部をまとめたリストです。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。",
+        "summaryJa": "この記事は「MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。」を扱っています。もし何かプライベートなことがあると思っているなら、アレクサンドル・ワンさんに今日一日どうだったか聞いてみてください。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「調査し、しつこく食い下がり、記事を公開しました。",
-          "2026年の当社の注目スクープ」を扱っています。",
-          "以下は、サイバーセキュリティと防衛、AI、EVと自動運転車、ベンチャーキャピタル、気候テックに関する当社のお気に入りの記事の一部をまとめたリストです。"
-        ]
-      },
-      {
-        "title": "AI will get cheaper to use, and pricier to build, in 2027",
-        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-        "points": 79,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-29T15:45:00.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIニュース",
-        "impact": "中",
-        "titleJa": "2027年には、AIの利用コストは低下し、構築コストは上昇する",
-        "summaryJa": "この記事は「2027年には、AIの利用コストは低下し、構築コストは上昇する」を扱っています。AI投資家と創業者らは、2027年にはインテリジェンスの低価格化、インフラの統合、最先端ラボの価格設定力に対する圧力が高まり、AI企業の競争のあり方や投資家の次の投資先が変化すると予測しています。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
-        "keyPoints": [
-          "この記事は「2027年には、AIの利用コストは低下し、構築コストは上昇する」を扱っています。",
-          "AI投資家と創業者らは、2027年にはインテリジェンスの低価格化、インフラの統合、最先端ラボの価格設定力に対する圧力が高まり、AI企業の競争のあり方や投資家の次の投資先が変化すると予測しています。",
+          "この記事は「MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。",
+          "もし何かプライベートなことがあると思っているなら、アレクサンドル・ワンさんに今日一日どうだったか聞いてみてください。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "Removing a fraud prevention test from Claude",
-        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-        "points": 73,
-        "comments": 755,
-        "author": "matthieu_bl",
-        "createdAt": "2026-12-29T01:18:53Z",
-        "domain": "support.claude.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Claudeから不正防止テストを削除する",
-        "summaryJa": "この記事は「Claudeから不正防止テストを削除する」を扱っています。support.claude.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
-        "keyPoints": [
-          "この記事は「Claudeから不正防止テストを削除する」を扱っています。",
-          "support.claude.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       },
       {
         "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
         "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
         "points": 73,
-        "comments": 391,
+        "comments": 413,
         "author": "mudil",
         "createdAt": "2026-12-29T14:26:54Z",
         "domain": "twitter.com",
@@ -102,9 +81,29 @@
           "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
+      },
+      {
+        "title": "Why Anthropic is a bad company",
+        "url": "https://osano.ai/words/anthropic-is-evil",
+        "points": 73,
+        "comments": 307,
+        "author": "arlogilbert",
+        "createdAt": "2026-12-29T18:35:08Z",
+        "domain": "osano.ai",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Anthropicが悪い会社である理由",
+        "summaryJa": "この記事は「Anthropicが悪い会社である理由」を扱っています。Anthropic：ひどくて、酷くて、良くなくて、とても悪い会社 - #declaudeの時が来ました。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "keyPoints": [
+          "この記事は「Anthropicが悪い会社である理由」を扱っています。",
+          "Anthropic：ひどくて、酷くて、良くなくて、とても悪い会社 - #declaudeの時が来ました。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+        ]
       }
     ],
-    "fetchedAt": "2026-12-29T23:32:07.311Z",
+    "fetchedAt": "2026-12-30T06:13:04.447Z",
     "mock": false
   },
   "xTrends": {
@@ -116,7 +115,7 @@
         "appearances": 2,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-29T23:32:07.244Z",
+        "observedAt": "2026-12-30T06:13:04.344Z",
         "url": "https://x.com/search?q=Gemini%204%20Hydrogen%20and%20Carbon&src=typed_query&f=live",
         "articleTitle": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
         "articleTitleJa": "Google：攻撃者がクリスマスにGemini 4 HydrogenとCarbonのコードをコピー",
@@ -133,10 +132,10 @@
         "appearances": 2,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-29T23:32:07.244Z",
+        "observedAt": "2026-12-30T06:13:04.344Z",
         "url": "https://x.com/search?q=Claude%20Desktop&src=typed_query&f=live",
         "articleTitle": "Check if Claude Desktop's hidden device check ran on your computer",
-        "articleTitleJa": "Claude Desktopの非表示デバイスチェックがコンピュータ上で実行されたかどうかを確認する",
+        "articleTitleJa": "Claude Desktopの非表示デバイスチェックがコンピューターで実行されたかどうかを確認する",
         "articleUrl": "https://github.com/LayoutXML/Umber-Finch-check",
         "articleSource": "github.com",
         "articlePublishedAt": "2026-12-28T20:36:56Z",
@@ -150,7 +149,7 @@
         "appearances": 1,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-29T23:32:07.244Z",
+        "observedAt": "2026-12-30T06:13:04.344Z",
         "url": "https://x.com/search?q=Gemini%204&src=typed_query&f=live",
         "articleTitle": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
         "articleTitleJa": "Google：攻撃者がクリスマスにGemini 4 HydrogenとCarbonのコードをコピー",
@@ -159,12 +158,30 @@
         "articlePublishedAt": "2026-12-29T19:52:00Z",
         "summaryJa": "Googleは、攻撃者がクラウドテスト環境に侵入し、Gemini人工知能モデル2つからコードを盗んだサイバーセキュリティインシデントを公表しました。",
         "translationVersion": 3
+      },
+      {
+        "topic": "Claude Giroux",
+        "locationLabel": "カナダ",
+        "bestRank": 48,
+        "appearances": 1,
+        "trendSource": "Trends24",
+        "sourceUrl": "https://trends24.in/canada/",
+        "observedAt": "2026-12-30T06:13:04.402Z",
+        "url": "https://x.com/search?q=Claude%20Giroux&src=typed_query&f=live",
+        "articleTitle": "Claude Giroux",
+        "articleTitleJa": "公開トレンド: Claude Giroux",
+        "articleUrl": "https://trends24.in/canada/",
+        "articleSource": "Trends24",
+        "articlePublishedAt": "2026-12-30T06:13:04.402Z",
+        "summaryJa": "カナダのTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
+        "translationVersion": 3,
+        "articleFallback": true
       }
     ],
-    "fetchedAt": "2026-12-29T23:32:07.311Z",
+    "fetchedAt": "2026-12-30T06:13:04.447Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-29T23:32:17.886Z"
+    "articleFetchedAt": "2026-12-30T06:13:14.129Z"
   }
 }
