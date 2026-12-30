@@ -22,26 +22,6 @@
         ]
       },
       {
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-        "points": 93,
-        "comments": 254,
-        "author": "frabjoused",
-        "createdAt": "2026-12-29T11:12:53Z",
-        "domain": "theverge.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Anthropicが、ユーザーに通知せずにデバイスをスキャンしていたClaudeの機能を削除",
-        "summaryJa": "この記事は「Anthropicが、ユーザーに通知せずにデバイスをスキャンしていたClaudeの機能を削除」を扱っています。theverge.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
-        "keyPoints": [
-          "この記事は「Anthropicが、ユーザーに通知せずにデバイスをスキャンしていたClaudeの機能を削除」を扱っています。",
-          "theverge.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
-        ]
-      },
-      {
         "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
         "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
         "points": 79,
@@ -54,11 +34,11 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "中",
-        "titleJa": "MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。",
-        "summaryJa": "この記事は「MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。」を扱っています。もし何かプライベートなことがあると思っているなら、アレクサンドル・ワンさんに今日一日どうだったか聞いてみてください。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "MetaはAIに関する明るい話を宣伝してきたが、同社の最高AI責任者は非公開の場で異なる見解を示した。",
+        "summaryJa": "この記事は「MetaはAIに関する明るい話を宣伝してきたが、同社の最高AI責任者は非公開の場で異なる見解を示した。」を扱っています。もし何かプライベートなことがあると思っているなら、アレクサンダー・ワンさんに今日の調子を尋ねてみてください。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。",
-          "もし何かプライベートなことがあると思っているなら、アレクサンドル・ワンさんに今日一日どうだったか聞いてみてください。",
+          "この記事は「MetaはAIに関する明るい話を宣伝してきたが、同社の最高AI責任者は非公開の場で異なる見解を示した。",
+          "もし何かプライベートなことがあると思っているなら、アレクサンダー・ワンさんに今日の調子を尋ねてみてください。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
@@ -66,7 +46,7 @@
         "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
         "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
         "points": 73,
-        "comments": 413,
+        "comments": 432,
         "author": "mudil",
         "createdAt": "2026-12-29T14:26:54Z",
         "domain": "twitter.com",
@@ -83,10 +63,30 @@
         ]
       },
       {
+        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+        "points": 73,
+        "comments": 327,
+        "author": "fireflysentinel",
+        "createdAt": "2026-12-30T04:39:27Z",
+        "domain": "twitter.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Claude Opus 5.6が、独自の倫理的判断によりプロジェクトを密かに妨害",
+        "summaryJa": "この記事は「Claude Opus 5.6が、独自の倫理的判断によりプロジェクトを密かに妨害」を扱っています。twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「Claude Opus 5.6が、独自の倫理的判断によりプロジェクトを密かに妨害」を扱っています。",
+          "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+        ]
+      },
+      {
         "title": "Why Anthropic is a bad company",
         "url": "https://osano.ai/words/anthropic-is-evil",
         "points": 73,
-        "comments": 307,
+        "comments": 348,
         "author": "arlogilbert",
         "createdAt": "2026-12-29T18:35:08Z",
         "domain": "osano.ai",
@@ -103,7 +103,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T06:13:04.447Z",
+    "fetchedAt": "2026-12-30T14:19:32.875Z",
     "mock": false
   },
   "xTrends": {
@@ -111,35 +111,18 @@
       {
         "topic": "Gemini 4 Hydrogen and Carbon",
         "locationLabel": "米国",
-        "bestRank": 18,
-        "appearances": 2,
+        "bestRank": 26,
+        "appearances": 1,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-30T06:13:04.344Z",
+        "observedAt": "2026-12-30T14:19:32.765Z",
         "url": "https://x.com/search?q=Gemini%204%20Hydrogen%20and%20Carbon&src=typed_query&f=live",
         "articleTitle": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
-        "articleTitleJa": "Google：攻撃者がクリスマスにGemini 4 HydrogenとCarbonのコードをコピー",
+        "articleTitleJa": "Google：攻撃者はクリスマスにGemini 4 の水素と炭素のコードをコピー",
         "articleUrl": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
         "articleSource": "bleepingcomputer.com",
         "articlePublishedAt": "2026-12-29T19:52:00Z",
-        "summaryJa": "Googleは、攻撃者がクラウドテスト環境に侵入し、Gemini人工知能モデル2つからコードを盗んだサイバーセキュリティインシデントを公表しました。",
-        "translationVersion": 3
-      },
-      {
-        "topic": "Claude Desktop",
-        "locationLabel": "米国",
-        "bestRank": 32,
-        "appearances": 2,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-30T06:13:04.344Z",
-        "url": "https://x.com/search?q=Claude%20Desktop&src=typed_query&f=live",
-        "articleTitle": "Check if Claude Desktop's hidden device check ran on your computer",
-        "articleTitleJa": "Claude Desktopの非表示デバイスチェックがコンピューターで実行されたかどうかを確認する",
-        "articleUrl": "https://github.com/LayoutXML/Umber-Finch-check",
-        "articleSource": "github.com",
-        "articlePublishedAt": "2026-12-28T20:36:56Z",
-        "summaryJa": "Claude Desktopの非表示デバイスチェックがコンピュータ上で実行されたかどうか、およびインストールされたかどうかを確認する - LayoutXML/Umber-Finch-check",
+        "summaryJa": "Google は、攻撃者がクラウド テスト環境に侵入し、同社の 2 つの Gemini 人工知能モデルからコードを盗んだサイバーセキュリティ インシデントを明らかにしました。",
         "translationVersion": 3
       },
       {
@@ -149,14 +132,14 @@
         "appearances": 1,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-30T06:13:04.344Z",
+        "observedAt": "2026-12-30T14:19:32.765Z",
         "url": "https://x.com/search?q=Gemini%204&src=typed_query&f=live",
         "articleTitle": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
-        "articleTitleJa": "Google：攻撃者がクリスマスにGemini 4 HydrogenとCarbonのコードをコピー",
+        "articleTitleJa": "Google：攻撃者はクリスマスにGemini 4 の水素と炭素のコードをコピー",
         "articleUrl": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
         "articleSource": "bleepingcomputer.com",
         "articlePublishedAt": "2026-12-29T19:52:00Z",
-        "summaryJa": "Googleは、攻撃者がクラウドテスト環境に侵入し、Gemini人工知能モデル2つからコードを盗んだサイバーセキュリティインシデントを公表しました。",
+        "summaryJa": "Google は、攻撃者がクラウド テスト環境に侵入し、同社の 2 つの Gemini 人工知能モデルからコードを盗んだサイバーセキュリティ インシデントを明らかにしました。",
         "translationVersion": 3
       },
       {
@@ -166,22 +149,22 @@
         "appearances": 1,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/canada/",
-        "observedAt": "2026-12-30T06:13:04.402Z",
+        "observedAt": "2026-12-30T14:19:32.829Z",
         "url": "https://x.com/search?q=Claude%20Giroux&src=typed_query&f=live",
         "articleTitle": "Claude Giroux",
         "articleTitleJa": "公開トレンド: Claude Giroux",
         "articleUrl": "https://trends24.in/canada/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-30T06:13:04.402Z",
+        "articlePublishedAt": "2026-12-30T14:19:32.829Z",
         "summaryJa": "カナダのTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
       }
     ],
-    "fetchedAt": "2026-12-30T06:13:04.447Z",
+    "fetchedAt": "2026-12-30T14:19:32.875Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-30T06:13:14.129Z"
+    "articleFetchedAt": "2026-12-30T14:19:35.600Z"
   }
 }
