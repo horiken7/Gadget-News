@@ -2,10 +2,50 @@
   "news": {
     "items": [
       {
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "points": 127,
+        "comments": 495,
+        "author": "saaaaaam",
+        "createdAt": "2026-12-31T16:22:24Z",
+        "domain": "github.com",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Claude Siftのビーコン証拠",
+        "summaryJa": "この記事は「Claude Siftのビーコン証拠」を扱っています。https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktopが、隠されたサブドメインを介して、サードパーティのトラッカーであるSiftにプレーンテキストのチャットタイトルを送信しました: https://www.tomshardware.com/tech-industry/cyber-security/cl...。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「Claude Siftのビーコン証拠」を扱っています。",
+          "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktopが、隠されたサブドメインを介して、サードパーティのトラッカーであるSiftにプレーンテキストのチャットタイトルを送信しました: https://www.tomshardware.com/tech-industry/cyber-security/cl...。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+        ]
+      },
+      {
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "points": 101,
+        "comments": 402,
+        "author": "ff00rr",
+        "createdAt": "2026-12-31T15:01:25Z",
+        "domain": "mooth.ai",
+        "sourceType": "hn",
+        "category": "AIモデル",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "ChatGPTデスクトップが、トレーニングと分析をオフにしてローカルコードをアップロード",
+        "summaryJa": "この記事は「ChatGPTデスクトップが、トレーニングと分析をオフにしてローカルコードをアップロード」を扱っています。mooth.aiが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "keyPoints": [
+          "この記事は「ChatGPTデスクトップが、トレーニングと分析をオフにしてローカルコードをアップロード」を扱っています。",
+          "mooth.aiが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+        ]
+      },
+      {
         "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
         "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
         "points": 99,
-        "comments": 138,
+        "comments": 154,
         "author": "devy",
         "createdAt": "2026-12-31T01:14:32Z",
         "domain": "reddit.com",
@@ -13,97 +53,57 @@
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "一般",
-        "titleJa": "Anthropicはスパイウェア「Umber Finch」を別のスパイウェア「Glistening Summit」に置き換えました。",
-        "summaryJa": "この記事は「Anthropicはスパイウェア「Umber Finch」を別のスパイウェア「Glistening Summit」に置き換えました。」を扱っています。reddit.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "AnthropicはスパイウェアのUmber Finchを別のスパイウェアGlistening Summitに置き換えました",
+        "summaryJa": "この記事は「AnthropicはスパイウェアのUmber Finchを別のスパイウェアGlistening Summitに置き換えました」を扱っています。reddit.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「Anthropicはスパイウェア「Umber Finch」を別のスパイウェア「Glistening Summit」に置き換えました。",
+          "この記事は「AnthropicはスパイウェアのUmber Finchを別のスパイウェアGlistening Summitに置き換えました」を扱っています。",
           "reddit.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "SpaceX used Anthropic AI to train Grok",
-        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-        "points": 93,
-        "comments": 432,
-        "author": "mraniki",
-        "createdAt": "2026-12-30T18:09:34Z",
-        "domain": "nytimes.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "SpaceXは、GrokのトレーニングにAnthropic AIを使用しました",
-        "summaryJa": "この記事は「SpaceXは、GrokのトレーニングにAnthropic AIを使用しました」を扱っています。nytimes.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
-        "keyPoints": [
-          "この記事は「SpaceXは、GrokのトレーニングにAnthropic AIを使用しました」を扱っています。",
-          "nytimes.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
-        ]
-      },
-      {
-        "title": "How to get the AI pop-ups in your Google Docs to go away",
-        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "title": "AI is coming up with math that even experts find strange",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
         "points": 79,
         "comments": 0,
         "author": "",
-        "createdAt": "2026-12-30T15:27:00.000Z",
+        "createdAt": "2026-12-31T19:27:58.000Z",
         "domain": "techcrunch.com",
         "sourceType": "rss",
         "sourceLabel": "TechCrunch AI",
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "中",
-        "titleJa": "GoogleドキュメントのAIポップアップを非表示にする方法",
-        "summaryJa": "この記事は「GoogleドキュメントのAIポップアップを非表示にする方法」を扱っています。厄介な「Geminiで書く」ポップアップを消すために必要な手順を以下に示します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "AIは、専門家でさえ奇妙だと思うような数学を生み出している",
+        "summaryJa": "この記事は「AIは、専門家でさえ奇妙だと思うような数学を生み出している」を扱っています。AIは今、奇妙な新しい種類の数学を含む、独自のアイデアを生み出しているのかもしれません。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「GoogleドキュメントのAIポップアップを非表示にする方法」を扱っています。",
-          "厄介な「Geminiで書く」ポップアップを消すために必要な手順を以下に示します。",
+          "この記事は「AIは、専門家でさえ奇妙だと思うような数学を生み出している」を扱っています。",
+          "AIは今、奇妙な新しい種類の数学を含む、独自のアイデアを生み出しているのかもしれません。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "Claude Sift Beacon Evidence",
-        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "title": "Request Your Claude Data",
+        "url": "https://declauding.org/",
         "points": 73,
-        "comments": 291,
-        "author": "jacquesm",
-        "createdAt": "2026-12-31T08:50:46Z",
-        "domain": "github.com",
+        "comments": 44,
+        "author": "leventhorizon",
+        "createdAt": "2026-12-31T04:22:03Z",
+        "domain": "declauding.org",
         "sourceType": "hn",
         "category": "AIモデル",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "Claude Siftのビーコン証拠",
-        "summaryJa": "この記事は「Claude Siftのビーコン証拠」を扱っています。GitHubでアカウントを作成して、DavidBellamy/claude-sift-beacon-evidenceの開発に貢献しましょう。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "titleJa": "Claudeデータの請求",
+        "summaryJa": "この記事は「Claudeデータの請求」を扱っています。GDPRまたはその他の適用されるプライバシー法に基づき、Anthropicに対するプライバシーに関する請求を準備します。記録の保存を依頼するか、エクスポートをリクエストして更新をキャンセルするよう依頼します。",
         "keyPoints": [
-          "この記事は「Claude Siftのビーコン証拠」を扱っています。",
-          "GitHubでアカウントを作成して、DavidBellamy/claude-sift-beacon-evidenceの開発に貢献しましょう。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
-        ]
-      },
-      {
-        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-        "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-        "points": 73,
-        "comments": 335,
-        "author": "vrganj",
-        "createdAt": "2026-12-31T09:16:33Z",
-        "domain": "tamilguardian.com",
-        "sourceType": "hn",
-        "category": "AIニュース",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "スリランカの「アカデミー」が、AIが生成したヘイトで英国を溢れさせるために数百人を訓練",
-        "summaryJa": "この記事は「スリランカの「アカデミー」が、AIが生成したヘイトで英国を溢れさせるために数百人を訓練」を扱っています。tamilguardian.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
-        "keyPoints": [
-          "この記事は「スリランカの「アカデミー」が、AIが生成したヘイトで英国を溢れさせるために数百人を訓練」を扱っています。",
-          "tamilguardian.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+          "この記事は「Claudeデータの請求」を扱っています。",
+          "GDPRまたはその他の適用されるプライバシー法に基づき、Anthropicに対するプライバシーに関する請求を準備します。",
+          "記録の保存を依頼するか、エクスポートをリクエストして更新をキャンセルするよう依頼します。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-31T14:30:29.196Z",
+    "fetchedAt": "2026-12-31T21:22:14.093Z",
     "mock": false
   },
   "xTrends": {
@@ -112,36 +112,19 @@
         "topic": "Grok 5",
         "locationLabel": "米国",
         "bestRank": 3,
-        "appearances": 17,
+        "appearances": 23,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-31T14:30:29.149Z",
+        "observedAt": "2026-12-31T21:22:14.048Z",
         "url": "https://x.com/search?q=Grok%205&src=typed_query&f=live",
         "articleTitle": "Grok 5",
         "articleTitleJa": "公開トレンド: Grok 5",
         "articleUrl": "https://trends24.in/united-states/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2026-12-31T14:30:29.149Z",
+        "articlePublishedAt": "2026-12-31T21:22:14.048Z",
         "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
-      },
-      {
-        "topic": "Anthropic's Claude",
-        "locationLabel": "米国",
-        "bestRank": 40,
-        "appearances": 2,
-        "trendSource": "Trends24",
-        "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-31T14:30:29.149Z",
-        "url": "https://x.com/search?q=Anthropic's%20Claude&src=typed_query&f=live",
-        "articleTitle": "Claude Desktop privacy backlash tests Anthropic's safety pitch",
-        "articleTitleJa": "Claude Desktopのプライバシーに関する反発が、Anthropicの安全性に関する主張を試す",
-        "articleUrl": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-        "articleSource": "cnbc.com",
-        "articlePublishedAt": "2026-12-30T15:23:32Z",
-        "summaryJa": "Anthropicの非公開のClaude Desktopテストではデバイスデータが収集され、一部のユーザーはアプリが他にどのようなデータにアクセスできるのか疑問を抱きました。",
-        "translationVersion": 3
       },
       {
         "topic": "Anthropic",
@@ -150,7 +133,7 @@
         "appearances": 1,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/australia/",
-        "observedAt": "2026-12-31T14:30:29.162Z",
+        "observedAt": "2026-12-31T21:22:14.035Z",
         "url": "https://x.com/search?q=Anthropic&src=typed_query&f=live",
         "articleTitle": "Why Anthropic is a bad company",
         "articleTitleJa": "Anthropicが悪い会社である理由",
@@ -161,10 +144,10 @@
         "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-31T14:30:29.196Z",
+    "fetchedAt": "2026-12-31T21:22:14.093Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-31T14:30:44.902Z"
+    "articleFetchedAt": "2026-12-31T21:22:20.298Z"
   }
 }
