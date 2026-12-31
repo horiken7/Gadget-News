@@ -4,7 +4,7 @@
       {
         "title": "Claude 5.6 now bans genealogical research?",
         "url": "https://imgur.com/a/3YQon9a",
-        "points": 122,
+        "points": 124,
         "comments": 88,
         "author": "bennydog224",
         "createdAt": "2026-12-30T19:13:52Z",
@@ -14,18 +14,38 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "Claude 5.6は、系図調査を禁止するようになったのですか？",
-        "summaryJa": "この記事は「Claude 5.6は、系図調査を禁止するようになったのですか？」を扱っています。AIエージェントが大きな可能性を示している分野の1つが系図学であり、特に親の血統や健康上の特徴を調査する際に役立ちます。私はこれらを試して、自分の先祖を調べ、自分のルーツについてもっと知ろうとしてきました。",
+        "summaryJa": "この記事は「Claude 5.6は、系図調査を禁止するようになったのですか？」を扱っています。AIエージェントが大きな可能性を示している分野の1つが系図学です。特に、親の血統や健康上の特徴を調査する際に役立ちます。",
         "keyPoints": [
           "この記事は「Claude 5.6は、系図調査を禁止するようになったのですか。",
-          "AIエージェントが大きな可能性を示している分野の1つが系図学であり、特に親の血統や健康上の特徴を調査する際に役立ちます。",
-          "私はこれらを試して、自分の先祖を調べ、自分のルーツについてもっと知ろうとしてきました。"
+          "AIエージェントが大きな可能性を示している分野の1つが系図学です。",
+          "特に、親の血統や健康上の特徴を調査する際に役立ちます。"
+        ]
+      },
+      {
+        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+        "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+        "points": 99,
+        "comments": 89,
+        "author": "devy",
+        "createdAt": "2026-12-31T01:14:32Z",
+        "domain": "reddit.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "一般",
+        "titleJa": "Anthropicはスパイウェア「Umber Finch」を別のスパイウェア「Glistening Summit」に置き換えました。",
+        "summaryJa": "この記事は「Anthropicはスパイウェア「Umber Finch」を別のスパイウェア「Glistening Summit」に置き換えました。」を扱っています。reddit.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "keyPoints": [
+          "この記事は「Anthropicはスパイウェア「Umber Finch」を別のスパイウェア「Glistening Summit」に置き換えました。",
+          "reddit.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
         "title": "SpaceX used Anthropic AI to train Grok",
         "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
         "points": 93,
-        "comments": 349,
+        "comments": 408,
         "author": "mraniki",
         "createdAt": "2026-12-30T18:09:34Z",
         "domain": "nytimes.com",
@@ -44,8 +64,8 @@
       {
         "title": "Claude is refusing to do a ton of math now",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-        "points": 82,
-        "comments": 30,
+        "points": 84,
+        "comments": 35,
         "author": "ki4jgt",
         "createdAt": "2026-12-30T12:10:02Z",
         "domain": "theverge.com",
@@ -54,10 +74,10 @@
         "impact": "高",
         "newsLens": "技術",
         "titleJa": "Claudeは今、大量の数学の宿題をやるのを拒否しています。",
-        "summaryJa": "この記事は「Claudeは今、大量の数学の宿題をやるのを拒否しています。」を扱っています。数学者たちは、Anthropicの新しいAI保護措置により、Opus 5.6とSonnet 5.6が一部の研究において役に立たなくなっていると述べています。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "summaryJa": "この記事は「Claudeは今、大量の数学の宿題をやるのを拒否しています。」を扱っています。数学者たちは、Anthropicの新しいAI保護措置により、Opus 5.6とSonnet 5.6が一部の研究において使用できなくなっていると述べています。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
         "keyPoints": [
           "この記事は「Claudeは今、大量の数学の宿題をやるのを拒否しています。",
-          "数学者たちは、Anthropicの新しいAI保護措置により、Opus 5.6とSonnet 5.6が一部の研究において役に立たなくなっていると述べています。",
+          "数学者たちは、Anthropicの新しいAI保護措置により、Opus 5.6とSonnet 5.6が一部の研究において使用できなくなっていると述べています。",
           "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
         ]
       },
@@ -75,40 +95,37 @@
         "category": "AIニュース",
         "impact": "中",
         "titleJa": "GoogleドキュメントのAIポップアップを非表示にする方法",
-        "summaryJa": "この記事は「GoogleドキュメントのAIポップアップを非表示にする方法」を扱っています。しつこい「Geminiで書く」ポップアップを消すために必要な手順を以下に示します。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "summaryJa": "この記事は「GoogleドキュメントのAIポップアップを非表示にする方法」を扱っています。厄介な「Geminiで書く」ポップアップを消すために必要な手順は次のとおりです。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
           "この記事は「GoogleドキュメントのAIポップアップを非表示にする方法」を扱っています。",
-          "しつこい「Geminiで書く」ポップアップを消すために必要な手順を以下に示します。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
-        ]
-      },
-      {
-        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-        "points": 79,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-30T00:02:26.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
-        "category": "AIニュース",
-        "impact": "中",
-        "titleJa": "MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。",
-        "summaryJa": "この記事は「MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。」を扱っています。もし何かプライベートなことがあると思うなら、アレクサンドル・ワンさんに今日の調子を尋ねてみてください。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
-        "keyPoints": [
-          "この記事は「MetaはAIに関する明るい話を宣伝してきたが、そのAI部門責任者は非公開の場で異なる見解を示していた。",
-          "もし何かプライベートなことがあると思うなら、アレクサンドル・ワンさんに今日の調子を尋ねてみてください。",
+          "厄介な「Geminiで書く」ポップアップを消すために必要な手順は次のとおりです。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T23:22:00.913Z",
+    "fetchedAt": "2026-12-31T06:12:13.474Z",
     "mock": false
   },
   "xTrends": {
     "items": [
+      {
+        "topic": "Grok 5",
+        "locationLabel": "米国",
+        "bestRank": 4,
+        "appearances": 5,
+        "trendSource": "Trends24",
+        "sourceUrl": "https://trends24.in/united-states/",
+        "observedAt": "2026-12-31T06:12:13.359Z",
+        "url": "https://x.com/search?q=Grok%205&src=typed_query&f=live",
+        "articleTitle": "Grok 5",
+        "articleTitleJa": "公開トレンド: Grok 5",
+        "articleUrl": "https://trends24.in/united-states/",
+        "articleSource": "Trends24",
+        "articlePublishedAt": "2026-12-31T06:12:13.359Z",
+        "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
+        "translationVersion": 3,
+        "articleFallback": true
+      },
       {
         "topic": "Anthropic's Claude",
         "locationLabel": "米国",
@@ -116,14 +133,14 @@
         "appearances": 3,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-30T23:22:00.868Z",
+        "observedAt": "2026-12-31T06:12:13.359Z",
         "url": "https://x.com/search?q=Anthropic's%20Claude&src=typed_query&f=live",
         "articleTitle": "Claude Desktop privacy backlash tests Anthropic's safety pitch",
         "articleTitleJa": "Claude Desktopのプライバシーに関する反発が、Anthropicの安全性に関する主張を揺るがす",
         "articleUrl": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
         "articleSource": "cnbc.com",
         "articlePublishedAt": "2026-12-30T15:23:32Z",
-        "summaryJa": "Anthropicの非公開のClaude Desktopテストではデバイスデータが収集され、一部のユーザーはアプリが他にどのようなデータにアクセスできるのか疑問を抱きました。",
+        "summaryJa": "Anthropicの非公開のClaude Desktopテストではデバイスデータが収集され、一部のユーザーはアプリが他にどのような情報にアクセスできるのか疑問を抱きました。",
         "translationVersion": 3
       },
       {
@@ -133,7 +150,7 @@
         "appearances": 1,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2026-12-30T23:22:00.868Z",
+        "observedAt": "2026-12-31T06:12:13.359Z",
         "url": "https://x.com/search?q=Gemini%204&src=typed_query&f=live",
         "articleTitle": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
         "articleTitleJa": "Google：攻撃者がクリスマスにGemini 4 HydrogenとCarbonのコードをコピー",
@@ -142,12 +159,29 @@
         "articlePublishedAt": "2026-12-29T19:52:00Z",
         "summaryJa": "Googleは、攻撃者がクラウドテスト環境に侵入し、Gemini人工知能モデル2つからコードを盗んだサイバーセキュリティインシデントを公表しました。",
         "translationVersion": 3
+      },
+      {
+        "topic": "Anthropic",
+        "locationLabel": "豪州",
+        "bestRank": 50,
+        "appearances": 1,
+        "trendSource": "Trends24",
+        "sourceUrl": "https://trends24.in/australia/",
+        "observedAt": "2026-12-31T06:12:13.459Z",
+        "url": "https://x.com/search?q=Anthropic&src=typed_query&f=live",
+        "articleTitle": "Why Anthropic is a bad company",
+        "articleTitleJa": "Anthropicが悪い会社である理由",
+        "articleUrl": "https://osano.ai/words/anthropic-is-evil",
+        "articleSource": "osano.ai",
+        "articlePublishedAt": "2026-12-29T18:35:08Z",
+        "summaryJa": "Anthropic：ひどくて、酷くて、良くなくて、とても悪い会社 - #declaudeの時が来ました",
+        "translationVersion": 3
       }
     ],
-    "fetchedAt": "2026-12-30T23:22:00.913Z",
+    "fetchedAt": "2026-12-31T06:12:13.474Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2026-12-30T23:22:08.053Z"
+    "articleFetchedAt": "2026-12-31T06:12:27.093Z"
   }
 }
