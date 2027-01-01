@@ -2,30 +2,10 @@
   "news": {
     "items": [
       {
-        "title": "Claude Sift Beacon Evidence",
-        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-        "points": 127,
-        "comments": 601,
-        "author": "saaaaaam",
-        "createdAt": "2026-12-31T16:22:24Z",
-        "domain": "github.com",
-        "sourceType": "hn",
-        "category": "AIモデル",
-        "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "Claude Siftのビーコン証拠",
-        "summaryJa": "この記事は「Claude Siftのビーコン証拠」を扱っています。https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktopが、隠されたサブドメインを介して、サードパーティのトラッカーであるSiftに平文のチャットタイトルを送信しました: https://www.tomshardware.com/tech-industry/cyber-security/cl... チャットタイトルと位置情報が、不正行為防止プロバイダーに誤って共有されました: https://support.claude.com/en/articles/19350237-chat-titles-...。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
-        "keyPoints": [
-          "この記事は「Claude Siftのビーコン証拠」を扱っています。",
-          "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktopが、隠されたサブドメインを介して、サードパーティのトラッカーであるSiftに平文のチャットタイトルを送信しました: https://www.tomshardware.com/tech-industry/cyber-security/cl... チャットタイトルと位置情報が、不正行為防止プロバイダーに誤って共有されました: https://support.claude.com/en/articles/19350237-chat-titles-...。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
-        ]
-      },
-      {
         "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
         "url": "https://news.ycombinator.com/item?id=51139671",
         "points": 121,
-        "comments": 340,
+        "comments": 598,
         "author": "matt3210",
         "createdAt": "2026-12-31T22:33:02Z",
         "domain": "news.ycombinator.com",
@@ -33,32 +13,32 @@
         "category": "AIニュース",
         "impact": "高",
         "newsLens": "技術",
-        "titleJa": "HNに投稿：Opus 5.5はライセンスを厳格にチェックしている",
-        "summaryJa": "この記事は「HNに投稿：Opus 5.5はライセンスを厳格にチェックしている」を扱っています。突然、Opus 5.5が積極的にライセンスを確認し、いかなるライセンス違反も拒否しています。たとえば、minimax h3 には一切触れません。",
+        "titleJa": "HNに投稿：Opus 5.5はライセンスを厳格にチェックしています",
+        "summaryJa": "この記事は「HNに投稿：Opus 5.5はライセンスを厳格にチェックしています」を扱っています。突然、Opus 5.5が積極的にライセンスを確認し、いかなるライセンス違反も拒否しています。そのライセンスに、米国では許可されていないと明記されているからです。",
         "keyPoints": [
-          "この記事は「HNに投稿：Opus 5.5はライセンスを厳格にチェックしている」を扱っています。",
+          "この記事は「HNに投稿：Opus 5.5はライセンスを厳格にチェックしています」を扱っています。",
           "突然、Opus 5.5が積極的にライセンスを確認し、いかなるライセンス違反も拒否しています。",
-          "たとえば、minimax h3 には一切触れません。"
+          "そのライセンスに、米国では許可されていないと明記されているからです。"
         ]
       },
       {
-        "title": "ChatGPT Desktop uploads local code with training and analytics off",
-        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "points": 101,
-        "comments": 481,
-        "author": "ff00rr",
-        "createdAt": "2026-12-31T15:01:25Z",
-        "domain": "mooth.ai",
+        "title": "Ask HN: Good alternatives to Claude?",
+        "url": "https://news.ycombinator.com/item?id=51139409",
+        "points": 119,
+        "comments": 313,
+        "author": "Michelangelo11",
+        "createdAt": "2026-12-31T22:05:00Z",
+        "domain": "news.ycombinator.com",
         "sourceType": "hn",
         "category": "AIモデル",
         "impact": "高",
-        "newsLens": "技術",
-        "titleJa": "ChatGPTデスクトップが、トレーニングと分析をオフにしてローカルコードをアップロード",
-        "summaryJa": "この記事は「ChatGPTデスクトップが、トレーニングと分析をオフにしてローカルコードをアップロード」を扱っています。mooth.aiが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。",
+        "newsLens": "一般",
+        "titleJa": "HNに質問：Claudeの優れた代替手段は？",
+        "summaryJa": "この記事は「HNに質問：Claudeの優れた代替手段は？」を扱っています。さて、最近の出来事の後、私はClaudeをやめることにします。残念ながら、Opus 5.5はリリースされてから最初の1、2か月は本当に気に入っていたのですが、今はほとんど使えない状態です。",
         "keyPoints": [
-          "この記事は「ChatGPTデスクトップが、トレーニングと分析をオフにしてローカルコードをアップロード」を扱っています。",
-          "mooth.aiが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
-          "技術面では、モデル性能、評価方法、利用制限、既存ワークフローへの組み込み方が重要です。"
+          "この記事は「HNに質問：Claudeの優れた代替手段は。",
+          "さて、最近の出来事の後、私はClaudeをやめることにします。",
+          "残念ながら、Opus 5.5はリリースされてから最初の1、2か月は本当に気に入っていたのですが、今はほとんど使えない状態です。"
         ]
       },
       {
@@ -74,37 +54,56 @@
         "newsLens": "一般",
         "category": "AIニュース",
         "impact": "中",
-        "titleJa": "AIは、専門家でさえ奇妙だと感じるような数学を生み出しています",
-        "summaryJa": "この記事は「AIは、専門家でさえ奇妙だと感じるような数学を生み出しています」を扱っています。AIは今、奇妙な新しい種類の数学を含む、独自のアイデアを生み出しつつあるのかもしれません。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "titleJa": "AIは、専門家でさえ奇妙だと思うような数学を生み出している",
+        "summaryJa": "この記事は「AIは、専門家でさえ奇妙だと思うような数学を生み出している」を扱っています。AIは今、奇妙な新しい種類の数学を含む、独自のアイデアを生み出しているのかもしれません。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
         "keyPoints": [
-          "この記事は「AIは、専門家でさえ奇妙だと感じるような数学を生み出しています」を扱っています。",
-          "AIは今、奇妙な新しい種類の数学を含む、独自のアイデアを生み出しつつあるのかもしれません。",
+          "この記事は「AIは、専門家でさえ奇妙だと思うような数学を生み出している」を扱っています。",
+          "AIは今、奇妙な新しい種類の数学を含む、独自のアイデアを生み出しているのかもしれません。",
           "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
         ]
       },
       {
-        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-        "points": 79,
-        "comments": 0,
-        "author": "",
-        "createdAt": "2026-12-31T18:30:00.000Z",
-        "domain": "techcrunch.com",
-        "sourceType": "rss",
-        "sourceLabel": "TechCrunch AI",
-        "newsLens": "一般",
+        "title": "Grok 5",
+        "url": "https://spacexsi.com/news/grok-5",
+        "points": 73,
+        "comments": 815,
+        "author": "jdoliner",
+        "createdAt": "2026-12-31T20:43:39Z",
+        "domain": "spacexsi.com",
+        "sourceType": "hn",
         "category": "AIニュース",
-        "impact": "中",
-        "titleJa": "AIの墓場：失敗に終わったプロジェクトやスタートアップの継続的なリスト",
-        "summaryJa": "この記事は「AIの墓場：失敗に終わったプロジェクトやスタートアップの継続的なリスト」を扱っています。AppleのSiri AIの繰り返し行われた延期から、OpenAIの混乱した「スーパーアプリ」のローンチまで、中止されたり期待を裏切ったりしたAIプロジェクトを見てみましょう。一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "AIニュース: Grok 5",
+        "summaryJa": "この記事は「Grok 5」を扱っています。コーディングやナレッジワークのための当社の新しい最先端モデル。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
         "keyPoints": [
-          "この記事は「AIの墓場：失敗に終わったプロジェクトやスタートアップの継続的なリスト」を扱っています。",
-          "AppleのSiri AIの繰り返し行われた延期から、OpenAIの混乱した「スーパーアプリ」のローンチまで、中止されたり期待を裏切ったりしたAIプロジェクトを見てみましょう。",
-          "一般利用者や企業にとって、AIの使われ方、規制、仕事や生活への影響を把握する材料になります。"
+          "この記事は「Grok 5」を扱っています。",
+          "コーディングやナレッジワークのための当社の新しい最先端モデル。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
+        ]
+      },
+      {
+        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "url": "https://twitter.com/thdxr/status/2138493207973376212",
+        "points": 73,
+        "comments": 161,
+        "author": "babelfish",
+        "createdAt": "2026-12-31T21:12:35Z",
+        "domain": "twitter.com",
+        "sourceType": "hn",
+        "category": "AIニュース",
+        "impact": "高",
+        "newsLens": "技術",
+        "titleJa": "Opus 5.6は、AnthropicやDarioに関する冗談に応じません。",
+        "summaryJa": "この記事は「Opus 5.6は、AnthropicやDarioに関する冗談に応じません。」を扱っています。twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。",
+        "keyPoints": [
+          "この記事は「Opus 5.6は、AnthropicやDarioに関する冗談に応じません。",
+          "twitter.comが公開した直近のAI関連ニュースで、技術面または社会的影響のどちらかに関係します。",
+          "技術者にとっては、実装方法、評価結果、セキュリティ上の影響を確認する価値があります。"
         ]
       }
     ],
-    "fetchedAt": "2027-01-01T06:46:26.669Z",
+    "fetchedAt": "2027-01-01T17:20:52.187Z",
     "mock": false
   },
   "xTrends": {
@@ -112,26 +111,26 @@
       {
         "topic": "Grok 5",
         "locationLabel": "米国",
-        "bestRank": 1,
+        "bestRank": 2,
         "appearances": 26,
         "trendSource": "Trends24",
         "sourceUrl": "https://trends24.in/united-states/",
-        "observedAt": "2027-01-01T06:46:26.648Z",
+        "observedAt": "2027-01-01T17:20:52.064Z",
         "url": "https://x.com/search?q=Grok%205&src=typed_query&f=live",
         "articleTitle": "Grok 5",
         "articleTitleJa": "公開トレンド: Grok 5",
         "articleUrl": "https://trends24.in/united-states/",
         "articleSource": "Trends24",
-        "articlePublishedAt": "2027-01-01T06:46:26.648Z",
+        "articlePublishedAt": "2027-01-01T17:20:52.064Z",
         "summaryJa": "米国のTrends24公開トレンドで確認されたAI関連トピックです。関連するHacker News記事は見つかりませんでした。",
         "translationVersion": 3,
         "articleFallback": true
       }
     ],
-    "fetchedAt": "2027-01-01T06:46:26.669Z",
+    "fetchedAt": "2027-01-01T17:20:52.187Z",
     "source": "Trends24 / Hacker News Algolia",
     "trendSource": "Trends24",
     "partial": true,
-    "articleFetchedAt": "2027-01-01T06:46:28.884Z"
+    "articleFetchedAt": "2027-01-01T17:20:55.586Z"
   }
 }
